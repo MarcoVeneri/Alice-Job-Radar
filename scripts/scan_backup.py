@@ -555,12 +555,17 @@ def main(slot_override=None):
         links.add(link)
         known.add(key)
         regional_added += 1
-    verified_urls = {job_url(j["verificationEvidenceUrl"]): j for j in old if j.get("verificationEvidenceUrl")}
+    verified_urls = {job_url(j["url"]): j for j in old if j.get("url")}
+    verified_urls.update({job_url(j["verificationEvidenceUrl"]): j for j in old if j.get("verificationEvidenceUrl")})
     for candidate in verified_jobs:
         link = job_url(candidate["url"])
         if link in verified_urls:
             existing = verified_urls[link]
-            existing.update({k: candidate[k] for k in ("verifiedAt", "verificationLevel", "verificationEvidenceUrl", "active")})
+            existing.update({k: candidate[k] for k in (
+                "verifiedAt", "verificationLevel", "verificationEvidenceUrl", "active", "remote", "workMode", "checks")})
+            for key in ("contract", "salary"):
+                if candidate[key] not in ("Da verificare", "Non indicata"):
+                    existing[key] = candidate[key]
             continue
         if candidate["id"] in ids or link in links or semantic(candidate) in known:
             continue

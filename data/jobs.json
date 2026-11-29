@@ -1,7 +1,163 @@
 {
-  "generatedAt": "2026-11-29T22:43:40.227473Z",
+  "generatedAt": "2026-11-29T22:58:15.552372+00:00",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
+    {
+      "id": "indeed-3d1607fa9b776394",
+      "company": "societa agricola alte srl",
+      "title": "Segreteria commerciale",
+      "location": "Montalcino",
+      "category": "Sales Support",
+      "url": "https://it.indeed.com/viewjob?jk=3d1607fa9b776394",
+      "workMode": "In presenza",
+      "contract": "Full-time",
+      "salary": "Non indicata",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-29",
+      "firstSeenAt": "2026-11-29T22:56:45.575171+00:00",
+      "firstSeenRun": "Ricerca Indeed",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
+      "source": "Indeed Italia",
+      "summary": "idati di entrambi i sessi, in conformità alle leggi 903/77 e 125/91. Contratto di lavoro: Tempo pieno Esperienza: impiegato/a back office commerciale: 2 anni (Preferenziale) Lingua: Inglese (Preferenziale) Sede di lavoro: In presenza",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=3d1607fa9b776394"
+    },
+    {
+      "id": "indeed-1388735a4dd8327a",
+      "company": "DIME",
+      "title": "Addetto/a back office con ordini",
+      "location": "Massa",
+      "category": "Sales Support",
+      "url": "https://it.indeed.com/viewjob?jk=1388735a4dd8327a",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Full-time",
+      "salary": "1450–1650 €/mese",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-29",
+      "firstSeenAt": "2026-11-29T22:56:45.575171+00:00",
+      "firstSeenRun": "Ricerca Indeed",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
+      "source": "Indeed Italia",
+      "summary": "orzo del team per le festività. Offerta e benefit: contratto diretto a tempo determinato, tempo pieno Retribuzione lorda mensile indicativa: 1450-1650 € Buoni pasto Formazione continua inserimento immediato Requisiti: diploma di scuola superiore adatt",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=1388735a4dd8327a"
+    },
+    {
+      "id": "indeed-36fa56f6c85dedf8",
+      "company": "AVANTGARDE S.R.L",
+      "title": "Backoffice & Marketing Junior",
+      "location": "Sesto Fiorentino",
+      "category": "Sales Support",
+      "url": "https://it.indeed.com/viewjob?jk=36fa56f6c85dedf8",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Full-time",
+      "salary": "1.300 €/mese",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-29",
+      "firstSeenAt": "2026-11-29T22:56:45.575171+00:00",
+      "firstSeenRun": "Ricerca Indeed",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
+      "source": "Indeed Italia",
+      "summary": "differenza, invia subito il tuo CV e unisciti al team di Avantgarde! Contratto di lavoro: Tempo pieno, Tempo determinato Retribuzione: a partire da €1.300,00 al mese Benefit: Bevande gratis Cellulare aziendale Distributori automatici di snack e bevand",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=36fa56f6c85dedf8"
+    },
+    {
+      "id": "indeed-3e56734cfabc4e69",
+      "company": "Studio Carani e Pieroni Ingegneri associati",
+      "title": "Architetto/Ingegnere/Tender specialist",
+      "location": "Pisa",
+      "category": "Tender",
+      "url": "https://it.indeed.com/viewjob?jk=3e56734cfabc4e69",
+      "workMode": "In presenza",
+      "contract": "Full-time",
+      "salary": "Non indicata",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-29",
+      "firstSeenAt": "2026-11-29T22:56:45.575171+00:00",
+      "firstSeenRun": "Ricerca Indeed",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
+      "source": "Indeed Italia",
+      "summary": "Entra nel nostro team! Lo Studio Carani e Pieroni Ingegneri Associati amplia il proprio gruppo di lavoro e ricerca tre figure professionali: 01 | Architetto / Ingegnere Progettazione e direzione lavori 02 | Ingegnere str",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=3e56734cfabc4e69"
+    },
+    {
+      "id": "indeed-a12859601c88fe57",
+      "company": "Fimer Group",
+      "title": "TECHNICAL SALES SUPPORT SPECIALIST",
+      "location": "Terranuova Bracciolini",
+      "category": "Sales Support",
+      "url": "https://it.indeed.com/viewjob?jk=a12859601c88fe57",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Full-time",
+      "salary": "35000–40000 €/anno",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-29",
+      "firstSeenAt": "2026-11-29T22:56:45.575171+00:00",
+      "firstSeenRun": "Ricerca Indeed",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
+      "source": "Indeed Italia",
+      "summary": "Location: Terranuova Bracciolini (AR) Italy Function: Service Corporate Local Org Unit: Sales Reporting Line: Service Manager Employment Contract Type: Permanent Other: Availability to travel in Italy and Abroad Educatio",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=a12859601c88fe57"
+    },
+    {
+      "id": "indeed-983520f7b5b4b78c",
+      "company": "Baker Hughes",
+      "title": "Tender Manager / Sales Specialist - Proposals (d/f/m)",
+      "location": "Firenze",
+      "category": "Tender",
+      "url": "https://it.indeed.com/viewjob?jk=983520f7b5b4b78c",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Full-time",
+      "salary": "Non indicata",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-29",
+      "firstSeenAt": "2026-11-29T22:56:45.575171+00:00",
+      "firstSeenRun": "Ricerca Indeed",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
+      "source": "Indeed Italia",
+      "summary": "Are you passionate about being part of a successful team? Are you excited by the prospect of working for an industry leader in Energy Technology? Join our team! Our Industry & Energy Technology (IET) team provides indust",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 8.6,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=983520f7b5b4b78c"
+    },
     {
       "id": "feed-fe214b9010453ba3e9",
       "company": "LaunchDarkly",
@@ -10439,28 +10595,29 @@
       "id": "betamotor-addetto-backoffice-commerciale-rignano-527ad72fe41afc8e",
       "date": "2026-09-28",
       "company": "Betamotor",
-      "title": "Addetto Back Office Commerciale",
-      "location": "Rignano sull'Arno (FI)",
-      "workMode": "Non dichiarato",
-      "contract": "Tempo indeterminato · full time",
-      "salary": "Non dichiarato",
+      "title": "Addetto backoffice commerciale",
+      "location": "Rignano sull'Arno",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Full-time",
+      "salary": "Non indicata",
       "category": "Sales Support",
-      "score": 7.8,
-      "source": "Indeed / Betamotor",
+      "score": 7.5,
+      "source": "Indeed Italia",
       "url": "https://it.indeed.com/viewjob?jk=527ad72fe41afc8e",
-      "summary": "Gestione ordini a fornitori e clienti internazionali, pratiche d'importazione, fatturazione, pagamenti, insoluti e coordinamento delle attività di marketing.",
+      "summary": "Area Commerciale Sede di lavoro Rignano sull’Arno (FI) Tipologia di contratto Full time indeterminato Descrizione delle attività Gestione ordini presso fornitori per moto e ricambi e relative pratiche di importazione. Gestione ed evasion",
       "checks": [
-        "Richiesta esperienza nel back office commerciale",
-        "Richieste ottima conoscenza di inglese e tedesco",
-        "Verificare modalità di lavoro"
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
       ],
       "remote": false,
-      "active": false,
+      "active": true,
       "firstSeenAt": "2026-09-28T08:05:34+02:00",
       "firstSeenRun": "08:00",
-      "verifiedAt": "",
+      "verifiedAt": "2026-11-29T22:56:45.575171+00:00",
       "verificationUrl": "",
-      "postedAt": ""
+      "postedAt": "",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=527ad72fe41afc8e"
     },
     {
       "id": "gigroup-back-office-commerciale-monteroni-1368611",
@@ -21296,6 +21453,24 @@
           }
         ],
         "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate."
+      },
+      "manual_indeed_fulltime": {
+        "startedAt": "2026-11-29T22:56:45.575171+00:00",
+        "completedAt": "2026-11-29T22:58:15.552372+00:00",
+        "engine": "indeed_connector",
+        "status": "partial",
+        "sourcesChecked": [
+          "Indeed Italia"
+        ],
+        "sourcesVerified": [
+          "Indeed Italia"
+        ],
+        "requiredSourcesTotal": 1,
+        "requiredSourcesChecked": 1,
+        "specificJobPagesVerified": 7,
+        "newJobs": 6,
+        "updatedJobs": 1,
+        "note": "Ricerca straordinaria per parole chiave. Schede originali controllate; risultati paginati con copertura parziale."
       }
     }
   },
