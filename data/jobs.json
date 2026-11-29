@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:17:10.892705Z",
+  "generatedAt": "2026-11-29T12:27:11.214185Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
@@ -18554,20 +18554,22 @@
       "09:30": {
         "scheduledFor": "2026-11-29T09:30:00+01:00",
         "engine": "github_backup",
-        "startedAt": "2026-11-29T12:26:45.611162Z",
-        "completedAt": "2026-11-29T12:26:58.561604Z",
-        "status": "failed",
+        "startedAt": "2026-11-29T12:27:11.214185Z",
+        "completedAt": "2026-11-29T12:27:18.819897Z",
+        "status": "partial",
         "coverageMode": "tuscany_core_catalog",
         "requiredSourcesTotal": 4,
-        "requiredSourcesChecked": 0,
-        "sourcesExplored": 0,
-        "sourcesChecked": [],
-        "directSourcesChecked": [],
-        "siteRestrictedSourcesChecked": [],
-        "indexedFallbackSourcesChecked": [],
-        "sourcesUnavailable": [
+        "requiredSourcesChecked": 1,
+        "sourcesExplored": 1,
+        "sourcesChecked": [
           "LinkedIn Jobs"
         ],
+        "directSourcesChecked": [],
+        "siteRestrictedSourcesChecked": [],
+        "indexedFallbackSourcesChecked": [
+          "LinkedIn Jobs"
+        ],
+        "sourcesUnavailable": [],
         "queriesRun": 67,
         "primaryPortalAttempts": {
           "LinkedIn Jobs": 1,
@@ -18581,7 +18583,7 @@
           "LinkedIn Jobs": {
             "source": "LinkedIn Jobs",
             "method": "native_channel_terminal",
-            "checkedAt": "2026-11-29T12:26:45.922178+00:00",
+            "checkedAt": "2026-11-29T12:27:11.941508+00:00",
             "plannedQueries": 165,
             "attemptedQueries": 1,
             "deferredQueries": 164,
@@ -18656,16 +18658,17 @@
             "query": "tender office",
             "area": "Toscana, Italia",
             "method": "direct_public_cards",
-            "checkedAt": "2026-11-29T12:26:45.780335+00:00",
+            "checkedAt": "2026-11-29T12:27:11.407830+00:00",
             "evidenceUrls": [
               "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tender+office&location=Toscana%2C+Italia&start=0&sortBy=DD"
             ],
-            "outcome": "unavailable: HTTP Error 429: Too Many Requests"
+            "outcome": "success: 10 public vacancy cards",
+            "candidateLinksFound": 10
           },
           {
             "source": "LinkedIn Jobs",
             "method": "native_channel_terminal",
-            "checkedAt": "2026-11-29T12:26:45.922178+00:00",
+            "checkedAt": "2026-11-29T12:27:11.941508+00:00",
             "plannedQueries": 165,
             "attemptedQueries": 1,
             "deferredQueries": 164,
@@ -18677,7 +18680,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Firenze Toscana",
             "area": "Firenze Toscana",
-            "checkedAt": "2026-11-29T12:26:45.923345+00:00",
+            "checkedAt": "2026-11-29T12:27:11.942665+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18689,7 +18692,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Arezzo Toscana",
             "area": "Arezzo Toscana",
-            "checkedAt": "2026-11-29T12:26:45.923667+00:00",
+            "checkedAt": "2026-11-29T12:27:11.943034+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18701,7 +18704,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Grosseto Toscana",
             "area": "Grosseto Toscana",
-            "checkedAt": "2026-11-29T12:26:45.923934+00:00",
+            "checkedAt": "2026-11-29T12:27:11.943365+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18713,7 +18716,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Livorno Toscana",
             "area": "Livorno Toscana",
-            "checkedAt": "2026-11-29T12:26:45.924169+00:00",
+            "checkedAt": "2026-11-29T12:27:11.943722+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18725,7 +18728,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Lucca Toscana",
             "area": "Lucca Toscana",
-            "checkedAt": "2026-11-29T12:26:45.924419+00:00",
+            "checkedAt": "2026-11-29T12:27:11.944082+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18737,7 +18740,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Massa-Carrara Toscana",
             "area": "Massa-Carrara Toscana",
-            "checkedAt": "2026-11-29T12:26:45.924706+00:00",
+            "checkedAt": "2026-11-29T12:27:11.944402+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18749,7 +18752,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Pisa Toscana",
             "area": "Pisa Toscana",
-            "checkedAt": "2026-11-29T12:26:46.021279+00:00",
+            "checkedAt": "2026-11-29T12:27:12.138803+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18761,7 +18764,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Pistoia Toscana",
             "area": "Pistoia Toscana",
-            "checkedAt": "2026-11-29T12:26:46.023432+00:00",
+            "checkedAt": "2026-11-29T12:27:12.140953+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18773,7 +18776,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Prato Toscana",
             "area": "Prato Toscana",
-            "checkedAt": "2026-11-29T12:26:46.026420+00:00",
+            "checkedAt": "2026-11-29T12:27:12.141449+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18785,7 +18788,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Siena Toscana",
             "area": "Siena Toscana",
-            "checkedAt": "2026-11-29T12:26:46.039389+00:00",
+            "checkedAt": "2026-11-29T12:27:12.149454+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18797,7 +18800,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Toscana",
             "area": "Toscana",
-            "checkedAt": "2026-11-29T12:26:46.053175+00:00",
+            "checkedAt": "2026-11-29T12:27:12.153084+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18809,7 +18812,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Valdarno Toscana",
             "area": "Valdarno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.064067+00:00",
+            "checkedAt": "2026-11-29T12:27:12.170532+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18821,7 +18824,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Firenze Toscana",
             "area": "Firenze Toscana",
-            "checkedAt": "2026-11-29T12:26:46.113832+00:00",
+            "checkedAt": "2026-11-29T12:27:12.228841+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18833,7 +18836,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Arezzo Toscana",
             "area": "Arezzo Toscana",
-            "checkedAt": "2026-11-29T12:26:46.125446+00:00",
+            "checkedAt": "2026-11-29T12:27:12.240474+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18845,7 +18848,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Grosseto Toscana",
             "area": "Grosseto Toscana",
-            "checkedAt": "2026-11-29T12:26:46.136802+00:00",
+            "checkedAt": "2026-11-29T12:27:12.242274+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18857,7 +18860,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Livorno Toscana",
             "area": "Livorno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.141613+00:00",
+            "checkedAt": "2026-11-29T12:27:12.276207+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18869,7 +18872,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Lucca Toscana",
             "area": "Lucca Toscana",
-            "checkedAt": "2026-11-29T12:26:46.167188+00:00",
+            "checkedAt": "2026-11-29T12:27:12.295849+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18881,7 +18884,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Massa-Carrara Toscana",
             "area": "Massa-Carrara Toscana",
-            "checkedAt": "2026-11-29T12:26:46.196444+00:00",
+            "checkedAt": "2026-11-29T12:27:12.306861+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18893,7 +18896,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Pisa Toscana",
             "area": "Pisa Toscana",
-            "checkedAt": "2026-11-29T12:26:46.205176+00:00",
+            "checkedAt": "2026-11-29T12:27:12.330066+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18905,7 +18908,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Pistoia Toscana",
             "area": "Pistoia Toscana",
-            "checkedAt": "2026-11-29T12:26:46.252050+00:00",
+            "checkedAt": "2026-11-29T12:27:12.330749+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18917,7 +18920,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Prato Toscana",
             "area": "Prato Toscana",
-            "checkedAt": "2026-11-29T12:26:46.259087+00:00",
+            "checkedAt": "2026-11-29T12:27:12.352014+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18929,7 +18932,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Siena Toscana",
             "area": "Siena Toscana",
-            "checkedAt": "2026-11-29T12:26:46.265771+00:00",
+            "checkedAt": "2026-11-29T12:27:12.380684+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18941,7 +18944,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Toscana",
             "area": "Toscana",
-            "checkedAt": "2026-11-29T12:26:46.281287+00:00",
+            "checkedAt": "2026-11-29T12:27:12.395747+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18953,7 +18956,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Valdarno Toscana",
             "area": "Valdarno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.319030+00:00",
+            "checkedAt": "2026-11-29T12:27:12.437467+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18965,7 +18968,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Firenze Toscana",
             "area": "Firenze Toscana",
-            "checkedAt": "2026-11-29T12:26:46.320036+00:00",
+            "checkedAt": "2026-11-29T12:27:12.440076+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18977,7 +18980,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Arezzo Toscana",
             "area": "Arezzo Toscana",
-            "checkedAt": "2026-11-29T12:26:46.349148+00:00",
+            "checkedAt": "2026-11-29T12:27:12.441160+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -18989,7 +18992,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Grosseto Toscana",
             "area": "Grosseto Toscana",
-            "checkedAt": "2026-11-29T12:26:46.357994+00:00",
+            "checkedAt": "2026-11-29T12:27:12.454197+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19001,7 +19004,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Livorno Toscana",
             "area": "Livorno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.372813+00:00",
+            "checkedAt": "2026-11-29T12:27:12.490108+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19013,7 +19016,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Lucca Toscana",
             "area": "Lucca Toscana",
-            "checkedAt": "2026-11-29T12:26:46.395570+00:00",
+            "checkedAt": "2026-11-29T12:27:12.532431+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19025,7 +19028,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Massa-Carrara Toscana",
             "area": "Massa-Carrara Toscana",
-            "checkedAt": "2026-11-29T12:26:46.417655+00:00",
+            "checkedAt": "2026-11-29T12:27:12.538613+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19037,7 +19040,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Pisa Toscana",
             "area": "Pisa Toscana",
-            "checkedAt": "2026-11-29T12:26:46.441322+00:00",
+            "checkedAt": "2026-11-29T12:27:12.567299+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19049,7 +19052,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Pistoia Toscana",
             "area": "Pistoia Toscana",
-            "checkedAt": "2026-11-29T12:26:46.457302+00:00",
+            "checkedAt": "2026-11-29T12:27:12.579167+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19061,7 +19064,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Prato Toscana",
             "area": "Prato Toscana",
-            "checkedAt": "2026-11-29T12:26:46.462140+00:00",
+            "checkedAt": "2026-11-29T12:27:12.586146+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19073,7 +19076,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Siena Toscana",
             "area": "Siena Toscana",
-            "checkedAt": "2026-11-29T12:26:46.472409+00:00",
+            "checkedAt": "2026-11-29T12:27:12.590193+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19085,7 +19088,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Toscana",
             "area": "Toscana",
-            "checkedAt": "2026-11-29T12:26:46.494688+00:00",
+            "checkedAt": "2026-11-29T12:27:12.627181+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19097,7 +19100,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Valdarno Toscana",
             "area": "Valdarno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.530459+00:00",
+            "checkedAt": "2026-11-29T12:27:12.636483+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19109,7 +19112,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Firenze Toscana",
             "area": "Firenze Toscana",
-            "checkedAt": "2026-11-29T12:26:46.574708+00:00",
+            "checkedAt": "2026-11-29T12:27:12.661295+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19121,7 +19124,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Arezzo Toscana",
             "area": "Arezzo Toscana",
-            "checkedAt": "2026-11-29T12:26:46.575247+00:00",
+            "checkedAt": "2026-11-29T12:27:12.692645+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19133,7 +19136,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Grosseto Toscana",
             "area": "Grosseto Toscana",
-            "checkedAt": "2026-11-29T12:26:46.581523+00:00",
+            "checkedAt": "2026-11-29T12:27:12.705415+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19145,7 +19148,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Livorno Toscana",
             "area": "Livorno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.590734+00:00",
+            "checkedAt": "2026-11-29T12:27:12.723856+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19157,7 +19160,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Lucca Toscana",
             "area": "Lucca Toscana",
-            "checkedAt": "2026-11-29T12:26:46.592784+00:00",
+            "checkedAt": "2026-11-29T12:27:12.736147+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19169,7 +19172,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Massa-Carrara Toscana",
             "area": "Massa-Carrara Toscana",
-            "checkedAt": "2026-11-29T12:26:46.665671+00:00",
+            "checkedAt": "2026-11-29T12:27:12.745557+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19181,7 +19184,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Pisa Toscana",
             "area": "Pisa Toscana",
-            "checkedAt": "2026-11-29T12:26:46.685729+00:00",
+            "checkedAt": "2026-11-29T12:27:12.789694+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19193,7 +19196,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Pistoia Toscana",
             "area": "Pistoia Toscana",
-            "checkedAt": "2026-11-29T12:26:46.686654+00:00",
+            "checkedAt": "2026-11-29T12:27:12.797387+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19205,7 +19208,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Prato Toscana",
             "area": "Prato Toscana",
-            "checkedAt": "2026-11-29T12:26:46.693518+00:00",
+            "checkedAt": "2026-11-29T12:27:12.810788+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19217,7 +19220,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Siena Toscana",
             "area": "Siena Toscana",
-            "checkedAt": "2026-11-29T12:26:46.706543+00:00",
+            "checkedAt": "2026-11-29T12:27:12.821172+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19229,7 +19232,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Toscana",
             "area": "Toscana",
-            "checkedAt": "2026-11-29T12:26:46.715623+00:00",
+            "checkedAt": "2026-11-29T12:27:12.828498+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19241,7 +19244,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Valdarno Toscana",
             "area": "Valdarno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.785393+00:00",
+            "checkedAt": "2026-11-29T12:27:12.850062+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19253,7 +19256,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Firenze Toscana",
             "area": "Firenze Toscana",
-            "checkedAt": "2026-11-29T12:26:46.804562+00:00",
+            "checkedAt": "2026-11-29T12:27:12.881699+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19265,7 +19268,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Arezzo Toscana",
             "area": "Arezzo Toscana",
-            "checkedAt": "2026-11-29T12:26:46.813344+00:00",
+            "checkedAt": "2026-11-29T12:27:12.914245+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19277,7 +19280,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Grosseto Toscana",
             "area": "Grosseto Toscana",
-            "checkedAt": "2026-11-29T12:26:46.819951+00:00",
+            "checkedAt": "2026-11-29T12:27:12.914960+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19289,7 +19292,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Livorno Toscana",
             "area": "Livorno Toscana",
-            "checkedAt": "2026-11-29T12:26:46.842669+00:00",
+            "checkedAt": "2026-11-29T12:27:12.922942+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19301,7 +19304,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Lucca Toscana",
             "area": "Lucca Toscana",
-            "checkedAt": "2026-11-29T12:26:46.846830+00:00",
+            "checkedAt": "2026-11-29T12:27:12.936450+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19313,7 +19316,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Massa-Carrara Toscana",
             "area": "Massa-Carrara Toscana",
-            "checkedAt": "2026-11-29T12:26:46.907337+00:00",
+            "checkedAt": "2026-11-29T12:27:12.963364+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19325,7 +19328,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Pisa Toscana",
             "area": "Pisa Toscana",
-            "checkedAt": "2026-11-29T12:26:46.910401+00:00",
+            "checkedAt": "2026-11-29T12:27:12.994520+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19337,7 +19340,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Pistoia Toscana",
             "area": "Pistoia Toscana",
-            "checkedAt": "2026-11-29T12:26:46.926852+00:00",
+            "checkedAt": "2026-11-29T12:27:13.021365+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19349,7 +19352,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Prato Toscana",
             "area": "Prato Toscana",
-            "checkedAt": "2026-11-29T12:26:46.934354+00:00",
+            "checkedAt": "2026-11-29T12:27:13.040364+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19361,7 +19364,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Siena Toscana",
             "area": "Siena Toscana",
-            "checkedAt": "2026-11-29T12:26:46.935285+00:00",
+            "checkedAt": "2026-11-29T12:27:13.059655+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19373,7 +19376,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Toscana",
             "area": "Toscana",
-            "checkedAt": "2026-11-29T12:26:46.937270+00:00",
+            "checkedAt": "2026-11-29T12:27:13.062624+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19385,7 +19388,7 @@
             "source": "LinkedIn Jobs",
             "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Valdarno Toscana",
             "area": "Valdarno Toscana",
-            "checkedAt": "2026-11-29T12:26:47.004745+00:00",
+            "checkedAt": "2026-11-29T12:27:13.088637+00:00",
             "method": "indexed_public_discovery",
             "candidateLinksFound": 0,
             "evidenceUrls": [
@@ -19396,12 +19399,12 @@
           {
             "source": "LinkedIn Jobs",
             "method": "individual_detail_verification",
-            "checkedAt": "2026-11-29T12:26:47.108945+00:00",
-            "candidateLinksFound": 0,
-            "specificJobPagesAttempted": 0,
+            "checkedAt": "2026-11-29T12:27:13.254644+00:00",
+            "candidateLinksFound": 10,
+            "specificJobPagesAttempted": 1,
             "specificJobPagesOpened": 0,
-            "specificJobPagesErrors": 0,
-            "specificJobPagesDeferred": 0,
+            "specificJobPagesErrors": 1,
+            "specificJobPagesDeferred": 9,
             "specificJobPagesVerified": 0,
             "blockedHttpStatus": 429,
             "indexedFallback": true,
@@ -19410,7 +19413,7 @@
           {
             "source": "LinkedIn Jobs",
             "method": "catalog_source_individual_vacancy_probe",
-            "checkedAt": "2026-11-29T12:26:47.109205+00:00",
+            "checkedAt": "2026-11-29T12:27:13.254933+00:00",
             "candidateLinksFound": 0,
             "specificJobPagesOpened": 0,
             "specificJobPagesVerified": 0,
@@ -19420,7 +19423,7 @@
           {
             "source": "Randstad Italia",
             "method": "catalog_source_individual_vacancy_probe",
-            "checkedAt": "2026-11-29T12:26:47.109326+00:00",
+            "checkedAt": "2026-11-29T12:27:13.255118+00:00",
             "candidateLinksFound": 19,
             "specificJobPagesOpened": 19,
             "specificJobPagesVerified": 0,
@@ -19436,7 +19439,7 @@
           {
             "source": "Gi Group",
             "method": "catalog_source_individual_vacancy_probe",
-            "checkedAt": "2026-11-29T12:26:47.109468+00:00",
+            "checkedAt": "2026-11-29T12:27:13.255311+00:00",
             "candidateLinksFound": 0,
             "specificJobPagesOpened": 0,
             "specificJobPagesVerified": 0,
@@ -19451,7 +19454,7 @@
           {
             "source": "Michael Page Italia",
             "method": "catalog_source_individual_vacancy_probe",
-            "checkedAt": "2026-11-29T12:26:47.110017+00:00",
+            "checkedAt": "2026-11-29T12:27:13.255621+00:00",
             "candidateLinksFound": 1,
             "specificJobPagesOpened": 1,
             "specificJobPagesVerified": 0,
@@ -19465,7 +19468,8 @@
             "outcome": "unconfirmed: no verified original posting"
           }
         ],
-        "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate."
+        "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate.",
+        "directNewJobsIncluded": 0
       }
     }
   },
