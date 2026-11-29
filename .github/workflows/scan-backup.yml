@@ -12,6 +12,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'data/source_catalog.json'
       - 'scripts/scan_backup.py'
       - 'scripts/catalog_scout.py'
       - 'scripts/test_scan_recovery.py'
