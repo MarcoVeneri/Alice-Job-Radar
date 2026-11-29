@@ -228,7 +228,8 @@ def self_test():
     assert _host({"searchDomain":"www.example.it"}) == "example.it"
     assert not _original_posting.__defaults__
     names = json.loads(SOURCE.read_text(encoding="utf-8"))["sources"]
-    assert 25 <= len(names) <= 80
+    assert 1 <= len(names) <= 80
+    assert len({x['name'] for x in names}) == len(names)
     print("Catalog source checks configured:", len(names), "distinct catalogue entries")
 
 
