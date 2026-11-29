@@ -1,7 +1,7 @@
 {
-  "version": "tuscany-core-2026-11-29-r2",
+  "version": "tuscany-core-2026-11-29-r3",
   "mode": "tuscany-only",
-  "policy": "Only the four core sources are active. Direct vacancy discovery, original vacancy verification, Tuscany and hybrid/remote evidence. Do not equate HTTP 200 or indexed results with verified coverage. Indeed is suspended until an authorized channel returns real results.",
+  "policy": "Only the three validated core sources are active. Direct vacancy discovery, original vacancy verification, Tuscany and hybrid/remote evidence. Do not equate HTTP 200 or indexed results with verified coverage. Blocked sources are suspended until authorized access is verified.",
   "excluded": [
     {
       "name": "Indeed Italia",
@@ -10,6 +10,10 @@
     {
       "name": "InfoJobs Italia",
       "reason": "Servizio Italia chiuso dal 31/12/2025; non spendere tempo di scansione salvo verifica di eventuale riapertura/replacement ufficiale."
+    },
+    {
+      "name": "Michael Page Italia",
+      "reason": "Listing returned HTTP 200 but individual vacancy returned HTTP 403 in live server test; suspended."
     }
   ],
   "sources": [
@@ -30,13 +34,6 @@
       "type": "agency",
       "tier": "A",
       "url": "https://www.gigroup.it/offerte-lavoro/back-office-commerciale-jo/toscana-re/"
-    },
-    {
-      "name": "Michael Page Italia",
-      "type": "agency",
-      "tier": "A",
-      "url": "https://www.michaelpage.it/jobs/toscana",
-      "searchDomain": "michaelpage.it"
     }
   ]
 }
