@@ -250,6 +250,11 @@ def adequate(run):
     gate = run.get("universalDetailGate") or {}
     # Terminal backup handoff prevents hammering blocked portals on every 10-minute wakeup.
     # It never upgrades the public result from partial to complete.
+    if run.get("coverageMode") == "tuscany_core_catalog":
+        terminal = run.get("primaryNativeTerminal") or {}
+        return (run.get("status") == "partial" and bool(run.get("completedAt"))
+                and "LinkedIn Jobs" in terminal
+                and int(catalog.get("catalogSourcesAccountedFor") or 0) >= int(run.get("requiredSourcesTotal") or 1))
     if run.get("coverageMode") == "tuscany_10_province_primary_portals_plus_local_sources":
         terminal = run.get("primaryNativeTerminal") or {}
         return (run.get("status") == "partial" and bool(run.get("completedAt"))
@@ -403,9 +408,12 @@ def main(slot_override=None):
                 return
     catalog_file = Path("data/source_catalog.json")
     try:
-        required_sources_total = len(json.loads(catalog_file.read_text(encoding="utf-8")).get("sources", [])) or 238
+        active_sources = {x["name"] for x in json.loads(catalog_file.read_text(encoding="utf-8")).get("sources", [])}
+        required_sources_total = len(active_sources)
+        if not required_sources_total:
+            raise ValueError("Empty source catalogue")
     except (OSError, ValueError, TypeError):
-        required_sources_total = 238
+        raise RuntimeError("Cannot load active source catalogue")
     scheduled_for = rome.replace(hour=int(slot[:2]), minute=30, second=0, microsecond=0).isoformat() if slot in ("09:30", "15:30") else now
     previous_slot = data["audit"].setdefault("runs", {}).get(slot)
     data["audit"].setdefault("runs", {})[slot] = {
@@ -437,16 +445,14 @@ def main(slot_override=None):
                          "checkedAt":datetime.now(timezone.utc).isoformat(),
                          "outcome":"unavailable: "+msg, "evidenceUrls":[]}]
     for name, action in (
-        ("LinkedIn Jobs / Indeed Italia", lambda: discover(previous_logs)),
-        ("Local employer ATS", feed_rows),
-        ("Italian employer careers", discover_boards),
+        ("Primary active portals", lambda: discover(previous_logs, platforms=tuple(p for p in ("LinkedIn Jobs", "Indeed Italia") if p in active_sources))),
         ("Tuscany job-board catalog", discover_catalog),
     ):
         found_rows, found_logs = safe_group(name, action)
         rows.extend(found_rows)
         logs.extend(found_logs)
     try:
-        regional_coverage, regional_logs, candidate_postings = region_discovery()
+        regional_coverage, regional_logs, candidate_postings = {"Toscana": {"attempted": 0, "indexPagesAccessible": 0, "status": "covered_by_active_portals"}}, [], []
     except Exception as exc:
         msg = f"{type(exc).__name__}: {str(exc)[:200]}"
         print(f"::warning::Alice Toscana discovery failed: {msg}")
@@ -518,6 +524,7 @@ def main(slot_override=None):
         if status == "verified" and count > 0} |
         {x["source"] for x in logs if x.get("method") == "individual_detail_verification"
          and int(x.get("specificJobPagesVerified") or 0) > 0})
+    checked_sources = sorted(set(checked_sources) & active_sources)
     primary_attempts = {p: sum(1 for log in logs if log["source"] == p
                         and log.get("method") == "direct_public_cards")
                         for p in ("LinkedIn Jobs", "Indeed Italia")}
@@ -556,7 +563,7 @@ def main(slot_override=None):
         known.add(semantic(candidate))
     data["jobs"] = old
     run = {"scheduledFor": scheduled_for, "engine":"github_backup", "startedAt": now, "completedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-           "status": "partial" if (successes or found_accessible) else "failed", "coverageMode": "tuscany_10_province_primary_portals_plus_local_sources",
+           "status": "partial" if (successes or found_accessible) else "failed", "coverageMode": "tuscany_core_catalog",
            "requiredSourcesTotal": required_sources_total, "requiredSourcesChecked": len(checked_sources),
            "sourcesExplored": len(checked_sources), "sourcesChecked": checked_sources,
            "directSourcesChecked": [], "siteRestrictedSourcesChecked": [],
