@@ -1,19 +1,11 @@
 {
-  "version": "tuscany-core-2026-11-29-r3",
+  "version": "tuscany-keywords-2026-11-29-r4",
   "mode": "tuscany-only",
-  "policy": "Only the three validated core sources are active. Direct vacancy discovery, original vacancy verification, Tuscany and hybrid/remote evidence. Do not equate HTTP 200 or indexed results with verified coverage. Blocked sources are suspended until authorized access is verified.",
+  "policy": "Search by role keywords across Tuscany; include full-time, part-time, hybrid, remote, onsite and unspecified arrangements. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes.",
   "excluded": [
-    {
-      "name": "Indeed Italia",
-      "reason": "HTTP 403 and connector timeout; suspended until verified authorized access."
-    },
     {
       "name": "InfoJobs Italia",
       "reason": "Servizio Italia chiuso dal 31/12/2025; non spendere tempo di scansione salvo verifica di eventuale riapertura/replacement ufficiale."
-    },
-    {
-      "name": "Michael Page Italia",
-      "reason": "Listing returned HTTP 200 but individual vacancy returned HTTP 403 in live server test; suspended."
     }
   ],
   "sources": [
@@ -37,6 +29,83 @@
       "additionalUrls": [
         "https://www.gigroup.it/offerte-lavoro/responsabile-appalti-ed-offerte-responsabile-ufficio-gare-jo/toscana-re/"
       ]
+    },
+    {
+      "name": "Indeed Italia",
+      "searchDomain": "it.indeed.com",
+      "type": "generalist",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Adecco Italia",
+      "searchDomain": "adecco.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Manpower Italia",
+      "searchDomain": "manpower.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Synergie Italia",
+      "searchDomain": "synergie-italia.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Openjobmetis",
+      "searchDomain": "openjobmetis.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Michael Page Italia",
+      "searchDomain": "michaelpage.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Lavoro per Te Toscana",
+      "searchDomain": "lavoro.regione.toscana.it",
+      "type": "public",
+      "tier": "candidate",
+      "verificationRequired": true
     }
+  ],
+  "keywords": [
+    "tender office",
+    "ufficio gare",
+    "addetto gare",
+    "specialista gare",
+    "gare e appalti",
+    "bid specialist",
+    "bid manager",
+    "proposal specialist",
+    "proposal manager",
+    "sales support",
+    "senior sales support",
+    "back office commerciale",
+    "segreteria commerciale",
+    "sales operations"
+  ],
+  "provinces": [
+    "Firenze",
+    "Arezzo",
+    "Grosseto",
+    "Livorno",
+    "Lucca",
+    "Massa-Carrara",
+    "Pisa",
+    "Pistoia",
+    "Prato",
+    "Siena"
   ]
 }
