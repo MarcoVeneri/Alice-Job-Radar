@@ -574,7 +574,7 @@ def main(slot_override=None):
            "sourcesExplored": len(checked_sources), "sourcesChecked": checked_sources,
            "directSourcesChecked": [], "siteRestrictedSourcesChecked": [],
            "indexedFallbackSourcesChecked": [x["source"] for x in successes],
-           "sourcesUnavailable": sorted({x["source"] for x in logs if str(x.get("outcome", "")).startswith("unavailable:")} - {x["source"] for x in successes}),
+           "sourcesUnavailable": candidate_source_blocked,
            "queriesRun": len(logs) + len(regional_logs) + len(candidate_postings),
            "primaryPortalAttempts":primary_attempts,
            "primaryPortalVerified":primary_verified,
@@ -616,15 +616,9 @@ def main(slot_override=None):
                "deferredAfterCap":sum(n for (src, status), n in gate_counts.items() if status == "deferred_after_cap"),
                "aggregatorOnlyNotPublished":len(checked_regional)-len(verified_regional),
            },
-           "specificJobPagesOpened":len(candidate_postings)+sum(
-               log.get("specificJobPagesOpened", 0) for log in logs)
-               +sum(n for (src,status),n in gate_counts.items()
-                    if src not in ("LinkedIn Jobs", "Indeed Italia")
-                    and status not in ("filtered_by_role_or_location","deferred_after_cap")),
-           "specificJobPagesVerified":len(verified_regional)+sum(
-               log.get("specificJobPagesVerified", 0) for log in logs)
-               +sum(n for (src,status),n in gate_counts.items()
-                    if src not in ("LinkedIn Jobs", "Indeed Italia") and status == "verified"),
+           "specificJobPagesOpened":len(candidate_postings) + sum(
+               log.get("specificJobPagesOpened", 0) for log in logs),
+           "specificJobPagesVerified":len({job_url(j["url"]) for j in verified_jobs + verified_regional}),
            "excludedUnconfirmedSmartWorking":len(checked_regional)-len(verified_regional),
            "newRegionalJobs":regional_added,
            "newJobs":len(added),

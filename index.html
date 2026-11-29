@@ -12,7 +12,7 @@
 <link rel="manifest" href="./manifest.webmanifest?v=647">
 <link rel="apple-touch-icon" href="./icon.svg?v=647">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=660"></script>
+<script src="./scan-clock.js?v=661"></script>
 <script src="./config.js?v=647"></script>
 <script src="./audit-fix.js?v=655"></script>
 <style>
@@ -880,7 +880,7 @@ setInterval(()=>{if(document.visibilityState==="visible")load()},60*1000);
 if('serviceWorker' in navigator){
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=660',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=661',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
