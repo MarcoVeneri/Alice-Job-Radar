@@ -266,7 +266,7 @@ def _search_indeed(pair):
         return log, []
 
 
-def discover(previous_logs=()):
+def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
     """Stop a blocked native channel and hand off to independent authorized search."""
     pairs = [(term, area) for term in TERMS for area in AREAS]
     linkedin, indeed = {}, {}
@@ -303,10 +303,10 @@ def discover(previous_logs=()):
                      "outcome": ("unavailable: native channel HTTP " + str(d["blocked"]) + "; use independent authorized connector/web discovery"
                                  if d.get("blocked") else "native channel finished; inspect individual outcomes")})
         return d, visited
-    li_d, li_seen = native("LinkedIn Jobs", _search_linkedin, _linked_job, linkedin, linked)
-    in_d, in_seen = native("Indeed Italia", _search_indeed, _indeed_job, indeed, verified_indeed)
+    li_d, li_seen = native("LinkedIn Jobs", _search_linkedin, _linked_job, linkedin, linked) if "LinkedIn Jobs" in platforms else ({}, set())
+    in_d, in_seen = native("Indeed Italia", _search_indeed, _indeed_job, indeed, verified_indeed) if "Indeed Italia" in platforms else ({}, set())
     from indexed_jobs import discover_indexed
-    indexed_li, indexed_indeed, indexed_logs = discover_indexed()
+    indexed_li, indexed_indeed, indexed_logs = discover_indexed(platforms=platforms)
     logs.extend(indexed_logs)
     for ident, area in indexed_li.items():
         linkedin.setdefault(ident, area)
@@ -317,6 +317,8 @@ def discover(previous_logs=()):
         ("LinkedIn Jobs", linkedin, li_seen, li_d, _linked_job, linked),
         ("Indeed Italia", indeed, in_seen, in_d, _indeed_job, verified_indeed),
     ):
+        if provider not in platforms:
+            continue
         for key, value in found.items():
             if d.get("blocked"):
                 break
