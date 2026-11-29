@@ -12,7 +12,7 @@
 <link rel="manifest" href="./manifest.webmanifest?v=647">
 <link rel="apple-touch-icon" href="./icon.svg?v=647">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=656"></script>
+<script src="./scan-clock.js?v=660"></script>
 <script src="./config.js?v=647"></script>
 <script src="./audit-fix.js?v=655"></script>
 <style>
@@ -754,7 +754,9 @@ function romeDateKey(d=new Date()){
 function auditSummary(r){
  const n=v=>Number.isFinite(Number(v))&&Number(v)>=0&&v!=null&&v!==""?Math.floor(Number(v)):0;
  const c=Array.isArray(r.sourcesChecked)?r.sourcesChecked.length:0;
- return {total:n(r.requiredSourcesTotal)||238,explored:Math.max(c,n(r.sourcesExplored)),queries:n(r.queriesRun),newJobs:n(r.newJobs)};
+ const total=n(r.requiredSourcesTotal);
+ const verified=Array.isArray(r.sourcesVerified)?new Set(r.sourcesVerified).size:Math.max(c,n(r.sourcesExplored));
+ return {total:total||"?",explored:total?Math.min(verified,total):verified,queries:n(r.queriesRun),newJobs:n(r.newJobs)};
 }
 function renderAudit(audit){
  const today=romeDateKey(),runs=audit?.date===today?audit.runs||{}:{};
@@ -866,7 +868,7 @@ setInterval(()=>{if(document.visibilityState==="visible")load()},60*1000);
 if('serviceWorker' in navigator){
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=658',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=660',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
