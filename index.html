@@ -436,14 +436,7 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
  .runChip .runSummary{white-space:normal;overflow-wrap:anywhere}
 }
 </style>
-<script id="alice-build-647">
-(function(){
-  try{
-    const u=new URL(location.href);
-    if(u.searchParams.get('ajr')!=='654'){u.searchParams.set('ajr','654');location.replace(u.toString());return;}
-  }catch(e){}
-})();
-</script>
+
 </head>
 <body>
 <main class="app">
@@ -535,7 +528,7 @@ function jobRow(id,patch={}){
 }
 async function remoteRows(){
  const r=await fetch(syncEndpoint("?select=job_id,status,saved,applied,applied_at,dismissed,dismissed_at,company,title,url,updated_at"),{
-  headers:syncHeaders(),cache:"no-store"
+  headers:syncHeaders(),cache:"no-store",signal:AbortSignal.timeout(4500)
  });
  if(!r.ok)throw Error("sync read "+r.status);
  return await r.json();
