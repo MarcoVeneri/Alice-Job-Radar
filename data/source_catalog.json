@@ -1,5 +1,5 @@
 {
-  "version": "tuscany-core-2026-11-29",
+  "version": "tuscany-core-2026-11-29-r2",
   "mode": "tuscany-only",
   "policy": "Only the four core sources are active. Direct vacancy discovery, original vacancy verification, Tuscany and hybrid/remote evidence. Do not equate HTTP 200 or indexed results with verified coverage. Indeed is suspended until an authorized channel returns real results.",
   "excluded": [
@@ -23,13 +23,13 @@
       "name": "Randstad Italia",
       "type": "agency",
       "tier": "A",
-      "url": "https://www.randstad.it/offerte-lavoro/q-ufficio-gare/"
+      "url": "https://www.randstad.it/offerte-lavoro/q-addetto-ufficio-gare/re-toscana/"
     },
     {
       "name": "Gi Group",
       "type": "agency",
       "tier": "A",
-      "url": "https://www.gigroup.it/offerte-lavoro/"
+      "url": "https://www.gigroup.it/offerte-lavoro/back-office-commerciale-jo/toscana-re/"
     },
     {
       "name": "Michael Page Italia",
