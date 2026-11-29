@@ -94,13 +94,18 @@
       const runs = {...(payload.audit?.date === day ? payload.audit.runs : {})};
       for (const {slot,run} of slots.value) {
         const primary = runs[slot];
-        const newListings = directJobs.filter(j => j.date === day && j.firstSeenRun === slot).length;
+        const newListings = directJobs.filter(j => {
+          if (j.date !== day) return false;
+          if (j.firstSeenRun === slot) return true;
+          const dt = new Date(j.firstSeenRun);
+          return !Number.isNaN(dt.getTime()) && new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(dt) === slot;
+        }).length;
         // Coordinated slot is the authoritative live audit, including running states.
         // Keep counts of direct, indexed and blocked sources separate.
         if (run.coordinationVersion >= 1) {
           runs[slot] = {...run,
             queriesRun: run.coordinatedQueries ?? run.queriesRun,
-            newJobs: listings.status === "fulfilled" ? newListings : (Number(run.newJobs || 0) + Number(run.coordination?.published || 0) + Number(run.coordination?.indeedPublished || 0))
+            newJobs: Math.max(newListings, Number(run.newJobs || 0), Number(run.coordination?.published || 0) + Number(run.coordination?.indeedPublished || 0))
           };
           continue;
         }
