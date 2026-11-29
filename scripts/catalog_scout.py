@@ -43,6 +43,17 @@ def _host(item) -> str:
     return domain.removeprefix("www.").strip(".")
 
 
+def is_original_url(url):
+    p = urlsplit(url)
+    h = (p.hostname or "").removeprefix("www.")
+    patterns = {
+        "randstad.it": r"^/offerte-lavoro/[^/]+_[a-f0-9-]{36}/?$",
+        "gigroup.it": r"^/offerte-lavoro-dettaglio/[^/]+/[0-9]+/?$",
+        "michaelpage.it": r"^/job-detail/",
+    }
+    return p.scheme == "https" and (h not in patterns or bool(re.search(patterns[h], p.path, re.I)))
+
+
 class ListingLinks(HTMLParser):
     def __init__(self, base):
         super().__init__()
@@ -67,7 +78,7 @@ class ListingLinks(HTMLParser):
         parsed = urlsplit(self.href)
         title = " ".join(self.label) + " " + parsed.path.replace("-", " ")
         if (parsed.scheme == "https" and parsed.hostname == urlsplit(self.base).hostname
-                and self.href != self.base and _role({"title": title})
+                and self.href != self.base and is_original_url(self.href) and _role({"title": title})
                 and self.href not in self.links):
             self.links.append(self.href)
         self.href = ""
@@ -101,12 +112,14 @@ def _rss_links(source):
             continue
         if host and not (parsed.hostname == host or parsed.hostname.endswith("." + host)):
             continue
-        if link not in out:
+        if is_original_url(link) and link not in out:
             out.append(link)
     return url, out
 
 
 def _original_posting(url, *, allow_publisher=True):
+    if not is_original_url(url):
+        return None
     page = _read(url)
     if BLOCKED.search(page[:3000]) or EXPIRED.search(page[:140000]):
         return None
@@ -228,6 +241,9 @@ def self_test():
     assert _host({"searchDomain":"www.example.it"}) == "example.it"
     assert not _original_posting.__defaults__
     names = json.loads(SOURCE.read_text(encoding="utf-8"))["sources"]
+    assert is_original_url("https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-ufficio-gare/123456/")
+    assert not is_original_url("https://www.gigroup.it/offerte-lavoro/toscana-re/")
+    assert not is_original_url("https://www.michaelpage.it/jobs/toscana")
     assert 1 <= len(names) <= 80
     assert len({x['name'] for x in names}) == len(names)
     print("Catalog source checks configured:", len(names), "distinct catalogue entries")
