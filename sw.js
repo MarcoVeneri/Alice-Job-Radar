@@ -1,6 +1,6 @@
-const VERSION="659";
-const CACHE=`alice-job-radar-native-v${VERSION}-tuscany659`;
-const SHELL=["./scan-clock.js?v=659","./?ajr=659","./index.html?ajr=659","./config.js?v=659","./audit-fix.js?v=659","./manifest.webmanifest?v=659","./icon.svg?v=659"];
+const VERSION="660";
+const CACHE=`alice-job-radar-native-v${VERSION}-tuscany660`;
+const SHELL=["./scan-clock.js?v=660","./?ajr=660","./index.html?ajr=660","./config.js?v=660","./audit-fix.js?v=660","./manifest.webmanifest?v=660","./icon.svg?v=660"];
 
 const FAST_CACHE=CACHE+"-fast1";
 const scope=new URL(self.registration.scope);
@@ -17,7 +17,7 @@ self.addEventListener("activate",e=>e.waitUntil((async()=>{
 self.addEventListener("fetch",e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=="GET"||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;
- const data=/\\.json$/i.test(u.pathname);
+ const data=/\.json$/i.test(u.pathname);
  const key=data?u.origin+u.pathname:keyFor(req);
  const c=caches.open(FAST_CACHE);
  const live=c.then(async cache=>{const res=await fetch(req,{cache:data?"no-store":"no-cache"});if(res.ok)await cache.put(key,res.clone());return res;});
