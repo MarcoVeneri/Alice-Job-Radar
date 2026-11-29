@@ -43,10 +43,10 @@
             const li = coordinated.portals?.LinkedIn;
             const indeed = coordinated.portals?.Indeed;
             line.textContent += " · LinkedIn " + (li?.successful ?? 0) + "/" + (li?.planned ?? 0) +
-              " · Indeed " + (indeed?.connector?.queriesSucceeded > 0 ? "API " + indeed.connector.queriesSucceeded + "/" + indeed.connector.queriesPlanned + " · " + indeed.connector.entriesRead + " annunci letti · " + indeed.connector.published + " pubblicati" : indeed?.connector?.status === "failed" || indeed?.connector?.status === "unavailable" ? "API indisponibile" : "API in attesa") +
+              (indeed ? " · Indeed " + (indeed?.connector?.queriesSucceeded > 0 ? "API " + indeed.connector.queriesSucceeded + "/" + indeed.connector.queriesPlanned + " · " + indeed.connector.entriesRead + " annunci letti · " + indeed.connector.published + " pubblicati" : indeed?.connector?.status === "failed" || indeed?.connector?.status === "unavailable" ? "API indisponibile" : "API in attesa") : "") +
               " · " + coordinated.detailsAttempted + "/" + coordinated.detailsTotal + " annunci controllati · " +
               coordinated.published + " pubblicati";
-          } else line.textContent += " · LinkedIn/Indeed: " + worker.searchesAttempted + "/" +
+          } else line.textContent += " · Ricerche dirette: " + worker.searchesAttempted + "/" +
             worker.searchesTotal + " ricerche dirette · " + worker.detailsAttempted + "/" +
             worker.detailsTotal + " annunci controllati · " + worker.published + " pubblicati";
         } else {
