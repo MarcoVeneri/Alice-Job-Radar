@@ -19,7 +19,13 @@
       "name": "Randstad Italia",
       "type": "agency",
       "tier": "A",
-      "url": "https://www.randstad.it/offerte-lavoro/q-addetto-ufficio-gare/re-toscana/"
+      "url": "https://www.randstad.it/offerte-lavoro/q-addetto-ufficio-gare/re-toscana/",
+      "additionalUrls": [
+        "https://www.randstad.it/offerte-lavoro/q-back-office-commerciale/re-toscana/",
+        "https://www.randstad.it/offerte-lavoro/q-sales-support/re-toscana/",
+        "https://www.randstad.it/offerte-lavoro/q-tender/re-toscana/",
+        "https://www.randstad.it/offerte-lavoro/q-segreteria-commerciale/re-toscana/"
+      ]
     },
     {
       "name": "Gi Group",
@@ -42,21 +48,24 @@
       "searchDomain": "adecco.it",
       "type": "agency",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "url": "https://www.adecco.it/it-it/offerte-lavoro/j-back-office-commerciale"
     },
     {
       "name": "Manpower Italia",
       "searchDomain": "manpower.it",
       "type": "agency",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "sitemap": "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
     },
     {
       "name": "Synergie Italia",
       "searchDomain": "synergie-italia.it",
       "type": "agency",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "sitemap": "https://www.synergie-italia.it/sitemap-jobs.xml"
     },
     {
       "name": "Openjobmetis",

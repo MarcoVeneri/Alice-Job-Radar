@@ -83,7 +83,7 @@ def normalize_catalog(data):
 
 def write_catalog(path, data):
     if "filterPolicy" in data:
-        data["filterPolicy"].update({"scope":"tuscany-only","version":"tuscany-2026-11-28","minimum":"explicit smart working / hybrid / remote and verified Tuscany site","preservedHistoricalJobs":True})
+        data["filterPolicy"].update({"scope":"tuscany-only","version":"tuscany-2026-11-28","minimum":"verified Tuscany site and explicit full-time or hybrid / remote work","preservedHistoricalJobs":True})
     normalize_catalog(data)
     path = Path(path)
     tmp = path.with_name(path.name + ".tmp")

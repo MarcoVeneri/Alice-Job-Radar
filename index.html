@@ -718,6 +718,7 @@ function render(){
     </div>
     <div class="offerStatus">${badges}</div>
     <div class="meta">
+      ${/full[ _-]?time|tempo pieno/i.test(j.contract||"")?'<span class="tag">Full-time</span>':''}
       <span class="tag">${esc(j.workMode||'Non indicato')}</span>
       <span class="tag">${esc(j.salary||'Retribuzione n.d.')}</span>
       <span class="tag">${esc(j.category)}</span>

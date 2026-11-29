@@ -16,6 +16,7 @@ from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
+from work_terms import employment_terms
 from tuscany_scope import in_tuscany
 from jobsora_extract import ROLE, clean
 from linkedin_search import MODE, NEGATIVE, EXPIRED, _json_ld_jobs
@@ -50,6 +51,7 @@ def is_original_url(url):
     patterns = {
         "randstad.it": r"^/offerte-lavoro/[^/]+_[a-f0-9-]{36}/?$",
         "gigroup.it": r"^/offerte-lavoro-dettaglio/[^/]+/[0-9]+/?$",
+        "adecco.it": r"^/it-it/(?:cerca-lavoro|offerte-lavoro)/.+[0-9][^/]*/*$",
         "michaelpage.it": r"^/job-detail/",
     }
     return p.scheme == "https" and (h not in patterns or bool(re.search(patterns[h], p.path, re.I)))
@@ -121,7 +123,7 @@ def _rss_links(source):
 def _original_posting(url, *, allow_publisher=True, listed=False):
     if not is_original_url(url):
         return None
-    page = _read(url)
+    page = _read(url, 2500000)
     if BLOCKED.search(page[:3000]) or EXPIRED.search(page[:140000]):
         return None
     for job in _json_ld_jobs(page):
@@ -148,10 +150,10 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
         details = clean(job.get("description"))
         mode_match = MODE.search(details)
         tele = str(job.get("jobLocationType") or "").upper() == "TELECOMMUTE"
-        if (not tele and not mode_match) or NEGATIVE.search(details):
+        negative = NEGATIVE.search(details)
+        terms = employment_terms(details, job.get("employmentType"), None if negative else mode_match, tele and not negative)
+        if not terms:
             continue
-        evidence = (details[max(0, mode_match.start()-100):mode_match.end()+150]
-                    if mode_match else details[:180])
         if not allow_publisher:
             # Some aggregators expose the original ATS URL in JobPosting.url.
             target = job.get("url")
@@ -170,12 +172,17 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
         annual = re.search(r"\bRAL\s*(?:di\s*)?[:€]?\s*(\d{1,3}(?:\.\d{3})+(?:,\d{2})?|\d{5,6})(?!\d)", details, re.I)
         if annual and float(annual[1].replace(".", "").replace(",", ".")) < 35000:
             continue
-        return {"salary": annual[1] + " €" if annual else "", "contract": clean(job.get("employmentType")),
-                "title": title, "company": company,
-                "place": place or "Italia / Europa (da confermare)",
-                "url": url, "details": evidence,
-                "mode": "Da remoto" if tele else "Ibrido/smart working",
-                "telecommuteEvidence": bool(tele)}
+        salary = annual[1] + " €" if annual else ""
+        pay = job.get("baseSalary") or {}
+        value = pay.get("value") if isinstance(pay, dict) else None
+        if isinstance(value, dict) and pay.get("currency") == "EUR":
+            upper = value.get("maxValue") or value.get("value")
+            if isinstance(upper, (int, float)) and value.get("unitText") == "YEAR":
+                if upper < 35000:
+                    continue
+                salary = str(value.get("minValue") or upper) + "–" + str(upper) + " €/anno"
+        return {**terms, "salary": salary,
+                "title": title, "company": company, "place": place, "url": url}
     return None
 
 
@@ -190,9 +197,22 @@ def _probe(item):
         log["outcome"] = "handled_by_primary_or_ats_adapter"
         return [], log
     links = []
+    sitemap = item.get("sitemap")
+    if sitemap:
+        log["evidenceUrls"].append(sitemap)
+        try:
+            root = ElementTree.fromstring(_read(sitemap, 12000000))
+            for entry in root.findall("{*}url"):
+                link = entry.findtext("{*}loc") or ""
+                slug = urlsplit(link).path.lower().replace("-", " ")
+                if urlsplit(link).hostname == urlsplit(sitemap).hostname and re.search(
+                    r"ufficio gare|gare e appalti|tender|bid manager|bid specialist|proposal|sales support|back ?office commerciale|segreteria commerciale", slug):
+                    links.append(link)
+        except (OSError, ValueError, ElementTree.ParseError) as exc:
+            log["sitemapError"] = str(exc)[:160]
     base = item.get("url")
     log["directOutcome"] = "no_configured_endpoint"
-    direct_links = []
+    direct_links = list(dict.fromkeys(links))
     for base in filter(None, [base, *item.get("additionalUrls", [])]):
         log["evidenceUrls"].append(base)
         try:
@@ -212,23 +232,26 @@ def _probe(item):
         log["indexError"] = str(exc)[:130]
     log["candidateLinksFound"] = len(links)
     rows = []
-    for link in links:
-        log["specificJobPagesAttempted"] = log.get("specificJobPagesAttempted", 0) + 1
+    kind = str(item.get("type", "")).lower()
+    publisher = kind in {"agency", "recruiter", "recruitment agency", "ats"} or (
+        kind.startswith("company") and "aggregator" not in kind)
+    def inspect_link(link):
         try:
-            # Aggregators are discovery sources; only publish an employer,
-            # recruiting agency, ATS, LinkedIn or Indeed application page.
-            kind = str(item.get("type", "")).lower()
-            publisher = (kind in {"agency", "recruiter", "recruitment agency", "ats"}
-                         or kind.startswith("company") and "aggregator" not in kind)
-            detail = _original_posting(link, allow_publisher=publisher, listed=link in direct_links)
+            return _original_posting(link, allow_publisher=publisher, listed=link in direct_links), None
+        except (OSError, ValueError) as exc:
+            return None, str(exc)[:130]
+    log["specificJobPagesAttempted"] = len(links)
+    with ThreadPoolExecutor(max_workers=4) as workers:
+        for link, (detail, error) in zip(links, workers.map(inspect_link, links)):
+            if error:
+                log.setdefault("detailErrors", []).append({"url": link, "error": error})
+                continue
             log["specificJobPagesOpened"] += 1
-            if detail:
+            if detail and in_tuscany(detail["place"]):
                 rows.append((name, "employer", detail))
                 log["specificJobPagesVerified"] += 1
-        except (OSError, ValueError) as exc:
-            log.setdefault("detailErrors", []).append({"url": link, "error": str(exc)[:130]})
-            continue
     log["outcome"] = ("success: verified original vacancy" if rows
+                      else "unavailable: " + log["sitemapError"] if log.get("sitemapError") and not links
                       else "unavailable: discovery failed" if "indexError" in log and not links
                       else "unavailable: native source blocked; index produced no links" if str(log["directOutcome"]).startswith("unavailable:") and not links
                       else "unconfirmed: no verified original posting")

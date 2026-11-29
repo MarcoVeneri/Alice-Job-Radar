@@ -161,7 +161,8 @@ def verify_candidate(candidate, kind, raw):
         return "unconfirmed", "not a valid individual vacancy URL"
     if not (candidate.get("company") and candidate.get("title") and _role(candidate)):
         return "unconfirmed", "role, title, or employer not confirmed"
-    if not candidate.get("remote") or not candidate.get("workMode"):
+    full_time = raw.get("fullTime") is True and candidate.get("contract") == "Full-time"
+    if not (full_time or candidate.get("remote")) or not candidate.get("workMode"):
         return "unconfirmed", "remote/hybrid not confirmed"
     if kind == "smartrecruiters":
         return _smartrecruiters(candidate, raw)
@@ -169,7 +170,7 @@ def verify_candidate(candidate, kind, raw):
         # These adapters opened the individual posting, parsed the full
         # description and confirmed its status and modality already.
         desc = str(raw.get("details") or "")
-        if not (_mode(desc) or raw.get("telecommuteEvidence") is True):
+        if not (full_time or _mode(desc) or raw.get("telecommuteEvidence") is True):
             return "unconfirmed", "source adapter lacks remote/hybrid evidence"
         return "verified", candidate["url"]
     # Generic feeds/aggregators are discovery only until the actual detail
@@ -197,7 +198,7 @@ def verify_many_mapped(entries, max_per_source=35):
             candidate["verificationLevel"] = "individual_original_posting"
             candidate["verificationEvidenceUrl"] = evidence
             candidate["checks"] = [
-                "Annuncio individuale, azienda, ruolo e smart working verificati alla fonte.",
+                "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
                 "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi.",
             ]
         return source, status, candidate if status == "verified" else None

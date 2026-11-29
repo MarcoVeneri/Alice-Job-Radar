@@ -15,6 +15,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from jobsora_extract import clean, field
+from work_terms import employment_terms
 from tuscany_scope import PROVINCES, in_tuscany
 
 TERMS = (
@@ -157,13 +158,13 @@ def _linked_job(item, diagnostics=None):
         if isinstance(address, dict):
             listed_location = clean(address.get("addressLocality") or address.get("addressRegion")) or listed_location
     mode = _verified_mode(desc)
-    if not (title and company and mode and in_tuscany(listed_location)):
+    terms = employment_terms(desc, jobs[0].get("employmentType") if jobs else "", mode)
+    if not (title and company and terms and in_tuscany(listed_location)):
         return None
     return {
         "title": title, "company": company, "place": listed_location,
         "url": "https://www.linkedin.com/jobs/view/" + ident,
-        "mode": "Smart working/ibrido documentato",
-        "details": desc[max(0, mode.start()-110):mode.end()+160],
+        **terms,
     }
 
 
@@ -187,7 +188,8 @@ def _indeed_job(key, diagnostics=None):
             continue
         desc = clean(job.get("description"))
         mode = _verified_mode(desc)
-        if not mode:
+        terms = employment_terms(desc, job.get("employmentType"), mode)
+        if not terms:
             continue
         location = job.get("jobLocation") or {}
         if isinstance(location, list):
@@ -208,8 +210,7 @@ def _indeed_job(key, diagnostics=None):
         return {
             "title": title, "company": company,
             "place": clean(address.get("addressLocality")) or "Italia",
-            "url": url, "mode": "Smart working/ibrido documentato",
-            "details": desc[max(0,mode.start()-110):mode.end()+160],
+            "url": url, **terms,
         }
     return None
 

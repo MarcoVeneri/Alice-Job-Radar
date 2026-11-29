@@ -152,7 +152,7 @@ def mapped_job(source, kind, raw, today, now):
     work_mode = "Da remoto"
     if kind in ("linkedin","employer"):
         title, company, place, url = (raw[k] for k in ("title","company","place","url"))
-        details, work_mode, remote = raw["details"], raw["mode"], True
+        details, work_mode, remote = raw["details"], raw["mode"], raw.get("remote", True)
         salary = raw.get("salary", "")
         contract = raw.get("contract", "")
     elif kind == "smartrecruiters":
@@ -200,10 +200,10 @@ def mapped_job(source, kind, raw, today, now):
         salary = text(raw.get("salary"))
         contract = text(raw.get("job_type"))
         remote = True
-    if not (title and company and url.startswith("https://") and (ROLE.search(title) or re.search(r"\b(?:ufficio gare|gare e appalti|segreteria commerciale|gestione ordini|supporto commerciale|sales operations|revenue operations|MICE|inside sales|amministrazione commerciale|ufficio commerciale|supporto alle vendite|supporto amministrativo|customer operations|vendor administration|contract administrator)\b", title, re.I))):
+    if not (title and company and url.startswith("https://") and (ROLE.search(title) or re.search(r"\b(?:backoffice|ufficio gare|gare e appalti|segreteria commerciale|gestione ordini|supporto commerciale|sales operations|revenue operations|MICE|inside sales|amministrazione commerciale|ufficio commerciale|supporto alle vendite|supporto amministrativo|customer operations|vendor administration|contract administrator)\b", title, re.I))):
         return None
     # Fail closed: regional presence and ambiguous geographic restrictions need manual verification.
-    if not remote or not in_tuscany(place):
+    if not (remote or raw.get("fullTime") is True) or not in_tuscany(place):
         return None
     parsed = urllib.parse.urlparse(url)
     if parsed.path.strip("/") in ("", "jobs", "careers", "remote-jobs"):
@@ -214,7 +214,9 @@ def mapped_job(source, kind, raw, today, now):
                 "Sales Support")
     score = 8.6 if re.search(r"firenze|toscana|italia|italy", place, re.I) else 7.5
     source_note = "Attiva nel feed API al momento del controllo; verificare requisiti e disponibilità prima della candidatura."
-    if kind == "linkedin":
+    if raw.get("fullTime"):
+        source_note = "Orario full-time documentato nella scheda originale."
+    elif kind == "linkedin":
         source_note = "Smart working documentato nella descrizione della posizione."
     return {"id": ("linkedin-" + url.rsplit("/", 1)[-1]) if kind == "linkedin" else f"feed-{key}", "company": company, "title": title,
             "location": place or "Remote (requisiti geografici da verificare)",
