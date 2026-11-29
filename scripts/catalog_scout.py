@@ -24,7 +24,7 @@ from verify_vacancies import _role, _eligible_country, _matching, BLOCKED
 
 IGNORED = {"LinkedIn Jobs", "Indeed Italia"}
 SOURCE = Path("data/source_catalog.json")
-QUERY_ROLES = '("ufficio gare" OR tender OR "PMO" OR "sales operations" OR "back office")'
+QUERY_ROLES = ("ufficio gare", "tender", "bid specialist", "proposal", "sales support", "back office commerciale", "segreteria commerciale")
 GENERIC = {"", "/", "/jobs", "/search", "/careers", "/lavoro"}
 
 
@@ -87,13 +87,14 @@ class ListingLinks(HTMLParser):
         self.href = ""
 
 
-def _rss_links(source):
+def _rss_links(source, keywords):
     host = _host(source)
     name = str(source.get("name") or "").strip()
     # One independent query per source: cannot equate a submitted request
     # with a checked or verified individual posting.
-    query = (f"site:{host} {QUERY_ROLES}" if host else
-             f'"{name}" (tender OR "ufficio gare" OR PMO)')
+    terms = " OR ".join(f'"{term}"' for term in keywords)
+    prefix = f"site:{host}" if host else f'"{name}"'
+    query = f"{prefix} ({terms})"
     query += ' (Toscana OR Firenze OR Arezzo OR Grosseto OR Livorno OR Lucca OR Massa OR Carrara OR Pisa OR Pistoia OR Prato OR Siena OR Valdarno)'
     url = "https://www.bing.com/search?" + urlencode({
         "format": "rss", "cc": "IT", "setlang": "it", "mkt": "it-IT", "q": query,
@@ -186,7 +187,7 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
     return None
 
 
-def _probe(item):
+def _probe(item, keywords=QUERY_ROLES):
     name = str(item.get("name") or "").strip()
     now = datetime.now(timezone.utc).isoformat()
     log = {"source": name, "method": "catalog_source_individual_vacancy_probe",
@@ -223,13 +224,14 @@ def _probe(item):
             log["directOutcome"] = "candidate_links" if links else "no_readable_role_links"
         except (OSError, ValueError) as exc:
             log["directOutcome"] = "unavailable: " + str(exc)[:130]
-    try:
-        search_url, indexed = _rss_links(item)
-        log["evidenceUrls"].append(search_url)
-        log["indexedLinksFound"] = len(indexed)
-        links = list(dict.fromkeys(links + indexed))
-    except Exception as exc:
-        log["indexError"] = str(exc)[:130]
+    for offset in range(0, len(keywords), 4):
+        try:
+            search_url, indexed = _rss_links(item, keywords[offset:offset+4])
+            log["evidenceUrls"].append(search_url)
+            log["indexedLinksFound"] = log.get("indexedLinksFound", 0) + len(indexed)
+            links = list(dict.fromkeys(links + indexed))
+        except Exception as exc:
+            log["indexError"] = str(exc)[:130]
     log["candidateLinksFound"] = len(links)
     rows = []
     kind = str(item.get("type", "")).lower()
@@ -259,12 +261,14 @@ def _probe(item):
 
 
 def discover_catalog(max_workers=12):
-    sources = json.loads(SOURCE.read_text(encoding="utf-8")).get("sources", [])
+    catalog = json.loads(SOURCE.read_text(encoding="utf-8"))
+    sources = catalog.get("sources", [])
+    keywords = catalog.get("keywords") or QUERY_ROLES
     if not isinstance(sources, list):
         return [], []
     # Every source is processed independently. No portal failure aborts a scan.
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
-        results = list(pool.map(_probe, sources))
+        results = list(pool.map(lambda source: _probe(source, keywords), sources))
     return ([row for rows, _ in results for row in rows],
             [log for _, log in results])
 

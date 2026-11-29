@@ -5,6 +5,20 @@ from scan_backup import ROME, due_slots
 from merge_scan_result import combine
 
 class RecoveryTests(unittest.TestCase):
+    def test_full_time_without_remote_reaches_catalogue(self):
+        from work_terms import employment_terms
+        from scan_backup import mapped_job
+        from verify_vacancies import verify_candidate
+        terms = employment_terms("Lavoro in presenza.", ["FULL_TIME"], None)
+        raw = dict(terms, title="Segreteria commerciale", company="Azienda",
+                   place="Montalcino", url="https://example.org/vacancy/123")
+        mapped = mapped_job("Agency", "employer", raw, "2026-11-29", "2026-11-29T12:00:00Z")
+        self.assertFalse(mapped["remote"])
+        self.assertEqual(mapped["contract"], "Full-time")
+        self.assertEqual(verify_candidate(mapped, "employer", raw)[0], "verified")
+        self.assertIsNone(mapped_job("Agency", "employer", dict(raw, place="Bologna"), "", ""))
+        self.assertIsNone(employment_terms("Orario da definire.", "", None))
+
     def test_missing_morning_is_not_lost_after_afternoon(self):
         for month in (1, 7, 11):
             now = datetime(2026, month, 17, 16, 5, tzinfo=ROME)
