@@ -129786,7 +129786,7 @@
   "filterPolicy": {
     "version": "tuscany-2026-11-28",
     "scope": "tuscany-only",
-    "minimum": "explicit smart working / hybrid / remote and verified Tuscany site",
+    "minimum": "verified Tuscany site and explicit full-time or hybrid / remote work",
     "excludedFromActive": 429,
     "preservedHistoricalJobs": true
   }
