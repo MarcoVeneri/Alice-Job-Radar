@@ -16,7 +16,9 @@ def merge(data, rows):
         ident = job['id']
         url = job_url(job['url'])
         if ident in by_id:
-            by_id[ident].update(job)
+            existing = by_id[ident]
+            if str(job.get("verifiedAt") or "") >= str(existing.get("verifiedAt") or ""):
+                existing.update(job)
         elif url not in urls:
             jobs.append(dict(job))
             by_id[ident] = jobs[-1]

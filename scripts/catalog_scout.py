@@ -16,6 +16,7 @@ from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
+from tuscany_scope import in_tuscany
 from jobsora_extract import ROLE, clean
 from linkedin_search import MODE, NEGATIVE, EXPIRED, _json_ld_jobs
 from verify_vacancies import _role, _eligible_country, _matching, BLOCKED
@@ -117,7 +118,7 @@ def _rss_links(source):
     return url, out
 
 
-def _original_posting(url, *, allow_publisher=True):
+def _original_posting(url, *, allow_publisher=True, listed=False):
     if not is_original_url(url):
         return None
     page = _read(url)
@@ -130,23 +131,25 @@ def _original_posting(url, *, allow_publisher=True):
         if not company or not title or not _role({"title": title}):
             continue
         expiry = str(job.get("validThrough") or "9999")[:10]
-        if expiry < date.today().isoformat():
+        address = job.get("jobLocation") or {}
+        if isinstance(address, list):
+            address = address[0] if address else {}
+        address = address.get("address", {}) if isinstance(address, dict) else {}
+        place = clean(address.get("addressLocality") or address.get("addressRegion"))
+        gi_group = urlsplit(url).hostname == "www.gigroup.it"
+        offer_id = urlsplit(url).path.rstrip("/").split("/")[-1]
+        apply_url = f"https://it.mygigroup.com/members/jobs/seek/viewoffer/{offer_id}"
+        listed_with_application = gi_group and listed and f'href="{apply_url}"' in page
+        # Gi Group emits this sentinel even for vacancies on its current board.
+        if expiry < date.today().isoformat() and not (expiry == "1970-04-01" and listed_with_application):
             continue
-        if not _eligible_country(job):
+        if not (_eligible_country(job) or gi_group and in_tuscany(place) and not address.get("addressCountry")):
             continue
         details = clean(job.get("description"))
         mode_match = MODE.search(details)
         tele = str(job.get("jobLocationType") or "").upper() == "TELECOMMUTE"
         if (not tele and not mode_match) or NEGATIVE.search(details):
             continue
-        loc = job.get("jobLocation") or {}
-        if isinstance(loc, list):
-            loc = loc[0] if loc else {}
-        place = ""
-        if isinstance(loc, dict):
-            address = loc.get("address") or {}
-            if isinstance(address, dict):
-                place = clean(address.get("addressLocality") or address.get("addressRegion"))
         evidence = (details[max(0, mode_match.start()-100):mode_match.end()+150]
                     if mode_match else details[:180])
         if not allow_publisher:
@@ -164,7 +167,11 @@ def _original_posting(url, *, allow_publisher=True):
             continue
         if not re.search(r"(?i)\b(apply|candidati|candidarsi|invia (?:il |la )?(?:cv|candidatura))\b", page):
             continue
-        return {"title": title, "company": company,
+        annual = re.search(r"\bRAL\s*(?:di\s*)?[:€]?\s*(\d{1,3}(?:\.\d{3})+(?:,\d{2})?|\d{5,6})(?!\d)", details, re.I)
+        if annual and float(annual[1].replace(".", "").replace(",", ".")) < 35000:
+            continue
+        return {"salary": annual[1] + " €" if annual else "", "contract": clean(job.get("employmentType")),
+                "title": title, "company": company,
                 "place": place or "Italia / Europa (da confermare)",
                 "url": url, "details": evidence,
                 "mode": "Da remoto" if tele else "Ibrido/smart working",
@@ -185,12 +192,14 @@ def _probe(item):
     links = []
     base = item.get("url")
     log["directOutcome"] = "no_configured_endpoint"
-    if base:
+    direct_links = []
+    for base in filter(None, [base, *item.get("additionalUrls", [])]):
         log["evidenceUrls"].append(base)
         try:
             parser = ListingLinks(base)
-            parser.feed(_read(base))
-            links = parser.links
+            parser.feed(_read(base, 2500000))
+            direct_links.extend(parser.links)
+            links = list(dict.fromkeys(direct_links))
             log["directOutcome"] = "candidate_links" if links else "no_readable_role_links"
         except (OSError, ValueError) as exc:
             log["directOutcome"] = "unavailable: " + str(exc)[:130]
@@ -211,12 +220,13 @@ def _probe(item):
             kind = str(item.get("type", "")).lower()
             publisher = (kind in {"agency", "recruiter", "recruitment agency", "ats"}
                          or kind.startswith("company") and "aggregator" not in kind)
-            detail = _original_posting(link, allow_publisher=publisher)
+            detail = _original_posting(link, allow_publisher=publisher, listed=link in direct_links)
             log["specificJobPagesOpened"] += 1
             if detail:
                 rows.append((name, "employer", detail))
                 log["specificJobPagesVerified"] += 1
-        except Exception:
+        except (OSError, ValueError) as exc:
+            log.setdefault("detailErrors", []).append({"url": link, "error": str(exc)[:130]})
             continue
     log["outcome"] = ("success: verified original vacancy" if rows
                       else "unavailable: discovery failed" if "indexError" in log and not links

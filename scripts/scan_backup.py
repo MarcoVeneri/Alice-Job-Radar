@@ -153,7 +153,8 @@ def mapped_job(source, kind, raw, today, now):
     if kind in ("linkedin","employer"):
         title, company, place, url = (raw[k] for k in ("title","company","place","url"))
         details, work_mode, remote = raw["details"], raw["mode"], True
-        salary = contract = ""
+        salary = raw.get("salary", "")
+        contract = raw.get("contract", "")
     elif kind == "smartrecruiters":
         location = raw.get("location") or {}
         if location.get("country", "").lower() != "it" or raw.get("visibility") != "PUBLIC":
@@ -552,8 +553,13 @@ def main(slot_override=None):
         links.add(link)
         known.add(key)
         regional_added += 1
+    verified_urls = {job_url(j["verificationEvidenceUrl"]): j for j in old if j.get("verificationEvidenceUrl")}
     for candidate in verified_jobs:
         link = job_url(candidate["url"])
+        if link in verified_urls:
+            existing = verified_urls[link]
+            existing.update({k: candidate[k] for k in ("verifiedAt", "verificationLevel", "verificationEvidenceUrl", "active")})
+            continue
         if candidate["id"] in ids or link in links or semantic(candidate) in known:
             continue
         old.insert(0, candidate)

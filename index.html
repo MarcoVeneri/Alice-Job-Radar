@@ -792,13 +792,25 @@ function renderAudit(audit){
  }
 }
 let loading=false;
+async function fetchCatalogue(){
+ for(const endpoint of [CFG.dataUrl, "./data/jobs.json"]){
+  try{
+   const url=new URL(endpoint,document.baseURI);
+   url.searchParams.set("t",Date.now());
+   const response=await fetch(url,{cache:"no-store",signal:AbortSignal.timeout(15000)});
+   if(response.ok){
+    const data=await response.json();
+    if(Array.isArray(data.jobs))return data;
+   }
+  }catch(e){console.warn("Catalogo non raggiungibile",endpoint,e)}
+ }
+ throw Error("Catalogo non disponibile");
+}
 async function load(){ if(loading)return;loading=true;ui.notice.classList.remove('show');
  if(ui.refreshBtn){ui.refreshBtn.disabled=true;ui.refreshBtn.classList.add("spinning")}
  try{
-   const sep=CFG.dataUrl.includes('?')?'&':'?';
-   const r=await fetch(CFG.dataUrl+sep+'t='+Date.now(),{cache:'no-store'});
-   if(!r.ok)throw Error('HTTP '+r.status);
-   const j=await window.mergeAliceClock(await r.json()); DATA=Array.isArray(j.jobs)?j.jobs:[]; AUDIT=j.audit||null; window.__MANUAL_REFRESH__=j.manualRefresh||null;
+   const catalogue=await fetchCatalogue();
+   const j=window.mergeAliceClock ? await window.mergeAliceClock(catalogue).catch(()=>catalogue) : catalogue; DATA=Array.isArray(j.jobs)?j.jobs:[]; AUDIT=j.audit||null; window.__MANUAL_REFRESH__=j.manualRefresh||null;
    await syncCycle();
    mergePersistedTrackedJobs();
    renderAudit(AUDIT);
@@ -807,7 +819,7 @@ async function load(){ if(loading)return;loading=true;ui.notice.classList.remove
    render();
  }catch(e){
    if(!DATA.length){
-     const local=await window.mergeAliceClock({});
+     const local=await window.mergeAliceClock?.({}).catch(()=>({})) || {};
      if(local.jobs?.length){DATA=local.jobs;AUDIT=local.audit;await syncCycle();mergePersistedTrackedJobs();renderAudit(AUDIT);window.paintAliceAudit?.(AUDIT,[],DATA);render()}
    }
    ui.notice.textContent='Non riesco a leggere i dati della ricerca. Riprova con ↻.';ui.notice.classList.add('show');

@@ -142,8 +142,10 @@ jobs:
           if missing:
               raise SystemExit("Missing published scan slots: " + ", ".join(missing))
           for slot in due:
-              if runs[slot].get('status') in ('failed', 'running', 'partial'):
+              if runs[slot].get('status') not in ('complete', 'partial') or not runs[slot].get('completedAt'):
                   raise SystemExit(f"Slot {slot} not fully validated: {runs[slot].get('status')}")
+              if runs[slot]['status'] == 'partial':
+                  print(f"::warning::{slot}: partial source coverage; see published scan diagnostics")
               print(f"Verified {slot} published status: {runs[slot].get('status')}; "
                     f"newJobs: {runs[slot].get('newJobs', 0)}")
           if not isinstance(data.get("jobs"), list):

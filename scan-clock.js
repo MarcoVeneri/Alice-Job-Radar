@@ -78,7 +78,9 @@
       for (const {job} of listings.value) {
         if (byId.has(job.id)) {
           const i = byId.get(job.id);
-          jobs[i] = {...jobs[i], ...job};
+          if ((Date.parse(job.verifiedAt) || 0) >= (Date.parse(jobs[i].verifiedAt) || 0)) {
+            jobs[i] = {...jobs[i], ...job};
+          }
           directJobs.push(job);
           continue;
         }

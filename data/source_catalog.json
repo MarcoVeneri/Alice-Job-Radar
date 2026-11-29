@@ -33,7 +33,10 @@
       "name": "Gi Group",
       "type": "agency",
       "tier": "A",
-      "url": "https://www.gigroup.it/offerte-lavoro/back-office-commerciale-jo/toscana-re/"
+      "url": "https://www.gigroup.it/offerte-lavoro/back-office-commerciale-jo/toscana-re/",
+      "additionalUrls": [
+        "https://www.gigroup.it/offerte-lavoro/responsabile-appalti-ed-offerte-responsabile-ufficio-gare-jo/toscana-re/"
+      ]
     }
   ]
 }
