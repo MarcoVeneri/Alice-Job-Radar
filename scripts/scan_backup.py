@@ -447,13 +447,16 @@ def main(slot_override=None):
             return [], [{"source":name, "method":"source_group_recovery",
                          "checkedAt":datetime.now(timezone.utc).isoformat(),
                          "outcome":"unavailable: "+msg, "evidenceUrls":[]}]
-    for name, action in (
+    groups = (
         ("Primary active portals", lambda: discover(previous_logs, platforms=tuple(p for p in ("LinkedIn Jobs", "Indeed Italia") if p in active_sources))),
         ("Tuscany job-board catalog", discover_catalog),
-    ):
-        found_rows, found_logs = safe_group(name, action)
-        rows.extend(found_rows)
-        logs.extend(found_logs)
+    )
+    with ThreadPoolExecutor(max_workers=len(groups)) as pool:
+        pending = [pool.submit(safe_group, name, action) for name, action in groups]
+        for task in pending:
+            found_rows, found_logs = task.result()
+            rows.extend(found_rows)
+            logs.extend(found_logs)
     try:
         regional_coverage, regional_logs, candidate_postings = {"Toscana": {"attempted": 0, "indexPagesAccessible": 0, "status": "covered_by_active_portals"}}, [], []
     except Exception as exc:

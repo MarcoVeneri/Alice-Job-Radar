@@ -269,12 +269,17 @@ def _search_indeed(pair):
 
 def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
     """Stop a blocked native channel and hand off to independent authorized search."""
-    pairs = [(term, area) for term in TERMS for area in AREAS]
+    pairs = [(term, area) for area in AREAS for term in TERMS]
     linkedin, indeed = {}, {}
     linked, verified_indeed, logs = [], [], []
     def native(provider, search, detail, found_all, accepted):
         d, visited, attempted = {}, set(), 0
+        from time import monotonic
+        deadline = monotonic() + 100
         for pair in pairs:
+            if monotonic() >= deadline:
+                d["timedOut"] = True
+                break
             if d.get("blocked"):
                 break
             log, found = search(pair)
@@ -291,7 +296,7 @@ def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
             for key, value in found_all.items():
                 if key in visited:
                     continue
-                if d.get("blocked"):
+                if d.get("blocked") or monotonic() >= deadline:
                     break
                 visited.add(key)
                 candidate = detail((key, value) if provider == "LinkedIn Jobs" else key, d)
@@ -302,7 +307,7 @@ def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
                      "attemptedQueries": attempted, "deferredQueries": len(pairs)-attempted,
                      "blockedHttpStatus": d.get("blocked"), "retryAfter": d.get("retryAfter"),
                      "outcome": ("unavailable: native channel HTTP " + str(d["blocked"]) + "; use independent authorized connector/web discovery"
-                                 if d.get("blocked") else "native channel finished; inspect individual outcomes")})
+                                 if d.get("blocked") else "partial: time budget reached" if d.get("timedOut") else "native channel finished; inspect individual outcomes")})
         return d, visited
     li_d, li_seen = native("LinkedIn Jobs", _search_linkedin, _linked_job, linkedin, linked) if "LinkedIn Jobs" in platforms else ({}, set())
     in_d, in_seen = native("Indeed Italia", _search_indeed, _indeed_job, indeed, verified_indeed) if "Indeed Italia" in platforms else ({}, set())
@@ -321,7 +326,7 @@ def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
         if provider not in platforms:
             continue
         for key, value in found.items():
-            if d.get("blocked"):
+            if d.get("blocked") or d.get("timedOut"):
                 break
             if key in visited:
                 continue
