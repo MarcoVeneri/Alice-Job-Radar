@@ -3,6 +3,26 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "linkedin-4496359426",
+      "url": "https://www.linkedin.com/jobs/view/4496359426",
+      "date": "2026-11-30",
+      "title": "Specialista gare e bandi",
+      "active": true,
+      "salary": "RAL 40.000–45.000 €",
+      "source": "LinkedIn Jobs",
+      "company": "QuoJobis",
+      "summary": "Analisi di bandi e capitolati, redazione delle offerte tecniche e coordinamento delle proposte nel settore utilities. Richiesta formazione tecnica.",
+      "category": "Tender",
+      "contract": "Full-time a tempo indeterminato",
+      "location": "Firenze (FI) oppure Massa-Carrara (MS)",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-11-30T15:58:22Z",
+      "firstSeenAt": "2026-11-30T15:58:22Z",
+      "firstSeenRun": "15:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4496359426"
+    },
+    {
       "id": "linkedin-4491630050",
       "url": "https://it.linkedin.com/jobs/view/specialista-gare-d%E2%80%99appalto-senior-e-junior-at-agisan-4491630050",
       "date": "2026-11-30",
@@ -19668,7 +19688,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:47:01.717705+00:00",
+          "updatedAt": "2026-11-30T15:58:00.96027+00:00",
           "detailsTotal": 420,
           "searchesTotal": 286,
           "detailsAttempted": 420,
@@ -20188,22 +20208,22 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 62,
-              "successful": 61,
-              "lastChecked": "2026-11-30T15:47:00.60813+00:00"
+              "attempted": 73,
+              "successful": 72,
+              "lastChecked": "2026-11-30T15:58:00.399517+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 183,
+          "detailsTotal": 203,
           "directSources": 4,
           "indeedPublished": 2,
           "catalogProcessed": 10,
-          "detailsAttempted": 183,
+          "detailsAttempted": 203,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 40
+          "detailsUnavailable": 41
         },
         "scheduledFor": "2026-11-30T14:30:00+00:00",
         "recoveryAudit": {
@@ -20299,7 +20319,35 @@
               "specificJobPagesAttempted": 0
             }
           ],
+          "quojobis": {
+            "http": 200,
+            "jobId": "linkedin-4496359426",
+            "verifiedAt": "2026-11-30T15:58:22Z",
+            "originalOutcome": "role_mismatch"
+          },
           "checkedAt": "2026-11-30 15:24:38 UTC",
+          "schedulerReadback": {
+            "note": "Lo scheduler ha restituito orari diversi per lo stesso identificativo. Il fallimento risulta in entrambe le letture.",
+            "readAt": "2026-11-30 15:51:01 UTC",
+            "observations": [
+              {
+                "id": "62051e59-1e10-8331-add5-f40a7c98fcbc",
+                "chat_ref": null,
+                "started_at": "2026-11-30T15:01:54.767121Z",
+                "completed_at": "2026-11-30T15:01:56.844316Z",
+                "scheduled_for": "2026-11-30T14:30:00Z",
+                "recorded_status": "failed"
+              },
+              {
+                "id": "62051e59-1e10-8331-add5-f40a7c98fcbc",
+                "chat_ref": null,
+                "started_at": "2026-11-30T15:33:58.419608Z",
+                "completed_at": "2026-11-30T15:34:00.238754Z",
+                "scheduled_for": "2026-11-30T14:30:00Z",
+                "recorded_status": "failed"
+              }
+            ]
+          },
           "linkedInSupplement": {
             "added": [
               "linkedin-4496313839",
@@ -20687,11 +20735,11 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:47:01.728472+00:00",
-          "detailsTotal": 179,
+          "updatedAt": "2026-11-30T15:58:00.969361+00:00",
+          "detailsTotal": 199,
           "searchesTotal": 286,
-          "detailsAttempted": 179,
-          "searchesAttempted": 63
+          "detailsAttempted": 199,
+          "searchesAttempted": 74
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-11-30T14:30:00.087078+00:00",
@@ -20926,11 +20974,11 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-11-30T14:30:00.087078+00:00",
-        "coordinatedQueries": 111,
+        "coordinatedQueries": 122,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 5,
-        "directNewJobsIncluded": 5
+        "newJobs": 6,
+        "directNewJobsIncluded": 6
       }
     }
   },
