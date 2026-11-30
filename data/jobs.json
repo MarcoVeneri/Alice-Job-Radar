@@ -3,6 +3,26 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "linkedin-4495845244",
+      "url": "https://www.linkedin.com/jobs/view/4495845244",
+      "date": "2026-11-30",
+      "title": "Back office commerciale",
+      "active": true,
+      "salary": "RAL non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "RISORS-E SRL",
+      "summary": "Supporto alla funzione vendite, contatti con clienti e sviluppo commerciale. Previsti spostamenti in Toscana.",
+      "category": "Sales Support",
+      "contract": "Full-time, lun–ven, tempo determinato iniziale",
+      "location": "Lucca (LU)",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-11-30T16:25:21Z",
+      "firstSeenAt": "2026-11-30T16:25:21Z",
+      "firstSeenRun": "15:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4495845244"
+    },
+    {
       "id": "linkedin-4492635390",
       "url": "https://it.linkedin.com/jobs/view/back-office-commerciale-junior-167141-at-orienta-agenzia-per-il-lavoro-4492635390",
       "date": "2026-11-30",
@@ -19708,7 +19728,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T16:18:01.83295+00:00",
+          "updatedAt": "2026-11-30T16:25:02.249701+00:00",
           "detailsTotal": 420,
           "searchesTotal": 286,
           "detailsAttempted": 420,
@@ -20228,22 +20248,22 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 93,
-              "successful": 92,
-              "lastChecked": "2026-11-30T16:18:00.637098+00:00"
+              "attempted": 100,
+              "successful": 99,
+              "lastChecked": "2026-11-30T16:25:00.984802+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 277,
+          "detailsTotal": 303,
           "directSources": 4,
           "indeedPublished": 2,
           "catalogProcessed": 10,
-          "detailsAttempted": 269,
+          "detailsAttempted": 297,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 62
+          "detailsUnavailable": 73
         },
         "scheduledFor": "2026-11-30T14:30:00+00:00",
         "recoveryAudit": {
@@ -20908,11 +20928,11 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T16:18:01.842041+00:00",
-          "detailsTotal": 273,
+          "updatedAt": "2026-11-30T16:25:02.263483+00:00",
+          "detailsTotal": 299,
           "searchesTotal": 286,
-          "detailsAttempted": 265,
-          "searchesAttempted": 94
+          "detailsAttempted": 293,
+          "searchesAttempted": 101
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-11-30T14:30:00.087078+00:00",
@@ -21147,11 +21167,11 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-11-30T14:30:00.087078+00:00",
-        "coordinatedQueries": 142,
+        "coordinatedQueries": 149,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 7,
-        "directNewJobsIncluded": 7
+        "newJobs": 8,
+        "directNewJobsIncluded": 8
       }
     }
   },
