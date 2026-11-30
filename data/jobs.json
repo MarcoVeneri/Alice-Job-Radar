@@ -3,6 +3,58 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "indeed-1739e49671f21231",
+      "company": "Betamotor",
+      "title": "Assistente backoffice export",
+      "location": "Rignano sull'Arno",
+      "category": "Sales Support",
+      "url": "https://it.indeed.com/viewjob?jk=1739e49671f21231",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Full-time a tempo indeterminato",
+      "salary": "Non indicata",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-30",
+      "firstSeenAt": "2026-11-30T09:20:29.191472+00:00",
+      "firstSeenRun": "09:30",
+      "verifiedAt": "2026-11-30T09:20:29.191472+00:00",
+      "source": "Indeed Italia",
+      "summary": "Area Commerciale Estero Sede di lavoro Rignano sull’Arno (FI) Tipologia di contratto Full time indeterminato Descrizione delle attività Inserimento, gestione ed evasione ordini per i mercati Austria e Germania. Assistenza commerciale ai clienti",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=1739e49671f21231"
+    },
+    {
+      "id": "indeed-0c098f3a262da8fa",
+      "company": "I Giusti & Zanza Vigneti",
+      "title": "Addetto/a Segreteria Commerciale e Degustazioni – Cantina Vinicola",
+      "location": "Fauglia",
+      "category": "Sales Support",
+      "url": "https://it.indeed.com/viewjob?jk=0c098f3a262da8fa",
+      "workMode": "In presenza",
+      "contract": "Full-time",
+      "salary": "1.700–2.000 €/mese",
+      "remote": false,
+      "active": true,
+      "date": "2026-11-30",
+      "firstSeenAt": "2026-11-30T09:20:08.679215+00:00",
+      "firstSeenRun": "09:30",
+      "verifiedAt": "2026-11-30T09:20:08.679215+00:00",
+      "source": "Indeed Italia",
+      "summary": "Segreteria commerciale e gestione del back office della cantina, con supporto alle degustazioni.",
+      "checks": [
+        "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
+        "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
+      ],
+      "score": 7.5,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=0c098f3a262da8fa"
+    },
+    {
       "id": "feed-495912252af180101c",
       "company": "Synergie Italia Spa",
       "title": "un/una IMPEGATO/A BACK OFFICE COMMERCIALE",
@@ -19268,6 +19320,529 @@
           }
         ],
         "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate."
+      },
+      "09:30": {
+        "scope": "Toscana",
+        "engine": "direct_ats",
+        "status": "running",
+        "startedAt": "2026-11-30T08:30:00.079134+00:00",
+        "queriesRun": 0,
+        "completedAt": null,
+        "coordination": {
+          "pending": true,
+          "portals": {
+            "Indeed": {
+              "blocked": true,
+              "planned": 143,
+              "attempted": 1,
+              "connector": {
+                "areas": [
+                  "Firenze",
+                  "Arezzo",
+                  "Grosseto",
+                  "Livorno",
+                  "Lucca",
+                  "Massa-Carrara",
+                  "Pisa",
+                  "Pistoia",
+                  "Prato",
+                  "Siena"
+                ],
+                "reason": "Alcune ricerche restituiscono solo la prima pagina. Ruoli tecnici e acquisti generici esclusi.",
+                "status": "partial",
+                "queries": [
+                  {
+                    "area": "Firenze",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 10,
+                    "available": 23
+                  },
+                  {
+                    "area": "Arezzo",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 4,
+                    "available": 6
+                  },
+                  {
+                    "area": "Grosseto",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 1,
+                    "available": 1
+                  },
+                  {
+                    "area": "Livorno",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 7,
+                    "available": 7
+                  },
+                  {
+                    "area": "Lucca",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 8,
+                    "available": 8
+                  },
+                  {
+                    "area": "Massa-Carrara",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 1,
+                    "available": 1
+                  },
+                  {
+                    "area": "Pisa",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 9,
+                    "available": 9
+                  },
+                  {
+                    "area": "Pistoia",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 10,
+                    "available": 31
+                  },
+                  {
+                    "area": "Prato",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 10,
+                    "available": 20
+                  },
+                  {
+                    "area": "Siena",
+                    "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+                    "shown": 6,
+                    "available": 7
+                  },
+                  {
+                    "area": "Firenze",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 10,
+                    "available": 37
+                  },
+                  {
+                    "area": "Arezzo",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 3,
+                    "available": 9
+                  },
+                  {
+                    "area": "Grosseto",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 7,
+                    "available": 12
+                  },
+                  {
+                    "area": "Livorno",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 10,
+                    "available": 19
+                  },
+                  {
+                    "area": "Lucca",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 0,
+                    "available": 0
+                  },
+                  {
+                    "area": "Massa-Carrara",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 0,
+                    "available": 0
+                  },
+                  {
+                    "area": "Pisa",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 0,
+                    "available": 0
+                  },
+                  {
+                    "area": "Pistoia",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 10,
+                    "available": 50
+                  },
+                  {
+                    "area": "Prato",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 10,
+                    "available": 46
+                  },
+                  {
+                    "area": "Siena",
+                    "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+                    "shown": 9,
+                    "available": 14
+                  },
+                  {
+                    "area": "Firenze",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 10,
+                    "available": 22
+                  },
+                  {
+                    "area": "Arezzo",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 3,
+                    "available": 6
+                  },
+                  {
+                    "area": "Grosseto",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 0,
+                    "available": 0
+                  },
+                  {
+                    "area": "Livorno",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 3,
+                    "available": 10
+                  },
+                  {
+                    "area": "Lucca",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 1,
+                    "available": 9
+                  },
+                  {
+                    "area": "Massa-Carrara",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 0,
+                    "available": 0
+                  },
+                  {
+                    "area": "Pisa",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 3,
+                    "available": 11
+                  },
+                  {
+                    "area": "Pistoia",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 10,
+                    "available": 21
+                  },
+                  {
+                    "area": "Prato",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 10,
+                    "available": 23
+                  },
+                  {
+                    "area": "Siena",
+                    "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+                    "shown": 1,
+                    "available": 6
+                  }
+                ],
+                "published": 2,
+                "completedAt": "2026-11-30T09:20:29.191472+00:00",
+                "entriesRead": 166,
+                "queriesPlanned": 30,
+                "queriesSucceeded": 30,
+                "individualPagesChecked": 26,
+                "eligibleBeforeDedupAndRoleReview": 14
+              },
+              "successful": 0,
+              "lastChecked": "2026-11-30T08:31:00.130782+00:00"
+            },
+            "LinkedIn": {
+              "blocked": false,
+              "planned": 143,
+              "attempted": 52,
+              "successful": 52,
+              "lastChecked": "2026-11-30T09:22:00.743337+00:00"
+            }
+          },
+          "timedOut": false,
+          "published": 0,
+          "indexedOnly": 9,
+          "catalogTotal": 10,
+          "detailsTotal": 189,
+          "directSources": 4,
+          "indeedPublished": 2,
+          "catalogProcessed": 10,
+          "detailsAttempted": 189,
+          "catalogUnavailable": 0,
+          "detailsUnavailable": 57
+        },
+        "scheduledFor": "2026-11-30T08:30:00+00:00",
+        "directAttempts": 1,
+        "priorityWorker": {
+          "published": 0,
+          "updatedAt": "2026-11-30T09:22:01.584316+00:00",
+          "detailsTotal": 185,
+          "searchesTotal": 286,
+          "detailsAttempted": 185,
+          "searchesAttempted": 53
+        },
+        "sourcesChecked": [],
+        "directStartedAt": "2026-11-30T08:30:00.079134+00:00",
+        "indeedConnector": {
+          "status": "partial",
+          "queriesSucceeded": 30,
+          "queriesPlanned": 30,
+          "entriesRead": 166,
+          "individualPagesChecked": 26,
+          "eligibleBeforeDedupAndRoleReview": 14,
+          "published": 2,
+          "completedAt": "2026-11-30T09:20:29.191472+00:00",
+          "areas": [
+            "Firenze",
+            "Arezzo",
+            "Grosseto",
+            "Livorno",
+            "Lucca",
+            "Massa-Carrara",
+            "Pisa",
+            "Pistoia",
+            "Prato",
+            "Siena"
+          ],
+          "queries": [
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Firenze",
+              "shown": 10,
+              "available": 23
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Arezzo",
+              "shown": 4,
+              "available": 6
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Grosseto",
+              "shown": 1,
+              "available": 1
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Livorno",
+              "shown": 7,
+              "available": 7
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Lucca",
+              "shown": 8,
+              "available": 8
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Massa-Carrara",
+              "shown": 1,
+              "available": 1
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Pisa",
+              "shown": 9,
+              "available": 9
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Pistoia",
+              "shown": 10,
+              "available": 31
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Prato",
+              "shown": 10,
+              "available": 20
+            },
+            {
+              "term": "\"ufficio gare\" OR tender OR bid OR proposal",
+              "area": "Siena",
+              "shown": 6,
+              "available": 7
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Firenze",
+              "shown": 10,
+              "available": 37
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Arezzo",
+              "shown": 3,
+              "available": 9
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Grosseto",
+              "shown": 7,
+              "available": 12
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Livorno",
+              "shown": 10,
+              "available": 19
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Lucca",
+              "shown": 0,
+              "available": 0
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Massa-Carrara",
+              "shown": 0,
+              "available": 0
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Pisa",
+              "shown": 0,
+              "available": 0
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Pistoia",
+              "shown": 10,
+              "available": 50
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Prato",
+              "shown": 10,
+              "available": 46
+            },
+            {
+              "term": "\"back office commerciale\" OR \"segreteria commerciale\" OR \"gestione ordini\"",
+              "area": "Siena",
+              "shown": 9,
+              "available": 14
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Firenze",
+              "shown": 10,
+              "available": 22
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Arezzo",
+              "shown": 3,
+              "available": 6
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Grosseto",
+              "shown": 0,
+              "available": 0
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Livorno",
+              "shown": 3,
+              "available": 10
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Lucca",
+              "shown": 1,
+              "available": 9
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Massa-Carrara",
+              "shown": 0,
+              "available": 0
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Pisa",
+              "shown": 3,
+              "available": 11
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Pistoia",
+              "shown": 10,
+              "available": 21
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Prato",
+              "shown": 10,
+              "available": 23
+            },
+            {
+              "term": "\"sales support\" OR \"sales operations\" OR \"supporto commerciale\"",
+              "area": "Siena",
+              "shown": 1,
+              "available": 6
+            }
+          ],
+          "reason": "Alcune ricerche restituiscono solo la prima pagina. Ruoli tecnici e acquisti generici esclusi."
+        },
+        "sourcesExplored": 4,
+        "sourcesVerified": [
+          "Gi Group",
+          "Indeed Italia",
+          "LinkedIn Jobs",
+          "Randstad Italia"
+        ],
+        "directCompletedAt": "2026-11-30T08:30:00.079134+00:00",
+        "coordinatedQueries": 97,
+        "coordinationVersion": 1,
+        "requiredSourcesTotal": 10,
+        "recovery": {
+          "primaryStatus": "failed",
+          "primaryStartedAt": "2026-11-30T09:01:25.900534Z",
+          "primaryCompletedAt": "2026-11-30T09:01:27.513875Z",
+          "recoveryStartedAt": "2026-11-30T09:16:14Z",
+          "sourceResults": [
+            {
+              "source": "Adecco Italia",
+              "specificJobPagesOpened": 0,
+              "specificJobPagesVerified": 0,
+              "specificJobPagesAttempted": 0,
+              "outcome": "unconfirmed: no verified original posting"
+            },
+            {
+              "source": "Synergie Italia",
+              "specificJobPagesOpened": 51,
+              "specificJobPagesVerified": 3,
+              "specificJobPagesAttempted": 52,
+              "outcome": "success: verified original vacancy"
+            },
+            {
+              "source": "Openjobmetis",
+              "specificJobPagesOpened": 0,
+              "specificJobPagesVerified": 0,
+              "specificJobPagesAttempted": 0,
+              "outcome": "unconfirmed: no verified original posting"
+            },
+            {
+              "source": "Michael Page Italia",
+              "specificJobPagesOpened": 0,
+              "specificJobPagesVerified": 0,
+              "specificJobPagesAttempted": 0,
+              "outcome": "unconfirmed: no verified original posting"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "specificJobPagesOpened": 0,
+              "specificJobPagesVerified": 0,
+              "specificJobPagesAttempted": 0,
+              "outcome": "unconfirmed: no verified original posting"
+            },
+            {
+              "source": "Manpower Italia",
+              "specificJobPagesOpened": 73,
+              "specificJobPagesVerified": 0,
+              "specificJobPagesAttempted": 74,
+              "outcome": "unconfirmed: no verified original posting"
+            }
+          ]
+        },
+        "directNewJobsIncluded": 2,
+        "newJobs": 2
       }
     }
   },
