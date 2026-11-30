@@ -3,6 +3,46 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "linkedin-4496313839",
+      "url": "https://www.linkedin.com/jobs/view/4496313839",
+      "date": "2026-11-30",
+      "title": "Back Office Commerciale",
+      "active": true,
+      "salary": "Non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "iziwork Italia",
+      "summary": "Preventivi per il noleggio auto, gestione clienti B2B e supporto alla rete vendita.",
+      "category": "Sales Support",
+      "contract": "Full-time, lun–ven 09–18",
+      "location": "Montelupo Fiorentino (FI)",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-11-30T15:37:16Z",
+      "firstSeenAt": "2026-11-30T15:37:16Z",
+      "firstSeenRun": "15:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4496313839"
+    },
+    {
+      "id": "linkedin-4485460952",
+      "url": "https://www.linkedin.com/jobs/view/4485460952",
+      "date": "2026-11-30",
+      "title": "Tender & Buyer Specialist",
+      "active": true,
+      "salary": "Da 37.000 €",
+      "source": "LinkedIn Jobs",
+      "company": "EXA Group",
+      "summary": "Ufficio gare e acquisti nel settore edile. Richiesti formazione tecnica e almeno quattro anni di esperienza analoga.",
+      "category": "Tender",
+      "contract": "Full-time, tempo indeterminato",
+      "location": "Arezzo (AR), sede alternativa Milano",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-11-30T15:37:16Z",
+      "firstSeenAt": "2026-11-30T15:37:16Z",
+      "firstSeenRun": "15:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4485460952"
+    },
+    {
       "id": "indeed-c5b91954855e23da",
       "url": "https://it.indeed.com/viewjob?jk=c5b91954855e23da",
       "date": "2026-11-30",
@@ -19607,7 +19647,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:25:01.839372+00:00",
+          "updatedAt": "2026-11-30T15:37:02.002894+00:00",
           "detailsTotal": 420,
           "searchesTotal": 286,
           "detailsAttempted": 420,
@@ -20127,22 +20167,22 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 40,
-              "successful": 39,
-              "lastChecked": "2026-11-30T15:25:00.704034+00:00"
+              "attempted": 52,
+              "successful": 51,
+              "lastChecked": "2026-11-30T15:37:00.816916+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 149,
+          "detailsTotal": 170,
           "directSources": 4,
           "indeedPublished": 2,
           "catalogProcessed": 10,
-          "detailsAttempted": 147,
+          "detailsAttempted": 170,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 50
+          "detailsUnavailable": 47
         },
         "scheduledFor": "2026-11-30T14:30:00+00:00",
         "recoveryAudit": {
@@ -20233,6 +20273,149 @@
             }
           ],
           "checkedAt": "2026-11-30 15:24:38 UTC",
+          "linkedInSupplement": {
+            "added": [
+              "linkedin-4496313839",
+              "linkedin-4485460952"
+            ],
+            "defect": "Il motore LinkedIn scarta come smart_working_unconfirmed anche offerte full-time. Recuperate le schede verificate dello slot. Il filtro nella funzione priority_tick richiede correzione.",
+            "checked": [
+              {
+                "http": 429,
+                "apply": false,
+                "ident": "4470450096",
+                "closed": false,
+                "criteria": ""
+              },
+              {
+                "http": 200,
+                "apply": true,
+                "ident": "4476705944",
+                "closed": false,
+                "criteria": "Seniority level Not Applicable Employment type Full-time Industries Services for Renewable Energy"
+              },
+              {
+                "http": 429,
+                "apply": false,
+                "ident": "4479122943",
+                "closed": false,
+                "criteria": ""
+              },
+              {
+                "http": 200,
+                "apply": true,
+                "ident": "4485460952",
+                "closed": false,
+                "criteria": "Seniority level Not Applicable Employment type Full-time Industries Construction"
+              },
+              {
+                "http": 200,
+                "apply": true,
+                "ident": "4487384837",
+                "closed": false,
+                "criteria": "Seniority level Mid-Senior level Employment type Full-time Industries Repair and Maintenance"
+              },
+              {
+                "http": 200,
+                "apply": true,
+                "ident": "4494525057",
+                "closed": false,
+                "criteria": "Seniority level Entry level Employment type Full-time Industries Computer and Network Security and Technology, Information and Media"
+              },
+              {
+                "http": 200,
+                "apply": false,
+                "ident": "4494638899",
+                "closed": true,
+                "criteria": "Seniority level Mid-Senior level Employment type Full-time Industries Facilities Services"
+              },
+              {
+                "http": 200,
+                "apply": true,
+                "ident": "4495827703",
+                "closed": false,
+                "criteria": "Seniority level Mid-Senior level Employment type Full-time Industries Energy Technology"
+              },
+              {
+                "http": 200,
+                "apply": true,
+                "ident": "4496313839",
+                "closed": false,
+                "criteria": "Seniority level Entry level Employment type Full-time Industries Wholesale Motor Vehicles and Parts"
+              },
+              {
+                "http": 429,
+                "apply": false,
+                "ident": "4485079207",
+                "closed": false,
+                "criteria": ""
+              },
+              {
+                "http": 429,
+                "apply": false,
+                "ident": "4491630050",
+                "closed": false,
+                "criteria": ""
+              },
+              {
+                "http": 200,
+                "apply": false,
+                "ident": "4426317579",
+                "closed": true,
+                "criteria": "Seniority level Associate Employment type Full-time Industries Oil and Gas, Business Consulting and Services, and Engineering Services"
+              },
+              {
+                "http": 200,
+                "apply": false,
+                "ident": "4467983877",
+                "closed": true,
+                "criteria": "Seniority level Entry level Employment type Full-time Industries Architecture and Planning"
+              }
+            ],
+            "queries": [
+              {
+                "area": "Firenze",
+                "term": "site:it.linkedin.com/jobs/view/ \"Firenze\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Arezzo",
+                "term": "site:it.linkedin.com/jobs/view/ \"Arezzo\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Grosseto",
+                "term": "site:it.linkedin.com/jobs/view/ \"Grosseto\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Livorno",
+                "term": "site:it.linkedin.com/jobs/view/ \"Livorno\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Lucca",
+                "term": "site:it.linkedin.com/jobs/view/ \"Lucca\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Massa-Carrara",
+                "term": "site:it.linkedin.com/jobs/view/ \"Massa-Carrara\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Pisa",
+                "term": "site:it.linkedin.com/jobs/view/ \"Pisa\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Pistoia",
+                "term": "site:it.linkedin.com/jobs/view/ \"Pistoia\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Prato",
+                "term": "site:it.linkedin.com/jobs/view/ \"Prato\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              },
+              {
+                "area": "Siena",
+                "term": "site:it.linkedin.com/jobs/view/ \"Siena\" (\"addetto gare\" OR \"specialista gare\" OR \"bid specialist\" OR \"bid manager\" OR \"proposal specialist\" OR \"proposal manager\" OR \"senior sales support\")"
+              }
+            ],
+            "checkedAt": "2026-11-30T15:37:16Z"
+          },
           "scheduledAutomation": {
             "id": "62051e59-1e10-8331-add5-f40a7c98fcbc",
             "chat_ref": null,
@@ -20244,16 +20427,244 @@
           "supplementaryChecks": {
             "Openjobmetis": "Due schede ufficiali con modulo di candidatura nella copia indicizzata erano già in archivio (141063, 140792). Accesso in tempo reale scaduto per timeout.",
             "Lavoro per Te Toscana": "Scheda FI-304613: part-time senza ibrido dichiarato, non inclusa. Copertura parziale."
+          },
+          "linkedInKeywordCoverage": {
+            "note": "Le varianti possono intercettare lo stesso annuncio. Non sono conteggiate come ricerche letterali. Le 33 ricerche Indeed sono documentate separatamente.",
+            "catalogTerms": [
+              "tender office",
+              "ufficio gare",
+              "addetto gare",
+              "specialista gare",
+              "gare e appalti",
+              "bid specialist",
+              "bid manager",
+              "proposal specialist",
+              "proposal manager",
+              "sales support",
+              "senior sales support",
+              "back office commerciale",
+              "segreteria commerciale",
+              "sales operations"
+            ],
+            "plannedByArea": [
+              {
+                "area": "Arezzo, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Firenze, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Grosseto, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Livorno, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Lucca, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Massa-Carrara, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Pisa, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Pistoia, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Prato, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Siena, Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              },
+              {
+                "area": "Toscana, Italia",
+                "terms": [
+                  "back office commerciale",
+                  "bid proposal",
+                  "gare e appalti",
+                  "order management",
+                  "PMO project support",
+                  "responsabile ufficio gare",
+                  "sales operations",
+                  "sales support",
+                  "segreteria commerciale",
+                  "tender contract",
+                  "tender office",
+                  "tender specialist",
+                  "ufficio gare"
+                ]
+              }
+            ],
+            "missingExactTerms": [
+              "addetto gare",
+              "specialista gare",
+              "bid specialist",
+              "bid manager",
+              "proposal specialist",
+              "proposal manager",
+              "senior sales support"
+            ]
           }
         },
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:25:01.850406+00:00",
-          "detailsTotal": 145,
+          "updatedAt": "2026-11-30T15:37:02.012468+00:00",
+          "detailsTotal": 166,
           "searchesTotal": 286,
-          "detailsAttempted": 143,
-          "searchesAttempted": 41
+          "detailsAttempted": 166,
+          "searchesAttempted": 53
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-11-30T14:30:00.087078+00:00",
@@ -20488,11 +20899,11 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-11-30T14:30:00.087078+00:00",
-        "coordinatedQueries": 89,
+        "coordinatedQueries": 101,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 2,
-        "directNewJobsIncluded": 2
+        "newJobs": 4,
+        "directNewJobsIncluded": 4
       }
     }
   },
