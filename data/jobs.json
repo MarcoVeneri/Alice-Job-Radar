@@ -3,6 +3,27 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "linkedin-4491630050",
+      "url": "https://it.linkedin.com/jobs/view/specialista-gare-d%E2%80%99appalto-senior-e-junior-at-agisan-4491630050",
+      "date": "2026-11-30",
+      "title": "Specialista Gare d’Appalto - Senior e Junior",
+      "active": true,
+      "remote": true,
+      "salary": "Non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "Agisan",
+      "summary": "Analisi di bandi e preparazione delle offerte per gare sanitarie. Profili junior e senior. Candidatura diretta all’azienda indicata nella scheda.",
+      "category": "Tender",
+      "contract": "Full-time; previste assunzione o collaborazione a partita IVA",
+      "location": "Livorno (LI)",
+      "workMode": "Lavoro da remoto possibile",
+      "verifiedAt": "2026-11-30T15:47:08Z",
+      "firstSeenAt": "2026-11-30T15:47:08Z",
+      "firstSeenRun": "15:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.linkedin.com/jobs/view/specialista-gare-d%E2%80%99appalto-senior-e-junior-at-agisan-4491630050"
+    },
+    {
       "id": "linkedin-4496313839",
       "url": "https://www.linkedin.com/jobs/view/4496313839",
       "date": "2026-11-30",
@@ -19647,7 +19668,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:37:02.002894+00:00",
+          "updatedAt": "2026-11-30T15:47:01.717705+00:00",
           "detailsTotal": 420,
           "searchesTotal": 286,
           "detailsAttempted": 420,
@@ -20167,25 +20188,31 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 52,
-              "successful": 51,
-              "lastChecked": "2026-11-30T15:37:00.816916+00:00"
+              "attempted": 62,
+              "successful": 61,
+              "lastChecked": "2026-11-30T15:47:00.60813+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 170,
+          "detailsTotal": 183,
           "directSources": 4,
           "indeedPublished": 2,
           "catalogProcessed": 10,
-          "detailsAttempted": 170,
+          "detailsAttempted": 183,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 47
+          "detailsUnavailable": 40
         },
         "scheduledFor": "2026-11-30T14:30:00+00:00",
         "recoveryAudit": {
+          "agisan": {
+            "http": 200,
+            "jobId": "linkedin-4491630050",
+            "checkedAt": "2026-11-30T15:47:08Z",
+            "application": "indirizzo aziendale sulla scheda"
+          },
           "sources": [
             {
               "method": "catalog_source_individual_vacancy_probe",
@@ -20660,11 +20687,11 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:37:02.012468+00:00",
-          "detailsTotal": 166,
+          "updatedAt": "2026-11-30T15:47:01.728472+00:00",
+          "detailsTotal": 179,
           "searchesTotal": 286,
-          "detailsAttempted": 166,
-          "searchesAttempted": 53
+          "detailsAttempted": 179,
+          "searchesAttempted": 63
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-11-30T14:30:00.087078+00:00",
@@ -20899,11 +20926,11 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-11-30T14:30:00.087078+00:00",
-        "coordinatedQueries": 101,
+        "coordinatedQueries": 111,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 4,
-        "directNewJobsIncluded": 4
+        "newJobs": 5,
+        "directNewJobsIncluded": 5
       }
     }
   },
