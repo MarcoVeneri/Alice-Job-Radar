@@ -3,6 +3,26 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "linkedin-4492635390",
+      "url": "https://it.linkedin.com/jobs/view/back-office-commerciale-junior-167141-at-orienta-agenzia-per-il-lavoro-4492635390",
+      "date": "2026-11-30",
+      "title": "Back office commerciale junior (rif. 167141)",
+      "active": true,
+      "salary": "RAL non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "Orienta Agenzia per il Lavoro",
+      "summary": "Supporto commerciale e gestione clienti nel settore dei servizi e della comunicazione.",
+      "category": "Sales Support",
+      "contract": "Full-time, lun–ven 08–17",
+      "location": "Scandicci (FI)",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-11-30T16:18:01Z",
+      "firstSeenAt": "2026-11-30T16:18:01Z",
+      "firstSeenRun": "15:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.linkedin.com/jobs/view/back-office-commerciale-junior-167141-at-orienta-agenzia-per-il-lavoro-4492635390"
+    },
+    {
       "id": "linkedin-4496359426",
       "url": "https://www.linkedin.com/jobs/view/4496359426",
       "date": "2026-11-30",
@@ -19688,7 +19708,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:58:00.96027+00:00",
+          "updatedAt": "2026-11-30T16:18:01.83295+00:00",
           "detailsTotal": 420,
           "searchesTotal": 286,
           "detailsAttempted": 420,
@@ -20208,22 +20228,22 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 73,
-              "successful": 72,
-              "lastChecked": "2026-11-30T15:58:00.399517+00:00"
+              "attempted": 93,
+              "successful": 92,
+              "lastChecked": "2026-11-30T16:18:00.637098+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 203,
+          "detailsTotal": 277,
           "directSources": 4,
           "indeedPublished": 2,
           "catalogProcessed": 10,
-          "detailsAttempted": 203,
+          "detailsAttempted": 269,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 41
+          "detailsUnavailable": 62
         },
         "scheduledFor": "2026-11-30T14:30:00+00:00",
         "recoveryAudit": {
@@ -20326,6 +20346,159 @@
             "originalOutcome": "role_mismatch"
           },
           "checkedAt": "2026-11-30 15:24:38 UTC",
+          "manpowerRetry": {
+            "read": 11,
+            "details": [
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/responsabile-back-office-commerciale/796433",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/industry/amministrazione/backoffice-commerciale/760288",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/customer-care/impiegat-back-office-commerciale/818976",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/proposal-engineer-conoscenza-inglese-b2-per-industria-di-impianti-tecnologici/980412",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/customer-care/impiegatoa-back-office-commerciale/1059206",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/sales/back-office-commerciale-estero/1059240",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/installazione-e-manutenzione/amministrazione/addettoa-ufficio-gare-e-certificazioni-categorie-protette-l6899-art-18/1059241",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/horeca/ospitalita-e-turismo/bartender/1057648",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/sales/proposal-engineer/1044534",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/industria-leggera/sales/back-office-commerciale-tedesco/1038803",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/food-e-beverage/amministrazione/impiegatoa-back-office-commerciale-appartenente-alle-categorie-protette-l6899/1015140",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/metallurgia-e-industria-pesante/amministrazione/back-office-commerciale/1046186",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/manifattura/sales/customer-service-back-office-commerciale-estero/1040244",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/amministrazione/impiegato-ufficio-gare/1040798",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/acquisti/sales-support/982129",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/responsabile-ufficio-gare/999165",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/sales/back-office-commerciale-con-inglese-e-seconda-lingua/1056245",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/horeca/ristorazione/camerieri-chef-de-rang-cuochi-bartender-e-hostess-luxury-beach-club-forte-dei-marmi-2027/1026421",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/salesproposalengineerfacilitymanagement/1031175",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/automotive/marketing-comunicazione/back-office-commerciale-automotive/1055436",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/customer-care/back-office-commerciale/1005968",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/ambiente-e-sostenibilita/amministrazione/impiegatoa-ufficio-gare/1058167",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/proposal-engineer/1023646",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/amministrazione/addettao-back-office-commerciale-e-gestione-traffico-pubblicitario/1066780",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/consumer-products/amministrazione/back-office-commerciale/1020917",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/acquisti/back-office-commerciale-e-acquisti-estero/1064465",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/energy-and-utilities/controllo-qualita/addettoa-back-office-commerciale-ambito-ispezioni-e-certificazioni/1064251",
+                "read": true,
+                "match": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/energy-and-utilities/customer-care/addett-back-office-commerciale/1064277",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/consumer-products/logistica/back-office-commerciale/1064633",
+                "read": false,
+                "error": "<urlopen error timed out>"
+              }
+            ],
+            "retried": 29,
+            "checkedAt": "2026-11-30 16:06:28 UTC",
+            "unreachable": 18
+          },
           "schedulerReadback": {
             "note": "Lo scheduler ha restituito orari diversi per lo stesso identificativo. Il fallimento risulta in entrambe le letture.",
             "readAt": "2026-11-30 15:51:01 UTC",
@@ -20735,11 +20908,11 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-11-30T15:58:00.969361+00:00",
-          "detailsTotal": 199,
+          "updatedAt": "2026-11-30T16:18:01.842041+00:00",
+          "detailsTotal": 273,
           "searchesTotal": 286,
-          "detailsAttempted": 199,
-          "searchesAttempted": 74
+          "detailsAttempted": 265,
+          "searchesAttempted": 94
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-11-30T14:30:00.087078+00:00",
@@ -20974,11 +21147,11 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-11-30T14:30:00.087078+00:00",
-        "coordinatedQueries": 122,
+        "coordinatedQueries": 142,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 6,
-        "directNewJobsIncluded": 6
+        "newJobs": 7,
+        "directNewJobsIncluded": 7
       }
     }
   },
