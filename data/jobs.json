@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:22:37.000Z",
+  "generatedAt": "2026-12-01T15:23:35.000Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
@@ -21745,7 +21745,7 @@
           "directAttempts": 1,
           "priorityWorker": {
             "published": 0,
-            "updatedAt": "2026-12-01T15:22:00.685659+00:00",
+            "updatedAt": "2026-12-01T15:23:00.072579+00:00",
             "detailsTotal": 388,
             "searchesTotal": 286,
             "detailsAttempted": 388,
@@ -22251,7 +22251,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-12-01T15:22:00.700084+00:00",
+          "updatedAt": "2026-12-01T15:23:00.086804+00:00",
           "detailsTotal": 146,
           "searchesTotal": 286,
           "detailsAttempted": 146,
@@ -22493,7 +22493,260 @@
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
         "newJobs": 1,
-        "directNewJobsIncluded": 1
+        "directNewJobsIncluded": 1,
+        "recoveryAudit": {
+          "scheduler": {
+            "id": "0882e89a-a95c-8321-be23-ffb4e0a67574",
+            "chat_ref": null,
+            "started_at": "2026-12-01T15:01:59.804457Z",
+            "completed_at": "2026-12-01T15:02:01.527671Z",
+            "scheduled_for": "2026-12-01T14:30:00Z",
+            "recorded_status": "failed"
+          },
+          "startedAt": "2026-12-01T15:18:00Z",
+          "sourceChecks": [
+            {
+              "start": "2026-12-01T15:19:29.287064+00:00",
+              "errors": 0,
+              "opened": 0,
+              "source": "Adecco Italia",
+              "matched": [],
+              "outcome": "unconfirmed: no verified original posting",
+              "verified": 0,
+              "attempted": 0,
+              "indexError": null,
+              "directOutcome": "no_readable_role_links"
+            },
+            {
+              "retry": {
+                "opened": 1,
+                "verified": 0
+              },
+              "start": "2026-12-01T15:19:29.288181+00:00",
+              "errors": 1,
+              "opened": 63,
+              "source": "Manpower Italia",
+              "matched": [],
+              "outcome": "unconfirmed: no verified original posting",
+              "verified": 0,
+              "attempted": 64,
+              "indexError": null,
+              "directOutcome": "no_configured_endpoint"
+            },
+            {
+              "start": "2026-12-01T15:19:29.289015+00:00",
+              "errors": 0,
+              "opened": 46,
+              "source": "Synergie Italia",
+              "matched": [
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/stage-backoffice-commerciale-366559",
+                  "known": true,
+                  "title": "STAGE BACK-OFFICE COMMERCIALE"
+                },
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/impegatoa-back-office-commerciale-estero-365079",
+                  "known": true,
+                  "title": "IMPIEGATO/A BACK OFFICE COMMERCIALE ESTERO"
+                },
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/ununa-impegatoa-back-office-commerciale-364186",
+                  "known": true,
+                  "title": "un/una IMPEGATO/A BACK OFFICE COMMERCIALE"
+                }
+              ],
+              "outcome": "success: verified original vacancy",
+              "verified": 3,
+              "attempted": 46,
+              "indexError": null,
+              "directOutcome": "no_configured_endpoint"
+            },
+            {
+              "start": "2026-12-01T15:19:29.289498+00:00",
+              "errors": 0,
+              "opened": 0,
+              "source": "Openjobmetis",
+              "matched": [],
+              "outcome": "unconfirmed: no verified original posting",
+              "verified": 0,
+              "attempted": 0,
+              "indexError": null,
+              "directOutcome": "no_configured_endpoint"
+            },
+            {
+              "start": "2026-12-01T15:19:29.290262+00:00",
+              "errors": 0,
+              "opened": 0,
+              "source": "Michael Page Italia",
+              "matched": [],
+              "outcome": "unconfirmed: no verified original posting",
+              "verified": 0,
+              "attempted": 0,
+              "indexError": null,
+              "directOutcome": "no_configured_endpoint"
+            },
+            {
+              "start": "2026-12-01T15:19:29.290899+00:00",
+              "errors": 0,
+              "opened": 0,
+              "source": "Lavoro per Te Toscana",
+              "matched": [],
+              "outcome": "unconfirmed: no verified original posting",
+              "verified": 0,
+              "attempted": 0,
+              "indexError": null,
+              "directOutcome": "no_configured_endpoint"
+            }
+          ],
+          "alternativeChecks": {
+            "MichaelPage": "Accesso a pagine di ricerca, copertura individuale incompleta.",
+            "Openjobmetis": "Tre schede indicizzate hanno restituito 404 alla riapertura.",
+            "ToscanaLavoro": "FI-304613: part-time senza ibrido documentato."
+          },
+          "keywordSupplement": [
+            {
+              "area": "Firenze",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/proposal-specialist-at-quojobis-4494638899",
+                "https://it.linkedin.com/jobs/view/specialista-gare-e-bandi-at-quojobis-4496359426",
+                "https://it.linkedin.com/jobs/view/proposal-specialist-at-politecnica-4485079207"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Arezzo",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Grosseto",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Livorno",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/specialista-gare-d%E2%80%99appalto-senior-e-junior-at-agisan-4491630050",
+                "https://it.linkedin.com/jobs/view/proposal-tender-specialist-at-progeco-group-4426317579"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Lucca",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Massa-Carrara",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/specialista-gare-e-bandi-at-quojobis-4496359426"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Pisa",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/addetto-gare-p-iva-at-hunters-group-4467983877"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Pistoia",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Prato",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Siena",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            }
+          ]
+        }
       }
     }
   },
