@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:28:46.000Z",
+  "generatedAt": "2026-12-01T10:02:58.000Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
@@ -21277,22 +21277,22 @@
               "LinkedIn": {
                 "blocked": false,
                 "planned": 143,
-                "attempted": 58,
-                "successful": 58,
-                "lastChecked": "2026-12-01T09:28:00.613003+00:00"
+                "attempted": 92,
+                "successful": 92,
+                "lastChecked": "2026-12-01T10:02:00.751131+00:00"
               }
             },
             "timedOut": false,
             "published": 0,
             "indexedOnly": 9,
             "catalogTotal": 10,
-            "detailsTotal": 156,
+            "detailsTotal": 265,
             "directSources": 4,
             "indeedPublished": 2,
             "catalogProcessed": 10,
-            "detailsAttempted": 156,
+            "detailsAttempted": 255,
             "catalogUnavailable": 0,
-            "detailsUnavailable": 33
+            "detailsUnavailable": 72
           },
           "scheduledFor": "2026-12-01T08:30:00+00:00",
           "recoveryAudit": {
@@ -21487,6 +21487,13 @@
               "Openjobmetis": "Due schede già note (141063 e 141541). Altre due schede restituiscono 404.",
               "ToscanaLavoro": "La scheda FI-304613 riporta scadenza 30 novembre. Copertura parziale."
             },
+            "schedulerReadback": {
+              "note": "Stesso ID della prima lettura. Orari discordanti.",
+              "status": "failed",
+              "startedAt": "2026-12-01T09:35:12.897815Z",
+              "observedAt": "2026-12-01T09:44:46.32718+00:00",
+              "completedAt": "2026-12-01T09:35:14.231432Z"
+            },
             "linkedInSupplement": [
               {
                 "area": "Firenze",
@@ -21630,6 +21637,80 @@
                 ]
               }
             ],
+            "linkedInDetailChecks": [
+              {
+                "id": "4494638899",
+                "http": 429,
+                "title": null,
+                "closed": null
+              },
+              {
+                "id": "4496359426",
+                "http": 200,
+                "title": "SPECIALISTA GARE E BANDI",
+                "closed": false
+              },
+              {
+                "id": "4485079207",
+                "http": 200,
+                "title": "Proposal Specialist",
+                "closed": false
+              },
+              {
+                "id": "4491630050",
+                "http": 429,
+                "title": null,
+                "closed": null
+              },
+              {
+                "id": "4426317579",
+                "http": 200,
+                "title": "Proposal & Tender Specialist",
+                "closed": true
+              },
+              {
+                "id": "4467983877",
+                "http": 429,
+                "title": null,
+                "closed": null
+              },
+              {
+                "id": "4494541750",
+                "http": 200,
+                "title": "| TENDER SPECIALIST | 167342 |",
+                "closed": false
+              },
+              {
+                "id": "4491404023",
+                "http": 200,
+                "title": "Professional Specialist Inside Sales",
+                "closed": false
+              },
+              {
+                "id": "4459165852",
+                "http": 429,
+                "title": null,
+                "closed": null
+              },
+              {
+                "id": "4465596450",
+                "http": 200,
+                "title": "Technical Proposal Expert - Bertolotti Veichles",
+                "closed": false
+              },
+              {
+                "id": "4479885229",
+                "http": 200,
+                "title": "Campionarista e back office commerciale – Tessuti",
+                "closed": false
+              },
+              {
+                "id": "4489023156",
+                "http": 200,
+                "title": "Sales Coordinator",
+                "closed": false
+              }
+            ],
             "absentExactLinkedInTerms": [
               "addetto gare",
               "specialista gare",
@@ -21643,11 +21724,11 @@
           "directAttempts": 1,
           "priorityWorker": {
             "published": 0,
-            "updatedAt": "2026-12-01T09:28:00.615204+00:00",
-            "detailsTotal": 152,
+            "updatedAt": "2026-12-01T10:02:01.809936+00:00",
+            "detailsTotal": 261,
             "searchesTotal": 286,
-            "detailsAttempted": 152,
-            "searchesAttempted": 59
+            "detailsAttempted": 251,
+            "searchesAttempted": 93
           },
           "sourcesChecked": [],
           "directStartedAt": "2026-12-01T08:30:00.067596+00:00",
@@ -21881,7 +21962,7 @@
             "Randstad Italia"
           ],
           "directCompletedAt": "2026-12-01T08:30:00.067596+00:00",
-          "coordinatedQueries": 106,
+          "coordinatedQueries": 140,
           "coordinationVersion": 1,
           "requiredSourcesTotal": 10
         }
