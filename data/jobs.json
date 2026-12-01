@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-11-30T20:10:19.120312Z",
+  "generatedAt": "2026-12-01T09:20:39.000Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
+    {
+      "id": "linkedin-4494541750",
+      "url": "https://www.linkedin.com/jobs/view/4494541750",
+      "date": "2026-12-01",
+      "title": "Tender Specialist (rif. 167342)",
+      "active": true,
+      "salary": "RAL non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "Orienta Agenzia per il Lavoro",
+      "summary": "Gestione di gare pubbliche e private per un’azienda biomedicale. Analisi dei bandi, preparazione dei documenti e monitoraggio delle scadenze.",
+      "category": "Tender",
+      "contract": "Full-time",
+      "location": "Prato (PO)",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-12-01T09:20:27Z",
+      "firstSeenAt": "2026-12-01T09:20:27Z",
+      "firstSeenRun": "09:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4494541750"
+    },
     {
       "id": "indeed-c505f2faee7b0354",
       "url": "https://it.indeed.com/viewjob?jk=c505f2faee7b0354",
@@ -19384,22 +19404,22 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 46,
-              "successful": 46,
-              "lastChecked": "2026-12-01T09:16:00.71963+00:00"
+              "attempted": 50,
+              "successful": 50,
+              "lastChecked": "2026-12-01T09:20:00.553997+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 144,
+          "detailsTotal": 149,
           "directSources": 4,
           "indeedPublished": 2,
           "catalogProcessed": 10,
-          "detailsAttempted": 144,
+          "detailsAttempted": 149,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 41
+          "detailsUnavailable": 38
         },
         "scheduledFor": "2026-12-01T08:30:00+00:00",
         "recoveryAudit": {
@@ -19532,6 +19552,155 @@
               "ufficio gare"
             ]
           },
+          "alternativeChecks": {
+            "Adecco": "La pagina nativa non espone una scheda verificabile per i termini. Ricerca esterna senza conferma.",
+            "MichaelPage": "La scheda indicizzata JN-082026-7093553 restituisce HTTP 410.",
+            "Openjobmetis": "Due schede già note (141063 e 141541). Altre due schede restituiscono 404.",
+            "ToscanaLavoro": "La scheda FI-304613 riporta scadenza 30 novembre. Copertura parziale."
+          },
+          "linkedInSupplement": [
+            {
+              "area": "Firenze",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/proposal-specialist-at-quojobis-4494638899",
+                "https://it.linkedin.com/jobs/view/specialista-gare-e-bandi-at-quojobis-4496359426",
+                "https://it.linkedin.com/jobs/view/proposal-specialist-at-politecnica-4485079207"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Arezzo",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Grosseto",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Livorno",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/specialista-gare-d%E2%80%99appalto-senior-e-junior-at-agisan-4491630050",
+                "https://it.linkedin.com/jobs/view/proposal-tender-specialist-at-progeco-group-4426317579"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Lucca",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Massa-Carrara",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/specialista-gare-e-bandi-at-quojobis-4496359426"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Pisa",
+              "urls": [
+                "https://it.linkedin.com/jobs/view/addetto-gare-p-iva-at-hunters-group-4467983877"
+              ],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Pistoia",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Prato",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            },
+            {
+              "area": "Siena",
+              "urls": [],
+              "terms": [
+                "addetto gare",
+                "specialista gare",
+                "bid specialist",
+                "bid manager",
+                "proposal specialist",
+                "proposal manager",
+                "senior sales support"
+              ]
+            }
+          ],
           "absentExactLinkedInTerms": [
             "addetto gare",
             "specialista gare",
@@ -19545,11 +19714,11 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-12-01T09:16:01.546524+00:00",
-          "detailsTotal": 140,
+          "updatedAt": "2026-12-01T09:20:01.459522+00:00",
+          "detailsTotal": 145,
           "searchesTotal": 286,
-          "detailsAttempted": 140,
-          "searchesAttempted": 47
+          "detailsAttempted": 145,
+          "searchesAttempted": 51
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-12-01T08:30:00.067596+00:00",
@@ -19783,11 +19952,11 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-12-01T08:30:00.067596+00:00",
-        "coordinatedQueries": 94,
+        "coordinatedQueries": 98,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 2,
-        "directNewJobsIncluded": 2
+        "newJobs": 3,
+        "directNewJobsIncluded": 3
       }
     }
   },
