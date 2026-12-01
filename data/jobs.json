@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:23:35.000Z",
+  "generatedAt": "2026-12-01T15:51:45.000Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
@@ -21745,7 +21745,7 @@
           "directAttempts": 1,
           "priorityWorker": {
             "published": 0,
-            "updatedAt": "2026-12-01T15:23:00.072579+00:00",
+            "updatedAt": "2026-12-01T15:51:00.620034+00:00",
             "detailsTotal": 388,
             "searchesTotal": 286,
             "detailsAttempted": 388,
@@ -22230,32 +22230,32 @@
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 45,
-              "successful": 44,
-              "lastChecked": "2026-12-01T15:15:00.771773+00:00"
+              "attempted": 66,
+              "successful": 65,
+              "lastChecked": "2026-12-01T15:51:00.617145+00:00"
             }
           },
           "timedOut": false,
           "published": 0,
           "indexedOnly": 9,
           "catalogTotal": 10,
-          "detailsTotal": 150,
+          "detailsTotal": 173,
           "directSources": 4,
           "indeedPublished": 1,
           "catalogProcessed": 10,
-          "detailsAttempted": 150,
+          "detailsAttempted": 173,
           "catalogUnavailable": 0,
-          "detailsUnavailable": 17
+          "detailsUnavailable": 23
         },
         "scheduledFor": "2026-12-01T14:30:00+00:00",
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-12-01T15:23:00.086804+00:00",
-          "detailsTotal": 146,
+          "updatedAt": "2026-12-01T15:51:00.629745+00:00",
+          "detailsTotal": 169,
           "searchesTotal": 286,
-          "detailsAttempted": 146,
-          "searchesAttempted": 46
+          "detailsAttempted": 169,
+          "searchesAttempted": 67
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-12-01T14:30:00.085589+00:00",
@@ -22489,7 +22489,7 @@
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-12-01T14:30:00.085589+00:00",
-        "coordinatedQueries": 93,
+        "coordinatedQueries": 114,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
         "newJobs": 1,
@@ -22745,7 +22745,15 @@
                 "senior sales support"
               ]
             }
-          ]
+          ],
+          "schedulerReadback": {
+            "id": "0882e89a-a95c-8321-be23-ffb4e0a67574",
+            "chat_ref": null,
+            "started_at": "2026-12-01T15:34:03.571755Z",
+            "completed_at": "2026-12-01T15:34:04.815325Z",
+            "scheduled_for": "2026-12-01T14:30:00Z",
+            "recorded_status": "failed"
+          }
         }
       }
     }
