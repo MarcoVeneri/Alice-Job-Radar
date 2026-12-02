@@ -21,7 +21,9 @@
       "firstSeenAt": "2026-12-01T15:21:00Z",
       "firstSeenRun": "15:30",
       "verificationLevel": "individual_original_posting",
-      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=f718abbf29ae0977"
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=f718abbf29ae0977",
+      "score": 0.0,
+      "checks": []
     },
     {
       "id": "linkedin-4494541750",
