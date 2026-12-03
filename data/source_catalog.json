@@ -45,7 +45,7 @@
     },
     {
       "name": "Adecco Italia",
-      "searchDomain": "adecco.it",
+      "searchDomain": "adecco.com",
       "type": "agency",
       "tier": "candidate",
       "verificationRequired": true,
