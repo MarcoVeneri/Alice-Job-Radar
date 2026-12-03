@@ -1,7 +1,30 @@
 {
-  "generatedAt": "2026-12-03T09:07:59.093945Z",
+  "generatedAt": "2026-12-03T09:36:11.854Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
+    {
+      "id": "indeed-391276a8c14d78e3",
+      "url": "https://it.indeed.com/viewjob?jk=391276a8c14d78e3&from=mcp-openai-app-jobsearch&jrtk=5-cmh1-0-1k8tjt1rdg8si800-391276a8c14d78e3&xpse=SoBB67I2bdgP5hgMej0LbzkdCdPP&xfps=fbe32a48-2756-412e-a802-080378bdc413&xkcb=SoC367M2bdv75HSEc50JbzkdCdPP",
+      "date": "2026-12-03",
+      "active": true,
+      "title": "Ufficio gare - Segreteria",
+      "company": "Sicuring srl",
+      "location": "Firenze (FI)",
+      "source": "Indeed Italia",
+      "category": "Ufficio gare",
+      "contract": "Full-time",
+      "workMode": "In presenza",
+      "remote": false,
+      "salary": "1.500–2.500 € al mese. RAL non indicata",
+      "summary": "Gestione dei contratti e della documentazione tecnica e amministrativa per gare pubbliche presso una società di ingegneria.",
+      "firstSeenAt": "2026-12-03T09:35:52.236Z",
+      "verifiedAt": "2026-12-03T09:35:52.236Z",
+      "firstSeenRun": "09:30",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=391276a8c14d78e3&from=mcp-openai-app-jobsearch&jrtk=5-cmh1-0-1k8tjt1rdg8si800-391276a8c14d78e3&xpse=SoBB67I2bdgP5hgMej0LbzkdCdPP&xfps=fbe32a48-2756-412e-a802-080378bdc413&xkcb=SoC367M2bdv75HSEc50JbzkdCdPP",
+      "checks": [],
+      "score": 0
+    },
     {
       "id": "indeed-f718abbf29ae0977",
       "url": "https://it.indeed.com/viewjob?jk=f718abbf29ae0977",
@@ -19307,7 +19330,7 @@
         "specificJobPagesVerified": 4,
         "excludedUnconfirmedSmartWorking": 0,
         "newRegionalJobs": 0,
-        "newJobs": 0,
+        "newJobs": 1,
         "regionsTarget": 1,
         "regionsAttempted": [
           "Toscana"
@@ -21049,7 +21072,803 @@
           }
         ],
         "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate.",
-        "directNewJobsIncluded": 0
+        "directNewJobsIncluded": 0,
+        "recoveryDec3": {
+          "checkedAt": "2026-12-03T09:35:52.236Z",
+          "slot": "09:30",
+          "status": "partial",
+          "reason": "Copertura nativa incompleta; controlli web indipendenti effettuati. LinkedIn ha restituito anche HTTP 429.",
+          "webChecks": [
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "LinkedIn Jobs",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Randstad Italia",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Gi Group",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Indeed Italia",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Adecco Italia",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Manpower Italia",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Synergie Italia",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Openjobmetis",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Michael Page Italia",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Firenze",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Arezzo",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Grosseto",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Livorno",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Lucca",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Massa-Carrara",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Pisa",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Pistoia",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Prato",
+              "indexResponded": true,
+              "channel": "web_index"
+            },
+            {
+              "source": "Lavoro per Te Toscana",
+              "province": "Siena",
+              "indexResponded": true,
+              "channel": "web_index"
+            }
+          ],
+          "indeed": {
+            "queries": [
+              {
+                "province": "Firenze",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Firenze",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 10,
+                "error": null
+              },
+              {
+                "province": "Firenze",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 6,
+                "error": null
+              },
+              {
+                "province": "Arezzo",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Arezzo",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 4,
+                "error": null
+              },
+              {
+                "province": "Arezzo",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 2,
+                "error": null
+              },
+              {
+                "province": "Grosseto",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Grosseto",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Grosseto",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 2,
+                "error": null
+              },
+              {
+                "province": "Livorno",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Livorno",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 4,
+                "error": null
+              },
+              {
+                "province": "Livorno",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 2,
+                "error": null
+              },
+              {
+                "province": "Lucca",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Lucca",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 6,
+                "error": null
+              },
+              {
+                "province": "Lucca",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 4,
+                "error": null
+              },
+              {
+                "province": "Massa-Carrara",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Massa-Carrara",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Massa-Carrara",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Pisa",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Pisa",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 6,
+                "error": null
+              },
+              {
+                "province": "Pisa",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 3,
+                "error": null
+              },
+              {
+                "province": "Pistoia",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Pistoia",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 10,
+                "error": null
+              },
+              {
+                "province": "Pistoia",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 8,
+                "error": null
+              },
+              {
+                "province": "Prato",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Prato",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 10,
+                "error": null
+              },
+              {
+                "province": "Prato",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 8,
+                "error": null
+              },
+              {
+                "province": "Siena",
+                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                "entries": 0,
+                "error": null
+              },
+              {
+                "province": "Siena",
+                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
+                "entries": 3,
+                "error": null
+              },
+              {
+                "province": "Siena",
+                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
+                "entries": 2,
+                "error": null
+              }
+            ],
+            "originalsVerified": 13
+          },
+          "publishedIds": [
+            "indeed-391276a8c14d78e3"
+          ]
+        }
       }
     }
   },
