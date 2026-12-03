@@ -19330,7 +19330,7 @@
         "specificJobPagesVerified": 4,
         "excludedUnconfirmedSmartWorking": 0,
         "newRegionalJobs": 0,
-        "newJobs": 1,
+        "newJobs": 2,
         "regionsTarget": 1,
         "regionsAttempted": [
           "Toscana"
@@ -21868,2400 +21868,1857 @@
           "publishedIds": [
             "indeed-391276a8c14d78e3"
           ]
-        },
-        "directScan": {
-          "scope": "Toscana",
-          "engine": "direct_ats",
-          "status": "partial",
-          "startedAt": "2026-12-03T08:30:00.121287+00:00",
-          "queriesRun": 0,
-          "completedAt": "2026-12-03T10:57:01.16221+00:00",
-          "coordination": {
-            "pending": false,
-            "portals": {
-              "Indeed": {
-                "blocked": true,
-                "planned": 143,
-                "attempted": 1,
-                "connector": {
-                  "status": "partial",
-                  "queries": [
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Firenze"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 10,
-                      "province": "Firenze"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 6,
-                      "province": "Firenze"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Arezzo"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 4,
-                      "province": "Arezzo"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 2,
-                      "province": "Arezzo"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Grosseto"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 0,
-                      "province": "Grosseto"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 2,
-                      "province": "Grosseto"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Livorno"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 4,
-                      "province": "Livorno"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 2,
-                      "province": "Livorno"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Lucca"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 6,
-                      "province": "Lucca"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 4,
-                      "province": "Lucca"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Massa-Carrara"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 0,
-                      "province": "Massa-Carrara"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 0,
-                      "province": "Massa-Carrara"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Pisa"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 6,
-                      "province": "Pisa"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 3,
-                      "province": "Pisa"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Pistoia"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 10,
-                      "province": "Pistoia"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 8,
-                      "province": "Pistoia"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Prato"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 10,
-                      "province": "Prato"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 8,
-                      "province": "Prato"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                      "entries": 0,
-                      "province": "Siena"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                      "entries": 3,
-                      "province": "Siena"
-                    },
-                    {
-                      "error": null,
-                      "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                      "entries": 2,
-                      "province": "Siena"
-                    }
-                  ],
-                  "published": 1,
-                  "completedAt": "2026-12-03T09:35:52.236Z",
-                  "entriesRead": 90,
-                  "queriesSucceeded": 30,
-                  "individualPagesChecked": 13
-                },
-                "successful": 0,
-                "lastChecked": "2026-12-03T08:31:00.127741+00:00"
-              },
-              "LinkedIn": {
-                "blocked": false,
-                "planned": 143,
-                "attempted": 143,
-                "successful": 143,
-                "lastChecked": "2026-12-03T10:53:00.628285+00:00"
-              }
-            },
-            "timedOut": false,
-            "published": 0,
-            "indexedOnly": 9,
-            "catalogTotal": 10,
-            "detailsTotal": 406,
-            "directSources": 4,
-            "indeedPublished": 1,
-            "catalogProcessed": 10,
-            "detailsAttempted": 406,
-            "catalogUnavailable": 0,
-            "detailsUnavailable": 22
-          },
-          "recoveryDec3": {
-            "slot": "09:30",
-            "indeed": {
-              "queries": [
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Firenze"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 10,
-                  "province": "Firenze"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 6,
-                  "province": "Firenze"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Arezzo"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 4,
-                  "province": "Arezzo"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 2,
-                  "province": "Arezzo"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Grosseto"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 0,
-                  "province": "Grosseto"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 2,
-                  "province": "Grosseto"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Livorno"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 4,
-                  "province": "Livorno"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 2,
-                  "province": "Livorno"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Lucca"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 6,
-                  "province": "Lucca"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 4,
-                  "province": "Lucca"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Massa-Carrara"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 0,
-                  "province": "Massa-Carrara"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 0,
-                  "province": "Massa-Carrara"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Pisa"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 6,
-                  "province": "Pisa"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 3,
-                  "province": "Pisa"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Pistoia"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 10,
-                  "province": "Pistoia"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 8,
-                  "province": "Pistoia"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Prato"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 10,
-                  "province": "Prato"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 8,
-                  "province": "Prato"
-                },
-                {
-                  "error": null,
-                  "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                  "entries": 0,
-                  "province": "Siena"
-                },
-                {
-                  "error": null,
-                  "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                  "entries": 3,
-                  "province": "Siena"
-                },
-                {
-                  "error": null,
-                  "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                  "entries": 2,
-                  "province": "Siena"
-                }
-              ],
-              "originalsVerified": 13
-            },
-            "reason": "Copertura nativa incompleta; controlli web indipendenti effettuati. LinkedIn ha restituito anche HTTP 429.",
-            "status": "partial",
-            "checkedAt": "2026-12-03T09:35:52.236Z",
-            "webChecks": [
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Gi Group",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Firenze",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Arezzo",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Grosseto",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Livorno",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Lucca",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Massa-Carrara",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Pisa",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Pistoia",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Prato",
-                "indexResponded": true
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "web_index",
-                "province": "Siena",
-                "indexResponded": true
-              }
-            ],
-            "publishedIds": [
-              "indeed-391276a8c14d78e3"
-            ]
-          },
-          "scheduledFor": "2026-12-03T08:30:00+00:00",
-          "directAttempts": 1,
-          "priorityWorker": {
-            "published": 0,
-            "updatedAt": "2026-12-03T15:39:02.188868+00:00",
-            "detailsTotal": 402,
-            "searchesTotal": 286,
-            "detailsAttempted": 402,
-            "searchesAttempted": 144
-          },
-          "sourcesChecked": [],
-          "directStartedAt": "2026-12-03T08:30:00.121287+00:00",
-          "indeedConnector": {
-            "status": "partial",
-            "queries": [
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Firenze"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 10,
-                "province": "Firenze"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 6,
-                "province": "Firenze"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Arezzo"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 4,
-                "province": "Arezzo"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 2,
-                "province": "Arezzo"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Grosseto"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 0,
-                "province": "Grosseto"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 2,
-                "province": "Grosseto"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Livorno"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 4,
-                "province": "Livorno"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 2,
-                "province": "Livorno"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Lucca"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 6,
-                "province": "Lucca"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 4,
-                "province": "Lucca"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Massa-Carrara"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 0,
-                "province": "Massa-Carrara"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 0,
-                "province": "Massa-Carrara"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Pisa"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 6,
-                "province": "Pisa"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 3,
-                "province": "Pisa"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Pistoia"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 10,
-                "province": "Pistoia"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 8,
-                "province": "Pistoia"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Prato"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 10,
-                "province": "Prato"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 8,
-                "province": "Prato"
-              },
-              {
-                "error": null,
-                "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-                "entries": 0,
-                "province": "Siena"
-              },
-              {
-                "error": null,
-                "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-                "entries": 3,
-                "province": "Siena"
-              },
-              {
-                "error": null,
-                "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-                "entries": 2,
-                "province": "Siena"
-              }
-            ],
-            "published": 1,
-            "completedAt": "2026-12-03T09:35:52.236Z",
-            "entriesRead": 90,
-            "queriesSucceeded": 30,
-            "individualPagesChecked": 13
-          },
-          "sourcesExplored": 4,
-          "sourcesVerified": [
-            "Gi Group",
-            "Indeed Italia",
-            "LinkedIn Jobs",
-            "Randstad Italia"
-          ],
-          "directCompletedAt": "2026-12-03T08:30:00.121287+00:00",
-          "coordinatedQueries": 188,
-          "coordinationVersion": 1,
-          "requiredSourcesTotal": 10,
-          "lateRecoveryReference": {
-            "slot": "15:30",
-            "scope": "Nuovo controllo delle fonti ancora parziali, con evidenze condivise nel registro pomeridiano del 3 dicembre"
-          }
-        },
-        "indeedConnector": {
-          "status": "partial",
-          "queries": [
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Firenze"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 10,
-              "province": "Firenze"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 6,
-              "province": "Firenze"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Arezzo"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 4,
-              "province": "Arezzo"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 2,
-              "province": "Arezzo"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Grosseto"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 0,
-              "province": "Grosseto"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 2,
-              "province": "Grosseto"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Livorno"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 4,
-              "province": "Livorno"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 2,
-              "province": "Livorno"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Lucca"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 6,
-              "province": "Lucca"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 4,
-              "province": "Lucca"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Massa-Carrara"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 0,
-              "province": "Massa-Carrara"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 0,
-              "province": "Massa-Carrara"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Pisa"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 6,
-              "province": "Pisa"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 3,
-              "province": "Pisa"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Pistoia"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 10,
-              "province": "Pistoia"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 8,
-              "province": "Pistoia"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Prato"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 10,
-              "province": "Prato"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 8,
-              "province": "Prato"
-            },
-            {
-              "error": null,
-              "query": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
-              "entries": 0,
-              "province": "Siena"
-            },
-            {
-              "error": null,
-              "query": "\"ufficio gare\" OR \"tender specialist\" OR \"tender office\" OR \"bid coordinator\" OR proposal",
-              "entries": 3,
-              "province": "Siena"
-            },
-            {
-              "error": null,
-              "query": "\"segreteria commerciale\" OR \"back office commerciale\" OR \"sales support\"",
-              "entries": 2,
-              "province": "Siena"
-            }
-          ],
-          "published": 1,
-          "completedAt": "2026-12-03T09:35:52.236Z",
-          "entriesRead": 90,
-          "queriesSucceeded": 30,
-          "individualPagesChecked": 13
         }
       },
       "15:30": {
-        "status": "running",
-        "engine": "github_backup",
         "scheduledFor": "2026-12-03T15:30:00+01:00",
-        "startedAt": "2026-12-03T15:39:21.096724+00:00",
-        "queriesRun": 0,
-        "newJobs": 0,
-        "note": "Scansione avviata; checkpoint pubblicato prima delle richieste alle fonti.",
-        "directScan": {
-          "scope": "Toscana",
-          "engine": "direct_ats",
-          "status": "running",
-          "startedAt": "2026-12-03T14:30:00.073235+00:00",
-          "queriesRun": 0,
-          "recoveryPM": {
-            "sources": [
-              {
-                "source": "Adecco Italia",
-                "outcome": "unavailable: discovery failed",
-                "indexError": "<urlopen error timed out>",
-                "directOutcome": "no_readable_role_links",
-                "specificJobPagesOpened": 0,
-                "specificJobPagesVerified": 0,
-                "specificJobPagesAttempted": 0
-              },
-              {
-                "source": "Manpower Italia",
-                "outcome": "unavailable: discovery failed",
-                "indexError": "<urlopen error timed out>",
-                "directOutcome": "no_configured_endpoint",
-                "specificJobPagesOpened": 0,
-                "specificJobPagesVerified": 0,
-                "specificJobPagesAttempted": 0
-              },
-              {
-                "source": "Synergie Italia",
-                "outcome": "success: verified original vacancy",
-                "indexError": "<urlopen error timed out>",
-                "directOutcome": "no_configured_endpoint",
-                "specificJobPagesOpened": 50,
-                "specificJobPagesVerified": 3,
-                "specificJobPagesAttempted": 50
-              },
-              {
-                "source": "Openjobmetis",
-                "outcome": "unavailable: discovery failed",
-                "indexError": "<urlopen error timed out>",
-                "directOutcome": "no_configured_endpoint",
-                "specificJobPagesOpened": 0,
-                "specificJobPagesVerified": 0,
-                "specificJobPagesAttempted": 0
-              },
-              {
-                "source": "Michael Page Italia",
-                "outcome": "unavailable: discovery failed",
-                "indexError": "<urlopen error timed out>",
-                "directOutcome": "no_configured_endpoint",
-                "specificJobPagesOpened": 0,
-                "specificJobPagesVerified": 0,
-                "specificJobPagesAttempted": 0
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "outcome": "unavailable: discovery failed",
-                "indexError": "<urlopen error timed out>",
-                "directOutcome": "no_configured_endpoint",
-                "specificJobPagesOpened": 0,
-                "specificJobPagesVerified": 0,
-                "specificJobPagesAttempted": 0
-              }
-            ],
-            "checkedAt": "2026-12-03T15:37:39.608Z",
-            "detailLinks": [
-              {
-                "url": "https://to.indeed.com/aad7fp74vnwl",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://to.indeed.com/aapx8bc22znf",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://to.indeed.com/aavyv4mznj6y",
-                "result": "<urlopen error timed out>"
-              },
-              {
-                "url": "https://to.indeed.com/aapwywmklcnr",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://to.indeed.com/aagwvyd2cz9t",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://to.indeed.com/aa9ggsrm2zlz",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/sales-back-office-sostituzione-maternit%C3%A0-at-techniconsult-group-4473765228",
-                "result": "HTTP Error 404: Not Found"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/proposal-specialist-at-quojobis-4494638899",
-                "result": "HTTP Error 404: Not Found"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/impiegato-a-ufficio-gare-at-ali-professional-4471287088",
-                "result": "HTTP Error 404: Not Found"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/impiegato-a-ordini-per-e-commerce-tessile-at-atitka-srl-4495323128",
-                "result": "HTTP Error 429: Too Many Requests"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/addetto-a-back-office-commerciale-per-soluzioni-gestione-domestica-at-key-absolute-4441349328",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/sales-manager-at-adecco-4493873927",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/junior-sales-marketing-assistant-at-terre-di-sacra-4484603171",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/back-office-commerciale-at-skyland-4495511444",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/back-office-commerciale-at-risors-e-srl-4495845244",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/addetto-a-customer-service-estero-sost-maternit%C3%A0-pisa-at-manpower-italy-4492694580",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/tender-specialist-at-ati-project-4432966405",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/architetto-ingegnere-tender-specialist-at-studio-carani-e-pieroni-ingegneri-associati-4487166744",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/responsabile-ufficio-gare-d-appalto-at-asso-costruzioni-4459296968",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/back-office-commercial-lingua-tedesca-at-ali-lavoro-4485478060",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/impiegato-del-back-office-at-during-spa-agenzia-per-il-lavoro-filiale-di-prato-4487475063",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/impiegata-back-office-at-gmg-spa-concessionaria-ufficiale-mercedes-benz-4482277661",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/addetto-a-al-back-office-commerciale-at-during-spa-agenzia-per-il-lavoro-filiale-di-prato-4485844184",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/impiegata-o-back-office-lingue-russo-inglese-italiano-at-comair-spa-4462793682",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://it.linkedin.com/jobs/view/sales-support-internship-at-rubix-italy-4489645044",
-                "result": "rate limit; deferred"
-              },
-              {
-                "url": "https://www.randstad.it/offerte-lavoro/sales-back-office-categorie-protette-l-6899-udine_pasian-di-prato_a78b591d-c059-44f6-931d-7ae345371f72/",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-sales-proposals-specialist-maternity-cover/1384463/",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/san-casciano-in-val-di-pesa-firenze-neo-diplomata-o-back-office-commerciale-junior/1401473/",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://www.gigroup.it/offerte-lavoro/?c_filiale_cod=m-ROMOS-ROMBA&npage=2",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://www.gigroup.it/offerte-lavoro/?c_filiale_cod=livvi&c_filiale_des=livorno&c_filiale_prov=li",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/uzzano-pistoia-addett-customer-service-spare-parts-spagnolo-e-inglese/1372771/",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/casole-delsa-siena-back-office-commerciale-estero/1378281/",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://it.indeed.com/m/viewjob?jk=bb19b5cef618f953",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=667833051c9a817e",
-                "result": "HTTP Error 404: Not Found"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=d9921d922a7b671d",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=1f1300deb3f6e85a",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=d5fe2e86a17b6ca3",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=aa9ddd5150925685",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=3e56734cfabc4e69",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=8280a23b50a8bd45",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=fbf622eec769ddc6",
-                "result": "<urlopen error timed out>"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=d2c8b55c10f5ae2a",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=db952f2ee0ba2b58",
-                "result": "HTTP Error 404: Not Found"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=6fda7e44764e39a6",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=f597a42697e3a7d7",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://it.indeed.com/viewjob?jk=b636db9f716b2407",
-                "result": "<urlopen error timed out>"
-              },
-              {
-                "url": "https://www.manpower.it/it/annuncio-lavoro/energy-and-utilities/sales/technical-sales-toscana-mercato-pa-energy-utilities/1023995",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/junior-technical-sales-account/1051189",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/legal/legal-tender-specialist/1067084",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://www.manpower.it/it/annuncio-lavoro/industry/sector/export-area-manager-macchinari-industriali/54047",
-                "result": "scheda originale"
-              },
-              {
-                "url": "https://www.manpower.it/it/annuncio-lavoro/consumer-products/logistica/back-office-commerciale/1064633",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/back-office-commerciale-estero-140792",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/account-commerciale-estero-140347",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://openjobmetis.it/en/candidati/offerte-di-lavoro/addettoa-back-office-commerciale-e-marketing-con-inglese-141541",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-customer-service-chiesina-uzzanese-143524",
-                "result": "scheda non confermata"
-              },
-              {
-                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/back-office-commerciale-italia-143355",
-                "result": "HTTP Error 404: Not Found"
-              },
-              {
-                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-back-office-commerciale-141063",
-                "result": "scheda non confermata"
-              }
-            ],
-            "publishedIds": [],
-            "independentWeb": [
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "LinkedIn Jobs",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Randstad Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Gi Group",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Indeed Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Firenze"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Livorno"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Lucca"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Pisa"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Prato"
-              },
-              {
-                "source": "Adecco Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Siena"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Manpower Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Synergie Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Openjobmetis",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Firenze"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Livorno"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Lucca"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pisa"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Prato"
-              },
-              {
-                "source": "Michael Page Italia",
-                "channel": "indice web",
-                "outcome": "risposta indice",
-                "province": "Siena"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Firenze"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Arezzo"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Grosseto"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Livorno"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Lucca"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Massa-Carrara"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Pisa"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Pistoia"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Prato"
-              },
-              {
-                "source": "Lavoro per Te Toscana",
-                "channel": "indice web",
-                "outcome": "nessun link indicizzato",
-                "province": "Siena"
-              }
-            ]
-          },
-          "completedAt": null,
-          "coordination": {
-            "pending": true,
-            "portals": {
-              "Indeed": {
-                "blocked": true,
-                "planned": 143,
-                "attempted": 1,
-                "connector": null,
-                "successful": 0,
-                "lastChecked": "2026-12-03T14:31:00.153727+00:00"
-              },
-              "LinkedIn": {
-                "blocked": false,
-                "planned": 143,
-                "attempted": 69,
-                "successful": 69,
-                "lastChecked": "2026-12-03T15:39:01.003803+00:00"
-              }
-            },
-            "timedOut": false,
-            "published": 0,
-            "indexedOnly": 9,
-            "catalogTotal": 10,
-            "detailsTotal": 198,
-            "directSources": 3,
-            "indeedPublished": 0,
-            "catalogProcessed": 10,
-            "detailsAttempted": 195,
-            "catalogUnavailable": 0,
-            "detailsUnavailable": 11
-          },
-          "scheduledFor": "2026-12-03T14:30:00+00:00",
-          "directAttempts": 1,
-          "priorityWorker": {
-            "published": 0,
-            "updatedAt": "2026-12-03T15:39:02.200866+00:00",
-            "detailsTotal": 194,
-            "searchesTotal": 286,
-            "detailsAttempted": 191,
-            "searchesAttempted": 70
-          },
-          "sourcesChecked": [],
-          "directStartedAt": "2026-12-03T14:30:00.073235+00:00",
-          "sourcesExplored": 3,
-          "sourcesVerified": [
-            "Gi Group",
-            "LinkedIn Jobs",
-            "Randstad Italia"
-          ],
-          "directCompletedAt": "2026-12-03T14:30:00.073235+00:00",
-          "coordinatedQueries": 84,
-          "coordinationVersion": 1,
-          "requiredSourcesTotal": 10
+        "engine": "github_backup",
+        "startedAt": "2026-12-03T15:39:23.483802Z",
+        "completedAt": "2026-12-03T15:39:46.210110Z",
+        "status": "partial",
+        "coverageMode": "tuscany_core_catalog",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 3,
+        "sourcesExplored": 3,
+        "sourcesChecked": [
+          "Gi Group",
+          "Randstad Italia",
+          "Synergie Italia"
+        ],
+        "directSourcesChecked": [],
+        "siteRestrictedSourcesChecked": [],
+        "indexedFallbackSourcesChecked": [
+          "Randstad Italia",
+          "Gi Group",
+          "Synergie Italia",
+          "Gi Group",
+          "Randstad Italia",
+          "Synergie Italia"
+        ],
+        "sourcesUnavailable": [
+          "Indeed Italia",
+          "LinkedIn Jobs"
+        ],
+        "queriesRun": 139,
+        "primaryPortalAttempts": {
+          "LinkedIn Jobs": 1,
+          "Indeed Italia": 1
         },
+        "primaryPortalVerified": {
+          "LinkedIn Jobs": 0,
+          "Indeed Italia": 0
+        },
+        "primaryNativeTerminal": {
+          "LinkedIn Jobs": {
+            "source": "LinkedIn Jobs",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-03T15:39:23.926683+00:00",
+            "plannedQueries": 165,
+            "attemptedQueries": 1,
+            "deferredQueries": 164,
+            "blockedHttpStatus": 429,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 429; use independent authorized connector/web discovery"
+          },
+          "Indeed Italia": {
+            "source": "Indeed Italia",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-03T15:39:23.952402+00:00",
+            "plannedQueries": 165,
+            "attemptedQueries": 1,
+            "deferredQueries": 164,
+            "blockedHttpStatus": 403,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 403; use independent authorized connector/web discovery"
+          }
+        },
+        "catalogSearchDiagnostics": {
+          "catalogSourcesAccountedFor": 10,
+          "catalogSourcesProbed": 8,
+          "catalogSourcesDelegated": 2,
+          "catalogSourcesUnavailable": 0,
+          "catalogOriginalJobsVerified": 6,
+          "note": "Index results are discovery only, not verified jobs."
+        },
+        "sourceCoverageDiagnostics": {
+          "sourceAdaptersAttempted": 10,
+          "attemptedNames": [
+            "Adecco Italia",
+            "Gi Group",
+            "Indeed Italia",
+            "Lavoro per Te Toscana",
+            "LinkedIn Jobs",
+            "Manpower Italia",
+            "Michael Page Italia",
+            "Openjobmetis",
+            "Randstad Italia",
+            "Synergie Italia"
+          ],
+          "unavailableNames": [
+            "Indeed Italia",
+            "LinkedIn Jobs"
+          ],
+          "verifiedOriginalPostingNames": [
+            "Gi Group",
+            "Randstad Italia",
+            "Synergie Italia"
+          ],
+          "note": "Independent catalog-clock request count must never be read as verified vacancies."
+        },
+        "universalDetailGate": {
+          "candidatePagesAttempted": 6,
+          "verified": 6,
+          "unavailable": 0,
+          "filteredByRoleLocation": 0,
+          "rejectedAfterDetail": 0,
+          "deferredAfterCap": 0,
+          "aggregatorOnlyNotPublished": 0
+        },
+        "specificJobPagesOpened": 59,
+        "specificJobPagesVerified": 6,
+        "excludedUnconfirmedSmartWorking": 0,
+        "newRegionalJobs": 0,
+        "newJobs": 0,
+        "regionsTarget": 1,
+        "regionsAttempted": [
+          "Toscana"
+        ],
+        "provincesTarget": [
+          "Firenze",
+          "Arezzo",
+          "Grosseto",
+          "Livorno",
+          "Lucca",
+          "Massa-Carrara",
+          "Pisa",
+          "Pistoia",
+          "Prato",
+          "Siena"
+        ],
+        "regionCoverage": {
+          "Toscana": {
+            "attempted": 0,
+            "indexPagesAccessible": 0,
+            "status": "covered_by_active_portals"
+          }
+        },
+        "activeJobs": 52,
+        "searchLog": [
+          {
+            "source": "LinkedIn Jobs",
+            "query": "tender office",
+            "area": "Toscana, Italia",
+            "method": "direct_public_cards",
+            "checkedAt": "2026-12-03T15:39:23.717791+00:00",
+            "evidenceUrls": [
+              "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tender+office&location=Toscana%2C+Italia&start=0&sortBy=DD"
+            ],
+            "outcome": "unavailable: HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-03T15:39:23.926683+00:00",
+            "plannedQueries": 165,
+            "attemptedQueries": 1,
+            "deferredQueries": 164,
+            "blockedHttpStatus": 429,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 429; use independent authorized connector/web discovery"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "tender office",
+            "area": "Toscana, Italia",
+            "method": "direct_public_cards",
+            "checkedAt": "2026-12-03T15:39:23.926733+00:00",
+            "evidenceUrls": [
+              "https://it.indeed.com/jobs?q=tender+office&l=Toscana&sort=date"
+            ],
+            "outcome": "unavailable: HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "Indeed Italia",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-03T15:39:23.952402+00:00",
+            "plannedQueries": 165,
+            "attemptedQueries": 1,
+            "deferredQueries": 164,
+            "blockedHttpStatus": 403,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 403; use independent authorized connector/web discovery"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:23.953220+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:23.953646+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:23.954063+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:23.954510+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:23.955179+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:23.956326+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:24.054421+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:24.067257+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:24.077611+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:24.085265+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:24.112050+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"ufficio gare\" OR \"tender specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.148754+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:24.172714+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:24.174962+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:24.192035+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.209732+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:24.221777+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:24.255920+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:24.289662+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:24.291961+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:24.299962+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:24.302602+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:24.329124+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"proposal specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.348598+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:24.389677+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:24.403768+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:24.429106+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.439773+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:24.442483+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:24.446203+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:24.494279+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:24.548851+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:24.549594+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:24.550010+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:24.556028+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"PMO\" OR \"project support\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.626963+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22PMO%22+OR+%22project+support%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:24.628935+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:24.665104+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:24.672007+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.677182+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:24.681431+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:24.740603+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:24.746590+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:24.757632+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:24.769413+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:24.772527+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:24.773480+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"sales operations\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.833451+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:24.848838+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:24.859683+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:24.866557+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:24.874044+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:24.891018+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:24.942877+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:24.965568+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:24.987601+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:25.020279+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:25.075067+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:25.079135+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"order management\" OR \"segreteria commerciale\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.080481+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:25.129489+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:25.146090+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:25.186011+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.194972+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:25.198990+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:25.206656+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:25.232958+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:25.278453+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:25.287495+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:25.306870+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:25.322041+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"ufficio gare\" OR \"tender specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.323950+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22ufficio+gare%22+OR+%22tender+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:25.373096+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:25.376406+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:25.419433+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.425062+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:25.433154+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:25.455547+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:25.482678+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:25.514893+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:25.531688+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:25.578997+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:25.598901+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid coordinator\" OR \"proposal specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.620013+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+coordinator%22+OR+%22proposal+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:25.620524+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:25.627936+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:25.631772+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.714649+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:25.721245+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:25.726864+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:25.728471+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:25.736540+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:25.772773+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:25.801093+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:25.811595+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"PMO\" OR \"project support\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.815389+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22PMO%22+OR+%22project+support%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:25.823043+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:25.841759+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:25.858283+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:25.905895+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:25.933346+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:25.950952+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:25.951389+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:25.971941+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:26.019356+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:26.052899+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:26.098755+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"sales operations\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:26.116782+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22sales+operations%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-03T15:39:26.124794+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-03T15:39:26.146381+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-03T15:39:26.159674+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-03T15:39:26.160555+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-03T15:39:26.190981+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-03T15:39:26.230536+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-03T15:39:26.241669+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-03T15:39:26.262522+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-03T15:39:26.265939+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-03T15:39:26.266770+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-03T15:39:26.340320+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"order management\" OR \"segreteria commerciale\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-03T15:39:26.352765+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22order+management%22+OR+%22segreteria+commerciale%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "method": "individual_detail_verification",
+            "checkedAt": "2026-12-03T15:39:26.460372+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesErrors": 0,
+            "specificJobPagesDeferred": 0,
+            "specificJobPagesVerified": 0,
+            "blockedHttpStatus": 429,
+            "indexedFallback": true,
+            "outcome": "unavailable: detail channel blocked"
+          },
+          {
+            "source": "Indeed Italia",
+            "method": "individual_detail_verification",
+            "checkedAt": "2026-12-03T15:39:26.460397+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesErrors": 0,
+            "specificJobPagesDeferred": 0,
+            "specificJobPagesVerified": 0,
+            "blockedHttpStatus": 403,
+            "indexedFallback": true,
+            "outcome": "unavailable: detail channel blocked"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.719090+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [],
+            "outcome": "handled_by_primary_or_ats_adapter"
+          },
+          {
+            "source": "Randstad Italia",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.719350+00:00",
+            "candidateLinksFound": 7,
+            "specificJobPagesOpened": 7,
+            "specificJobPagesVerified": 1,
+            "evidenceUrls": [
+              "https://www.randstad.it/offerte-lavoro/q-addetto-ufficio-gare/re-toscana/",
+              "https://www.randstad.it/offerte-lavoro/q-back-office-commerciale/re-toscana/",
+              "https://www.randstad.it/offerte-lavoro/q-sales-support/re-toscana/",
+              "https://www.randstad.it/offerte-lavoro/q-tender/re-toscana/",
+              "https://www.randstad.it/offerte-lavoro/q-segreteria-commerciale/re-toscana/",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Arandstad.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Arandstad.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Arandstad.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Arandstad.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "candidate_links",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 7,
+            "outcome": "success: verified original vacancy"
+          },
+          {
+            "source": "Gi Group",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.719763+00:00",
+            "candidateLinksFound": 2,
+            "specificJobPagesOpened": 2,
+            "specificJobPagesVerified": 2,
+            "evidenceUrls": [
+              "https://www.gigroup.it/offerte-lavoro/back-office-commerciale-jo/toscana-re/",
+              "https://www.gigroup.it/offerte-lavoro/responsabile-appalti-ed-offerte-responsabile-ufficio-gare-jo/toscana-re/",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Agigroup.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Agigroup.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Agigroup.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Agigroup.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "candidate_links",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 2,
+            "outcome": "success: verified original vacancy"
+          },
+          {
+            "source": "Indeed Italia",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.720864+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [],
+            "outcome": "handled_by_primary_or_ats_adapter"
+          },
+          {
+            "source": "Adecco Italia",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.721174+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [
+              "https://www.adecco.it/it-it/offerte-lavoro/j-back-office-commerciale",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aadecco.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aadecco.com+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aadecco.com+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aadecco.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "no_readable_role_links",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "outcome": "unconfirmed: no verified original posting"
+          },
+          {
+            "source": "Manpower Italia",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.724369+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [
+              "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amanpower.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amanpower.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amanpower.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amanpower.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "no_configured_endpoint",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "outcome": "unconfirmed: no verified original posting"
+          },
+          {
+            "source": "Synergie Italia",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.727523+00:00",
+            "candidateLinksFound": 50,
+            "specificJobPagesOpened": 50,
+            "specificJobPagesVerified": 3,
+            "evidenceUrls": [
+              "https://www.synergie-italia.it/sitemap-jobs.xml",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Asynergie-italia.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Asynergie-italia.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Asynergie-italia.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Asynergie-italia.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "no_configured_endpoint",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 50,
+            "outcome": "success: verified original vacancy"
+          },
+          {
+            "source": "Openjobmetis",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.728384+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aopenjobmetis.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aopenjobmetis.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aopenjobmetis.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Aopenjobmetis.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "no_configured_endpoint",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "outcome": "unconfirmed: no verified original posting"
+          },
+          {
+            "source": "Michael Page Italia",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.733356+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amichaelpage.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amichaelpage.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amichaelpage.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Amichaelpage.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "no_configured_endpoint",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "outcome": "unconfirmed: no verified original posting"
+          },
+          {
+            "source": "Lavoro per Te Toscana",
+            "method": "catalog_source_individual_vacancy_probe",
+            "checkedAt": "2026-12-03T15:39:23.737427+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesVerified": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Alavoro.regione.toscana.it+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22+OR+%22specialista+gare%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Alavoro.regione.toscana.it+%28%22gare+e+appalti%22+OR+%22bid+specialist%22+OR+%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Alavoro.regione.toscana.it+%28%22proposal+specialist%22+OR+%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29",
+              "https://www.bing.com/search?format=rss&cc=IT&setlang=it&mkt=it-IT&q=site%3Alavoro.regione.toscana.it+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+%28Toscana+OR+Firenze+OR+Arezzo+OR+Grosseto+OR+Livorno+OR+Lucca+OR+Massa+OR+Carrara+OR+Pisa+OR+Pistoia+OR+Prato+OR+Siena+OR+Valdarno%29"
+            ],
+            "directOutcome": "no_configured_endpoint",
+            "indexedLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "outcome": "unconfirmed: no verified original posting"
+          },
+          {
+            "source": "Gi Group",
+            "method": "universal_individual_vacancy_gate",
+            "checkedAt": "2026-12-03T15:39:46.185510+00:00",
+            "outcome": "success: verified original vacancy",
+            "status": "verified",
+            "candidateCount": 2,
+            "specificJobPagesVerified": 2
+          },
+          {
+            "source": "Randstad Italia",
+            "method": "universal_individual_vacancy_gate",
+            "checkedAt": "2026-12-03T15:39:46.185524+00:00",
+            "outcome": "success: verified original vacancy",
+            "status": "verified",
+            "candidateCount": 1,
+            "specificJobPagesVerified": 1
+          },
+          {
+            "source": "Synergie Italia",
+            "method": "universal_individual_vacancy_gate",
+            "checkedAt": "2026-12-03T15:39:46.185528+00:00",
+            "outcome": "success: verified original vacancy",
+            "status": "verified",
+            "candidateCount": 3,
+            "specificJobPagesVerified": 3
+          }
+        ],
+        "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate.",
         "directNewJobsIncluded": 0
       }
     }
