@@ -21869,6 +21869,15 @@
             "indeed-391276a8c14d78e3"
           ]
         }
+      },
+      "15:30": {
+        "status": "running",
+        "engine": "github_backup",
+        "scheduledFor": "2026-12-03T15:30:00+01:00",
+        "startedAt": "2026-12-03T15:39:21.096724+00:00",
+        "queriesRun": 0,
+        "newJobs": 0,
+        "note": "Scansione avviata; checkpoint pubblicato prima delle richieste alle fonti."
       }
     }
   },
