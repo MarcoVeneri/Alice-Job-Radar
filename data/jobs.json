@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:35:16.926Z",
+  "generatedAt": "2026-12-04T15:36:11.743Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
@@ -19352,7 +19352,7 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 1,
-          "updatedAt": "2026-12-04T15:35:01.69824+00:00",
+          "updatedAt": "2026-12-04T15:36:02.475243+00:00",
           "detailsTotal": 406,
           "searchesTotal": 286,
           "detailsAttempted": 406,
@@ -19390,7 +19390,12 @@
         "coordinatedQueries": 188,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 3
+        "newJobs": 3,
+        "recoveryPublishedIds": [
+          "indeed-57e2755e77784b2b",
+          "indeed-3d32b73dd2e97f8d",
+          "indeed-cd506af0db8406ba"
+        ]
       },
       "15:30": {
         "scope": "Toscana",
@@ -19406,16 +19411,65 @@
               "blocked": true,
               "planned": 143,
               "attempted": 1,
-              "connector": null,
+              "connector": {
+                "reason": "Limite del connettore dopo due tentativi. Copertura delle province restante solo tramite indice.",
+                "status": "partial",
+                "queries": [
+                  {
+                    "area": "Firenze",
+                    "error": null,
+                    "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                    "entries": 0
+                  },
+                  {
+                    "area": "Firenze",
+                    "error": null,
+                    "search": "\"bid coordinator\" OR \"tender specialist\" OR \"tender office\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+                    "entries": 10
+                  },
+                  {
+                    "area": "Arezzo",
+                    "error": null,
+                    "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                    "entries": 0
+                  },
+                  {
+                    "area": "Arezzo",
+                    "error": null,
+                    "search": "\"bid coordinator\" OR \"tender specialist\" OR \"tender office\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+                    "entries": 4
+                  },
+                  {
+                    "area": "Grosseto",
+                    "error": null,
+                    "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+                    "entries": 0
+                  },
+                  {
+                    "area": "Grosseto",
+                    "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 3 seconds.",
+                    "search": "\"bid coordinator\" OR \"tender specialist\" OR \"tender office\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+                    "entries": 0
+                  },
+                  {
+                    "area": "Grosseto",
+                    "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 33 seconds.",
+                    "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\" OR \"Tender Office\" OR \"Tender Specialist\" OR \"Bid Coordinator\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+                    "entries": 0
+                  }
+                ],
+                "completedAt": "2026-12-04T15:35:51.597Z",
+                "queriesSucceeded": 5
+              },
               "successful": 0,
               "lastChecked": "2026-12-04T14:31:00.293302+00:00"
             },
             "LinkedIn": {
               "blocked": false,
               "planned": 143,
-              "attempted": 50,
-              "successful": 49,
-              "lastChecked": "2026-12-04T15:35:00.621164+00:00"
+              "attempted": 51,
+              "successful": 50,
+              "lastChecked": "2026-12-04T15:36:00.963713+00:00"
             }
           },
           "timedOut": false,
@@ -19423,10 +19477,10 @@
           "indexedOnly": 9,
           "catalogTotal": 10,
           "detailsTotal": 164,
-          "directSources": 2,
+          "directSources": 3,
           "indeedPublished": 0,
           "catalogProcessed": 10,
-          "detailsAttempted": 160,
+          "detailsAttempted": 164,
           "catalogUnavailable": 0,
           "detailsUnavailable": 41
         },
@@ -19434,24 +19488,779 @@
         "directAttempts": 1,
         "priorityWorker": {
           "published": 0,
-          "updatedAt": "2026-12-04T15:35:01.717253+00:00",
+          "updatedAt": "2026-12-04T15:36:02.490954+00:00",
           "detailsTotal": 162,
           "searchesTotal": 286,
-          "detailsAttempted": 158,
-          "searchesAttempted": 51
+          "detailsAttempted": 162,
+          "searchesAttempted": 52
         },
         "sourcesChecked": [],
         "directStartedAt": "2026-12-04T14:30:00.125763+00:00",
-        "sourcesExplored": 2,
+        "sourcesExplored": 3,
         "sourcesVerified": [
+          "Indeed Italia",
           "LinkedIn Jobs",
           "Randstad Italia"
         ],
         "directCompletedAt": "2026-12-04T14:30:00.125763+00:00",
-        "coordinatedQueries": 65,
+        "coordinatedQueries": 71,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 0
+        "newJobs": 0,
+        "recoveryAudit": {
+          "web": [
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Lucca"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "LinkedIn Jobs",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Lucca"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Randstad Italia",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Lucca"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Gi Group",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Lucca"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Indeed Italia",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Adecco Italia",
+              "province": "Firenze"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Adecco Italia",
+              "province": "Arezzo"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Adecco Italia",
+              "province": "Grosseto"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Adecco Italia",
+              "province": "Livorno"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Adecco Italia",
+              "province": "Lucca"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Adecco Italia",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Adecco Italia",
+              "province": "Pisa"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Adecco Italia",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Adecco Italia",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Adecco Italia",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Lucca"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Manpower Italia",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Lucca"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Synergie Italia",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Arezzo"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Openjobmetis",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Lucca"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Openjobmetis",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Openjobmetis",
+              "province": "Siena"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Firenze"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Arezzo"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Lucca"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Michael Page Italia",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Pisa"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Pistoia"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Michael Page Italia",
+              "province": "Siena"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Firenze"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Arezzo"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Grosseto"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Livorno"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Lucca"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Massa-Carrara"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Pisa"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Pistoia"
+            },
+            {
+              "result": "nessun link indicizzato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Prato"
+            },
+            {
+              "result": "indice consultato",
+              "source": "Lavoro per Te Toscana",
+              "province": "Siena"
+            }
+          ],
+          "checkedAt": "2026-12-04T15:35:51.597Z",
+          "detailLinks": [
+            {
+              "url": "https://it.linkedin.com/jobs/view/sales-back-office-sostituzione-maternit%C3%A0-at-techniconsult-group-4473765228",
+              "result": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/responsabile-ufficio-gare-at-chianti-restorations-srl-luxury-property-restoration-company-4497189785",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-acquisti-auto-usate-e-back-office-firenze-osmannoro-at-euspert-4496908023",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/impiegato-a-ufficio-gare-at-ali-professional-4471287088",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/impiegato-a-ordini-per-e-commerce-tessile-at-atitka-srl-4495323128",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-a-back-office-commerciale-per-soluzioni-gestione-domestica-at-key-absolute-4441349328",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/junior-sales-marketing-assistant-at-terre-di-sacra-4484603171",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/sales-manager-at-adecco-4493873927",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/back-office-commerciale-at-skyland-4495511444",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/back-office-commerciale-at-risors-e-srl-4495845244",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-a-customer-service-estero-sost-maternit%C3%A0-pisa-at-manpower-italy-4492694580",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/tender-specialist-at-ati-project-4495927215",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/architetto-ingegnere-tender-specialist-at-studio-carani-e-pieroni-ingegneri-associati-4487166744",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/back-office-commercial-lingua-tedesca-at-ali-lavoro-4485478060",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/impiegato-del-back-office-at-during-spa-agenzia-per-il-lavoro-filiale-di-prato-4487475063",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/impiegati-ufficio-gare-e-appalti-at-consiag-servizi-comuni-srl-4474045247",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/impiegata-back-office-at-gmg-spa-concessionaria-ufficiale-mercedes-benz-4482277661",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-a-al-back-office-commerciale-at-during-spa-agenzia-per-il-lavoro-filiale-di-prato-4485844184",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/impiegato-impiegata-back-office-commerciale-at-archimede-agenzia-per-il-lavoro-filiale-di-udine-4493628407",
+              "result": "rinviato dopo 429"
+            },
+            {
+              "url": "https://www.randstad.it/offerte-lavoro/sales-back-office-categorie-protette-l-6899-udine_pasian-di-prato_a78b591d-c059-44f6-931d-7ae345371f72/",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-sales-proposals-specialist-maternity-cover/1384463/",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/san-casciano-in-val-di-pesa-firenze-neo-diplomata-o-back-office-commerciale-junior/1401473/",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/uzzano-pistoia-addett-customer-service-spare-parts-spagnolo-e-inglese/1372771/",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/casole-delsa-siena-back-office-commerciale-estero/1378281/",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=d9921d922a7b671d",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=d5fe2e86a17b6ca3",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=3e56734cfabc4e69",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=aa9ddd5150925685",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=8280a23b50a8bd45",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=fbf622eec769ddc6",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=0e6ef89e9978005f",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=db952f2ee0ba2b58",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=d2c8b55c10f5ae2a",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://it.indeed.com/viewjob?jk=f597a42697e3a7d7",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://www.adecco.com/it-it/cerca-lavoro/back-office-commerciale-e-addettoa-gare-dappalto-calenzano-firenze/c9548c44-d15d-4977-a03c-9f13367fb981",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-back-office-commerciale-e-logistico-junior-santa-maria-a-monte-pisa/c78ad840-2245-4db1-98b1-5ea12bad1625",
+              "result": "HTTP Error 410: Gone"
+            },
+            {
+              "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/junior-technical-sales-account/1051189",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/sector/back-office-commerciale/1072543",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/legal/legal-tender-specialist/1067084",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://www.manpower.it/it/annuncio-lavoro/industry/sector/export-area-manager-macchinari-industriali/54047",
+              "result": "scheda originale"
+            },
+            {
+              "url": "https://www.manpower.it/it/annuncio-lavoro/consumer-products/logistica/back-office-commerciale/1064633",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/back-office-commerciale-estero-140792",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/account-commerciale-estero-140347",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://openjobmetis.it/en/candidati/offerte-di-lavoro/addettoa-back-office-commerciale-e-marketing-con-inglese-141541",
+              "result": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-customer-service-chiesina-uzzanese-143524",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/back-office-commerciale-italia-143355",
+              "result": "scheda non confermata"
+            },
+            {
+              "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-back-office-commerciale-141063",
+              "result": "scheda non confermata"
+            }
+          ],
+          "recoveredMorningIds": [
+            "indeed-57e2755e77784b2b",
+            "indeed-3d32b73dd2e97f8d",
+            "indeed-cd506af0db8406ba"
+          ]
+        },
+        "indeedConnector": {
+          "reason": "Limite del connettore dopo due tentativi. Copertura delle province restante solo tramite indice.",
+          "status": "partial",
+          "queries": [
+            {
+              "area": "Firenze",
+              "error": null,
+              "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+              "entries": 0
+            },
+            {
+              "area": "Firenze",
+              "error": null,
+              "search": "\"bid coordinator\" OR \"tender specialist\" OR \"tender office\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+              "entries": 10
+            },
+            {
+              "area": "Arezzo",
+              "error": null,
+              "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+              "entries": 0
+            },
+            {
+              "area": "Arezzo",
+              "error": null,
+              "search": "\"bid coordinator\" OR \"tender specialist\" OR \"tender office\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+              "entries": 4
+            },
+            {
+              "area": "Grosseto",
+              "error": null,
+              "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\"",
+              "entries": 0
+            },
+            {
+              "area": "Grosseto",
+              "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 3 seconds.",
+              "search": "\"bid coordinator\" OR \"tender specialist\" OR \"tender office\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+              "entries": 0
+            },
+            {
+              "area": "Grosseto",
+              "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 33 seconds.",
+              "search": "\"Bid Manager\" OR \"Responsabile gare e offerte\" OR \"Tender Office\" OR \"Tender Specialist\" OR \"Bid Coordinator\" OR proposal OR \"ufficio gare\" OR \"segreteria commerciale\" OR \"back office commerciale\"",
+              "entries": 0
+            }
+          ],
+          "completedAt": "2026-12-04T15:35:51.597Z",
+          "queriesSucceeded": 5
+        }
       }
     }
   },
