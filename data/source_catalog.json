@@ -1,7 +1,7 @@
 {
-  "version": "tuscany-keywords-2026-11-29-r4",
-  "mode": "tuscany-only",
-  "policy": "Search by role keywords across Tuscany; include full-time, part-time, hybrid, remote, onsite and unspecified arrangements. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes.",
+  "version": "linkedin-italy-2026-12-06-r5",
+  "mode": "linkedin-italy-other-sources-tuscany",
+  "policy": "Search LinkedIn Jobs nationwide across Italy, including all workplace arrangements (onsite, hybrid, remote, unspecified), with Firenze and Tuscany prioritized in ranking only; never exclude LinkedIn vacancies by workplace arrangement or Italian region. Search all other sources across Tuscany as before. Include full-time and part-time. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -13,7 +13,48 @@
       "name": "LinkedIn Jobs",
       "type": "generalist",
       "tier": "A",
-      "searchDomain": "linkedin.com"
+      "searchDomain": "linkedin.com",
+      "location": "Italia",
+      "searchScope": "national",
+      "workplaceTypes": [
+        "onsite",
+        "hybrid",
+        "remote",
+        "unspecified"
+      ],
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "bid coordinator",
+        "bid & tender coordinator",
+        "tender coordinator",
+        "tender specialist",
+        "proposal coordinator",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator"
+      ]
     },
     {
       "name": "Randstad Italia",
