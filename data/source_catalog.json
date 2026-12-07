@@ -1,7 +1,7 @@
 {
-  "version": "linkedin-italy-2026-12-06-r5",
+  "version": "linkedin-italy-2026-12-07-r6",
   "mode": "linkedin-italy-other-sources-tuscany",
-  "policy": "Search LinkedIn Jobs nationwide across Italy, including all workplace arrangements (onsite, hybrid, remote, unspecified), with Firenze and Tuscany prioritized in ranking only; never exclude LinkedIn vacancies by workplace arrangement or Italian region. Search all other sources across Tuscany as before. Include full-time and part-time. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes.",
+  "policy": "Search LinkedIn Jobs nationwide across Italy, including all workplace arrangements (onsite, hybrid, remote, unspecified), with Firenze and Tuscany prioritized in ranking only; never exclude LinkedIn vacancies by workplace arrangement or Italian region. Search all other sources across Tuscany as before. Include full-time and part-time. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes. Minimum declared gross annual salary: EUR 28,000 inclusive, no maximum; include vacancies with salary unspecified. Supersedes any prior EUR 35,000 threshold.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
