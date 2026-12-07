@@ -22,7 +22,7 @@ self.addEventListener("fetch",e=>{
  const c=caches.open(FAST_CACHE);
  const live=c.then(async cache=>{const res=await fetch(req,{cache:data?"no-store":"no-cache"});if(res.ok)await cache.put(key,res.clone());return res;});
  const cached=c.then(cache=>cache.match(key));
- if(data){e.respondWith(live.catch(async()=>await cached||Response.error()));return;}
+ if(data||req.mode==="navigate"){e.respondWith(live.catch(async()=>await cached||Response.error()));return;}
  e.waitUntil(live.then(()=>{},()=>{}));
  e.respondWith(cached.then(hit=>hit||live).catch(()=>Response.error()));
 });
