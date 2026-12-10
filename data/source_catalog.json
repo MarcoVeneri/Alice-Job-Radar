@@ -1,7 +1,7 @@
 {
-  "version": "linkedin-italy-2026-12-07-r6",
+  "version": "linkedin-italy-agency-multichannel-2026-12-10-r8",
   "mode": "linkedin-italy-other-sources-tuscany",
-  "policy": "Search LinkedIn Jobs nationwide across Italy, including all workplace arrangements (onsite, hybrid, remote, unspecified), with Firenze and Tuscany prioritized in ranking only; never exclude LinkedIn vacancies by workplace arrangement or Italian region. Search all other sources across Tuscany as before. Include full-time and part-time. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes. Minimum declared gross annual salary: EUR 28,000 inclusive, no maximum; include vacancies with salary unspecified. Supersedes any prior EUR 35,000 threshold.",
+  "policy": "Search LinkedIn Jobs nationwide across Italy, including all workplace arrangements (onsite, hybrid, remote, unspecified), with Firenze and Tuscany prioritized in ranking only; never exclude LinkedIn vacancies by workplace arrangement or Italian region. Search all other sources across Tuscany as before. Include full-time and part-time. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes. Minimum declared gross annual salary: EUR 28,000 inclusive, no maximum; include vacancies with salary unspecified. Supersedes any prior EUR 35,000 threshold. Use separate keyword families and all configured official listing URLs for agency/public sources, then verify individual source-specific postings. Count attempted, indexed, original verified, excluded, and blocked separately. Keep monthly or ambiguous pay for review rather than assuming annualization.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -54,6 +54,10 @@
         "back office amministrativo commerciale",
         "coordinatore ufficio gare",
         "bid and tender coordinator"
+      ],
+      "nativeAreas": [
+        "Italia",
+        "Toscana, Italia"
       ]
     },
     {
@@ -66,6 +70,12 @@
         "https://www.randstad.it/offerte-lavoro/q-sales-support/re-toscana/",
         "https://www.randstad.it/offerte-lavoro/q-tender/re-toscana/",
         "https://www.randstad.it/offerte-lavoro/q-segreteria-commerciale/re-toscana/"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
       ]
     },
     {
@@ -75,6 +85,12 @@
       "url": "https://www.gigroup.it/offerte-lavoro/back-office-commerciale-jo/toscana-re/",
       "additionalUrls": [
         "https://www.gigroup.it/offerte-lavoro/responsabile-appalti-ed-offerte-responsabile-ufficio-gare-jo/toscana-re/"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
       ]
     },
     {
@@ -90,7 +106,12 @@
       "type": "agency",
       "tier": "candidate",
       "verificationRequired": true,
-      "url": "https://www.adecco.it/it-it/offerte-lavoro/j-back-office-commerciale"
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ]
     },
     {
       "name": "Manpower Italia",
@@ -98,7 +119,16 @@
       "type": "agency",
       "tier": "candidate",
       "verificationRequired": true,
-      "sitemap": "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
+      "sitemap": "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml",
+      "additionalUrls": [
+        "https://www.manpower.it/it/trova-lavoro/professioni/back-office"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ]
     },
     {
       "name": "Synergie Italia",
@@ -106,28 +136,66 @@
       "type": "agency",
       "tier": "candidate",
       "verificationRequired": true,
-      "sitemap": "https://www.synergie-italia.it/sitemap-jobs.xml"
+      "sitemap": "https://www.synergie-italia.it/sitemap-jobs.xml",
+      "additionalUrls": [
+        "https://www.synergie-italia.it/candidato/offerte-di-lavoro?query=back+office",
+        "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-firenze",
+        "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-prato"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ]
     },
     {
       "name": "Openjobmetis",
       "searchDomain": "openjobmetis.it",
       "type": "agency",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "additionalUrls": [
+        "https://openjobmetis.it/it/candidati/offerte-di-lavoro"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ]
     },
     {
       "name": "Michael Page Italia",
       "searchDomain": "michaelpage.it",
       "type": "agency",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "additionalUrls": [
+        "https://www.michaelpage.it/jobs/toscana/italia"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ]
     },
     {
       "name": "Lavoro per Te Toscana",
       "searchDomain": "lavoro.regione.toscana.it",
       "type": "public",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "additionalUrls": [
+        "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ]
     }
   ],
   "keywords": [
