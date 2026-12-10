@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "completedAt": "2026-12-10T10:46:31Z",
+  "scheduledFor": null,
+  "startedAt": null,
+  "status": "partial",
+  "newJobs": 0,
+  "requiredSourcesTotal": 10,
+  "requiredSourcesChecked": 0,
+  "indeedQueries": [
+    {
+      "keyword": "ufficio gare",
+      "returned": 5,
+      "totalEstimated": 6
+    },
+    {
+      "keyword": "tender specialist",
+      "returned": 5,
+      "totalEstimated": 7
+    },
+    {
+      "keyword": "bid manager",
+      "returned": 0,
+      "totalEstimated": 0
+    },
+    {
+      "keyword": "sales support",
+      "returned": 4,
+      "totalEstimated": 4
+    }
+  ],
+  "sourceResults": [
+    {
+      "source": "Indeed Italia",
+      "status": "partial",
+      "method": "official_api",
+      "returned": 14,
+      "reason": "Four regional queries; coverage limited; no new eligible vacancy confirmed."
+    },
+    {
+      "source": "LinkedIn Jobs",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Randstad Italia",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Gi Group",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Adecco Italia",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Manpower Italia",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Synergie Italia",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Openjobmetis",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Michael Page Italia",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    },
+    {
+      "source": "Lavoro per Te Toscana",
+      "status": "partial",
+      "method": "public_index",
+      "reason": "Indexed search attempted; complete original vacancy verification not achieved."
+    }
+  ],
+  "notes": [
+    "No changes to scheduled slots, job history or application states.",
+    "Primary jobs.json update failed with HTTP/2 protocol error; readback confirmed unchanged. No new confirmed offers to insert. Space page updated. Supabase and push not verified."
+  ]
+}
