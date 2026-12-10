@@ -566,13 +566,19 @@ def main(slot_override=None):
     verified_urls = {job_url(j["url"]): j for j in old if j.get("url")}
     verified_urls.update({job_url(j["verificationEvidenceUrl"]): j for j in old if j.get("verificationEvidenceUrl")})
     for candidate in verified_jobs:
+        # The fallback does not verify commute or nationwide remote eligibility.
+        # Let the national pass admit only originals with explicit compatibility.
+        if not in_tuscany(candidate.get("location")):
+            from job_schema import workable_italy
+            if not workable_italy(candidate):
+                continue
         link = job_url(candidate["url"])
         if link in verified_urls:
             existing = verified_urls[link]
             existing.update({k: candidate[k] for k in (
                 "verifiedAt", "verificationLevel", "verificationEvidenceUrl", "active", "remote", "workMode", "checks")})
             if candidate.get("italyVerified") is True:
-                existing.update({"italyVerified": True, "searchScope": "linkedin-italy", "location": candidate["location"]})
+                existing.update({k: candidate[k] for k in ("italyVerified", "searchScope", "location", "workplaceCompatibility", "workplaceEvidence") if k in candidate})
                 existing.pop("scopeExcluded", None)
             for key in ("contract", "salary"):
                 if candidate[key] not in ("Da verificare", "Non indicata"):

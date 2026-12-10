@@ -1,7 +1,7 @@
 {
-  "version": "linkedin-italy-agency-multichannel-2026-12-10-r8",
-  "mode": "linkedin-italy-other-sources-tuscany",
-  "policy": "Search LinkedIn Jobs nationwide across Italy, including all workplace arrangements (onsite, hybrid, remote, unspecified), with Firenze and Tuscany prioritized in ranking only; never exclude LinkedIn vacancies by workplace arrangement or Italian region. Search all other sources across Tuscany as before. Include full-time and part-time. Verify original vacancies. Candidate sources must be attempted and individually classified; do not treat indexed listings or HTTP 200 as verification. Use only permitted access routes. Minimum declared gross annual salary: EUR 28,000 inclusive, no maximum; include vacancies with salary unspecified. Supersedes any prior EUR 35,000 threshold. Use separate keyword families and all configured official listing URLs for agency/public sources, then verify individual source-specific postings. Count attempted, indexed, original verified, excluded, and blocked separately. Keep monthly or ambiguous pay for review rather than assuming annualization.",
+  "version": "multichannel-italy-tuscany-2026-12-10-r9",
+  "mode": "italy-workable-from-tuscany",
+  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -17,9 +17,9 @@
       "location": "Italia",
       "searchScope": "national",
       "workplaceTypes": [
-        "onsite",
-        "hybrid",
         "remote",
+        "hybrid",
+        "onsite",
         "unspecified"
       ],
       "priorityLocations": [
@@ -53,7 +53,11 @@
         "logistics coordinator",
         "back office amministrativo commerciale",
         "coordinatore ufficio gare",
-        "bid and tender coordinator"
+        "bid and tender coordinator",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "contract and tender specialist"
       ],
       "nativeAreas": [
         "Italia",
@@ -98,7 +102,17 @@
       "searchDomain": "it.indeed.com",
       "type": "generalist",
       "tier": "candidate",
-      "verificationRequired": true
+      "verificationRequired": true,
+      "nationalAreas": [
+        "Milano, IT",
+        "Roma, IT",
+        "Bologna, IT",
+        "Verona, IT",
+        "Torino, IT",
+        "Padova, IT",
+        "Napoli, IT",
+        "Bari, IT"
+      ]
     },
     {
       "name": "Adecco Italia",
@@ -213,7 +227,14 @@
     "senior sales support",
     "back office commerciale",
     "segreteria commerciale",
-    "sales operations"
+    "sales operations",
+    "gare e contratti",
+    "addetto bandi",
+    "amministrativo gare",
+    "tender coordinator",
+    "bid coordinator",
+    "proposal coordinator",
+    "contract and tender specialist"
   ],
   "provinces": [
     "Firenze",
@@ -226,5 +247,52 @@
     "Pistoia",
     "Prato",
     "Siena"
-  ]
+  ],
+  "nationalPass": {
+    "scope": "italy-workable-from-tuscany",
+    "roles": [
+      "tender",
+      "ufficio gare",
+      "bid",
+      "proposal",
+      "gare e contratti",
+      "addetto bandi",
+      "contract and tender"
+    ],
+    "channels": [
+      "LinkedIn Jobs",
+      "Indeed Italia",
+      "Portali carriera aziendali"
+    ],
+    "workplaceTypes": [
+      "remote",
+      "hybrid-compatible-from-tuscany"
+    ],
+    "review": "unknown workplace mode or attendance cadence: audit list only",
+    "indeedAreas": [
+      "Milano, IT",
+      "Roma, IT",
+      "Bologna, IT",
+      "Verona, IT",
+      "Torino, IT",
+      "Padova, IT",
+      "Napoli, IT",
+      "Bari, IT"
+    ],
+    "priorityCareerSites": [
+      "careers.sdggroup.com",
+      "careers.terumo-europe.com",
+      "jobs.aon.com",
+      "mashfrog.com"
+    ],
+    "recordFields": [
+      "italyVerified",
+      "searchScope",
+      "workplaceCompatibility",
+      "workplaceEvidence",
+      "verificationLevel",
+      "verificationEvidenceUrl",
+      "verifiedAt"
+    ]
+  }
 }

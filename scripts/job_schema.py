@@ -13,6 +13,19 @@ def national_linkedin(job):
     host = urlparse(str(job.get("url") or "")).hostname or ""
     return (host == "linkedin.com" or host.endswith(".linkedin.com")) and job.get("verificationLevel") == "individual_original_posting" and (job.get("italyVerified") is True or job.get("searchScope") == "linkedin-italy-extraordinary")
 
+def workable_italy(job):
+    evidence = urlparse(str(job.get("verificationEvidenceUrl") or ""))
+    original = urlparse(str(job.get("url") or ""))
+    detail = job.get("workplaceEvidence")
+    return (job.get("searchScope") == "italy-workable-from-tuscany"
+            and job.get("italyVerified") is True
+            and job.get("verificationLevel") == "individual_original_posting"
+            and bool(job.get("verifiedAt"))
+            and evidence.scheme == "https" and bool(evidence.hostname)
+            and original.scheme == "https" and bool(original.hostname)
+            and job.get("workplaceCompatibility") in ("remote-from-italy", "hybrid-from-tuscany")
+            and isinstance(detail, str) and bool(detail.strip()))
+
 
 def normalized_score(value):
     if isinstance(value, bool):
@@ -75,9 +88,9 @@ def normalize_catalog(data):
                 # Missing/unknown eligibility must not become a positive claim.
                 job[key] = normalized_bool(old)
                 counts[key] += 1
-    if (data.get("filterPolicy") or {}).get("scope") in ("tuscany-only", "linkedin-italy-other-sources-tuscany"):
+    if (data.get("filterPolicy") or {}).get("scope") in ("tuscany-only", "linkedin-italy-other-sources-tuscany", "italy-workable-from-tuscany"):
         for job in jobs:
-            if job.get("active") and not (in_tuscany(job.get("location")) or national_linkedin(job)):
+            if job.get("active") and not (in_tuscany(job.get("location")) or workable_italy(job) or national_linkedin(job)):
                 job["active"] = False
                 job["scopeExcluded"] = "outside_or_unconfirmed_tuscany"
                 counts["scopeExcluded"] += 1
@@ -95,6 +108,8 @@ def independent_original(job):
     host = parsed.hostname or ""
     if parsed.scheme != "https" or not job.get("verifiedAt") or not job.get("verificationEvidenceUrl"):
         return False
+    if workable_italy(job):
+        return True
     if national_linkedin(job):
         return "/jobs/view/" in parsed.path
     return ((host == "indeed.com" or host.endswith(".indeed.com"))
@@ -123,6 +138,7 @@ def merge_independent_recovery(data, recovery):
                 continue
             for key in ("verifiedAt", "verificationLevel", "verificationEvidenceUrl",
                         "italyVerified", "searchScope", "location", "workMode",
+                        "workplaceCompatibility", "workplaceEvidence",
                         "remote", "checks", "contract", "salary"):
                 if key in job and job[key] not in ("Non indicata", "Da verificare", ""):
                     previous[key] = job[key]
@@ -140,7 +156,7 @@ def write_catalog(path, data):
     recovery_file = Path(path).with_name("independent_recovery.json")
     if recovery_file.is_file():
         merge_independent_recovery(data, json.loads(recovery_file.read_text(encoding="utf-8")))
-    data.setdefault("filterPolicy", {}).update({"scope":"linkedin-italy-other-sources-tuscany","version":"2026-12-10-r7","minimum":"verified original vacancy; LinkedIn Italy, other sources Tuscany; all work arrangements; declared annual salary at least EUR 28000 or unspecified","preservedHistoricalJobs":True})
+    data.setdefault("filterPolicy", {}).update({"scope":"italy-workable-from-tuscany","version":"2026-12-10-r9","minimum":"verified original vacancy; Tuscany all work arrangements, other Italian locations require compatible remote or hybrid; EUR 28000 or undisclosed","preservedHistoricalJobs":True})
     normalize_catalog(data)
     path = Path(path)
     tmp = path.with_name(path.name + ".tmp")
@@ -184,6 +200,11 @@ def self_test():
     assert independent_original(linked) and independent_original(indeed)
     assert not independent_original({**indeed, "location":"Milano"})
     assert not independent_original({**indeed, "url":"https://it.indeed.com/jobs?q=tender"})
+    national = {**indeed, "location":"Milano", "searchScope":"italy-workable-from-tuscany",
+                "workplaceCompatibility":"remote-from-italy", "workplaceEvidence":"Full remote anywhere in Italy"}
+    assert independent_original(national)
+    assert not independent_original({**national, "workplaceEvidence":""})
+    assert not independent_original({**national, "workplaceCompatibility":"hybrid-unspecified"})
     historic = {**linked, "active":False, "italyVerified":False, "saved":True,
                 "scopeExcluded":"outside_or_unconfirmed_tuscany",
                 "verifiedAt":"2026-12-09T08:00:00Z"}
