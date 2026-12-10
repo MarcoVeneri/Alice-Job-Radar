@@ -192,6 +192,8 @@ function paint(audit,history=[],jobs=null){
           status="In corso";
           detail=runLabel(a,r,published,slot);
           box.classList.add("partial");
+        }else if(["partial","complete"].includes(r.status)&&!window.alicePublicationVerified?.(r,slot)){
+          status="Pubblicazione da verificare";detail="Controllo automatico PWA e database non ancora confermato · "+runLabel(a,r,published,slot);box.classList.add("partial");
         }else if(r.status==="complete"){
           status="Completata";
           detail=runLabel(a,r,published,slot);
