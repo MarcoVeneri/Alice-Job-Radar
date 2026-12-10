@@ -116,7 +116,7 @@ function syncLabels(){
   if(morning)morning.textContent="09:30";
   if(afternoon)afternoon.textContent="15:30";
   const footer=document.querySelector(".footer");
-  if(footer)footer.textContent="Alice Job Radar · PWA v6.64 · aggiornamento automatico 09:30 / 15:30";
+  if(footer)footer.textContent="Alice Job Radar · PWA v6.65 · aggiornamento automatico 09:30 / 15:30";
 }
 // Count distinct published offers by first discovery in Rome, not by the
 // automated adapter's (possibly zero) counter. Recovery offers are included
@@ -180,7 +180,7 @@ function paint(audit,history=[],jobs=null){
         box.classList.add("failed");
       }else{
         const a=auditNumbers(r);
-        fullDetail=a.explored+"/"+a.total+" fonti esplorate · "+a.queries+" controlli · "+a.newJobs+" nuove";
+        fullDetail=a.explored+"/"+a.total+" fonti esplorate · "+a.queries+" controlli · "+a.newJobs+" segnalate dal motore automatico";
         time=actualTime((r.status==="running"||r.status==="in_progress")?r.startedAt:(r.completedAt||r.startedAt||r.scheduledFor));
         if(r.status==="queued"){
           status="In attesa di avvio";time="";detail="Scansione registrata";box.classList.add("partial");
