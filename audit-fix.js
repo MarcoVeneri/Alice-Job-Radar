@@ -116,7 +116,7 @@ function syncLabels(){
   if(morning)morning.textContent="09:30";
   if(afternoon)afternoon.textContent="15:30";
   const footer=document.querySelector(".footer");
-  if(footer)footer.textContent="Alice Job Radar · PWA v7.01 · aggiornamento automatico 09:30 / 15:30";
+  if(footer)footer.textContent="Alice Job Radar · PWA v7.02 · aggiornamento automatico 09:30 / 15:30";
 }
 // Count distinct published offers by first discovery in Rome, not by the
 // automated adapter's (possibly zero) counter. Recovery offers are included
