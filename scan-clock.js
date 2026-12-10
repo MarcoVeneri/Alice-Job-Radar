@@ -102,6 +102,23 @@
           const dt = new Date(j.firstSeenRun);
           return !Number.isNaN(dt.getTime()) && new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(dt) === slot;
         }).length;
+        // A missing heartbeat must never leave the scheduled slot running forever.
+        const liveState = ["running","in_progress","queued"].includes(run.status);
+        const heartbeat = Date.parse(run.heartbeatAt || run.updatedAt || run.lastProgressAt || run.startedAt || run.scheduledFor || "");
+        const stale = liveState && Number.isFinite(heartbeat) && Date.now()-heartbeat > 90*60*1000;
+        if(stale){
+          if(["complete","partial"].includes(primary?.status) && primary.completedAt){
+            runs[slot]={...primary,staleWorker:true,recoveryRequired:true};
+          }else{
+            runs[slot]={...run,status:"interrupted",recoveryRequired:true};
+          }
+          continue;
+        }
+        // Keep a verified publication record for the exact same execution.
+        if(primary?.publication?.verified===true && primary.completedAt===run.completedAt && primary.status===run.status){
+          runs[slot]={...run,publication:primary.publication};
+          continue;
+        }
         // Coordinated slot is the authoritative live audit, including running states.
         // Keep counts of direct, indexed and blocked sources separate.
         if (run.coordinationVersion >= 1) {
