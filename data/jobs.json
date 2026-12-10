@@ -3,6 +3,33 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "active": true,
+      "remote": false,
+      "verifiedAt": "2026-12-10T08:51:35Z",
+      "verificationLevel": "individual_original_posting",
+      "workMode": "Modalità non dichiarata",
+      "checks": [
+        "Scheda individuale con candidatura consultata mediante ricerca web indipendente il 10/12/2026.",
+        "Verificare requisiti e disponibilità prima di candidarsi."
+      ],
+      "id": "indeed-bb19b5cef618f953",
+      "company": "FRI Communication Group",
+      "title": "Impiegato/a Back Office Commerciale",
+      "location": "Firenze, Toscana",
+      "salary": "30.000–35.000 €/anno",
+      "contract": "Tempo indeterminato, full-time",
+      "category": "Back Office Commerciale / Business Support",
+      "score": 9,
+      "source": "Indeed Italia",
+      "date": "2026-12-10",
+      "firstSeenAt": "2026-12-10T08:51:35Z",
+      "firstSeenRun": "Recupero manuale",
+      "url": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+      "summary": "Supporto al team Account, documentazione commerciale, monitoraggio scadenze, preventivi, ordini e fornitori. Inglese e almeno 3 anni di esperienza richiesti; verificare titolo di studio."
+    },
+    {
       "id": "linkedin-4478416681",
       "company": "EXA Group",
       "title": "Tender Specialist",
@@ -7995,28 +8022,31 @@
     {
       "company": "Ricam Group",
       "title": "Tender Specialist",
-      "location": "Grumello del Monte (BG)",
+      "location": "Grumello del Monte (BG), Lombardia, Italia",
       "url": "https://it.linkedin.com/jobs/view/tender-specialist-at-ricam-group-4482511397",
       "category": "Tender",
       "summary": "Attività di ufficio gare, offerte e gestione documentale.",
       "score": 8.2,
-      "salary": "Non indicata",
-      "workMode": "Da verificare",
-      "contract": "Da verificare",
+      "salary": "35.000–45.000 €/anno",
+      "workMode": "Modalità non dichiarata",
+      "contract": "Tempo indeterminato, full-time",
       "checks": [
-        "Ricerca nazionale del 14/11/2026: LinkedIn Jobs (Lombardia).",
-        "Offerta specifica consultata: verifica requisiti e candidabilità al momento dell'invio."
+        "Scheda individuale con candidatura consultata mediante ricerca web indipendente il 10/12/2026.",
+        "Verificare requisiti e disponibilità prima di candidarsi."
       ],
       "source": "LinkedIn Jobs",
       "id": "national-20261114-4482511397",
       "date": "2026-11-14",
       "firstSeenAt": "2026-11-14T11:02:35.268Z",
       "firstSeenRun": "14/11 · Scansione nazionale straordinaria",
-      "verifiedAt": "2026-11-14T11:02:35.268Z",
+      "verifiedAt": "2026-12-10T08:51:35Z",
       "remote": false,
       "active": false,
       "region": "Lombardia",
-      "verificationLevel": "specific_vacancy"
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://it.linkedin.com/jobs/view/tender-specialist-at-ricam-group-4482511397",
+      "italyVerified": true,
+      "searchScope": "linkedin-italy"
     },
     {
       "company": "Gruppo Marazzato",
