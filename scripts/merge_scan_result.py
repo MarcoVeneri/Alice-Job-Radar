@@ -20,18 +20,45 @@ def strength(run):
 def combine(latest, scanned):
     out = dict(latest)
     existing = list(out.get("jobs", []))
-    ids = {str(j.get("id")) for j in existing}
-    links = {job_url(str(j.get("url", ""))) for j in existing}
+    by_id = {str(j.get("id")): j for j in existing}
+    by_link = {job_url(str(j.get("url", ""))): j for j in existing if j.get("url")}
+    ids = set(by_id)
+    links = set(by_link)
     new_jobs = []
     for job in scanned.get("jobs", []):
         if not isinstance(job, dict):
             continue
         ident = str(job.get("id", ""))
         link = job_url(str(job.get("url", "")))
-        if not ident or ident in ids or (link and link in links):
+        if not ident:
+            continue
+        previous = by_id.get(ident) or (by_link.get(link) if link else None)
+        if previous is not None:
+            # A concurrent push must not discard newer original-posting evidence.
+            # Preserve identity and user tracking fields; never revive a closed or
+            # dismissed record merely because it was present in an older scan.
+            fresh = str(job.get("verifiedAt") or "")
+            if (job.get("verificationLevel") == "individual_original_posting"
+                    and fresh and fresh > str(previous.get("verifiedAt") or "")):
+                for key in ("verifiedAt", "verificationLevel", "verificationEvidenceUrl",
+                            "italyVerified", "searchScope", "location", "workMode",
+                            "remote", "checks", "contract", "salary"):
+                    if key in job and job[key] not in ("Non indicata", "Da verificare", ""):
+                        previous[key] = job[key]
+                if (previous.get("scopeExcluded") == "outside_or_unconfirmed_tuscany"
+                        and job.get("active") is True
+                        and job.get("italyVerified") is True
+                        and not any(previous.get(k) for k in ("dismissed", "expired", "closed", "inactiveReason"))):
+                    from job_schema import national_linkedin
+                    if national_linkedin(previous):
+                        previous["active"] = True
+                        previous.pop("scopeExcluded", None)
             continue
         ids.add(ident)
-        if link: links.add(link)
+        by_id[ident] = job
+        if link:
+            links.add(link)
+            by_link[link] = job
         new_jobs.append(job)
     out["jobs"] = new_jobs + existing
     la = latest.get("audit")
@@ -105,6 +132,17 @@ def self_test():
     result = combine(previous, current)
     assert result["audit"]["runs"]["manual_national"]["completedAt"] == "2026-11-23T09:26:00Z"
     assert result["audit"]["runs"]["manual_national"]["sourceCoverageDiagnostics"]["sourceAdaptersAttempted"] == 25
+    old_job = {"id":"li", "url":"https://www.linkedin.com/jobs/view/1234567890",
+               "verifiedAt":"2026-12-09T08:00:00Z", "active":False,
+               "scopeExcluded":"outside_or_unconfirmed_tuscany", "saved":True}
+    fresh_job = {**old_job, "verifiedAt":"2026-12-10T09:00:00Z", "active":True,
+                 "verificationLevel":"individual_original_posting",
+                 "italyVerified":True, "searchScope":"linkedin-italy", "location":"Roma, Italia"}
+    recovered = combine({"jobs":[old_job]}, {"jobs":[fresh_job]})["jobs"][0]
+    assert recovered["active"] and recovered["saved"] and "scopeExcluded" not in recovered
+    assert recovered["verifiedAt"] == fresh_job["verifiedAt"]
+    closed = {**old_job, "active":False, "closed":True}
+    assert not combine({"jobs":[closed]}, {"jobs":[fresh_job]})["jobs"][0]["active"]
     print("Concurrent update merge self-test: OK")
 
 if __name__ == "__main__":
