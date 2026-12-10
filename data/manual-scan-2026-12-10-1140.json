@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-10",
+  "startedAt": "2026-12-10T11:40:00+01:00",
+  "startApproximate": true,
+  "completedAt": "2026-12-10T10:46:18.306Z",
+  "status": "partial",
+  "engine": "manual_automation",
+  "scheduledSlot": null,
+  "sourcesAttempted": 10,
+  "sourcesTotal": 10,
+  "newPublished": 0,
+  "indeed": {
+    "queries": 2,
+    "returned": 10,
+    "estimated": 136,
+    "coverage": "partial"
+  },
+  "sources": {
+    "LinkedIn Jobs": "public indexed individual postings; direct open failed",
+    "Indeed Italia": "official API worked; coverage limited",
+    "Randstad Italia": "indexed; direct open failed",
+    "Gi Group": "indexed; direct open failed",
+    "Adecco Italia": "indexed; direct open failed",
+    "Manpower Italia": "indexed; two salaries below threshold; direct open failed",
+    "Synergie Italia": "indexed; incomplete",
+    "Openjobmetis": "indexed individual posting; direct open failed",
+    "Michael Page Italia": "indexed; direct open failed",
+    "Lavoro per Te Toscana": "indexed; direct open failed"
+  },
+  "pending": [
+    {
+      "company": "Digital Angels",
+      "role": "Tender Specialist",
+      "location": "Roma",
+      "salary": "28000–32000",
+      "url": "https://it.linkedin.com/jobs/view/tender-specialist-at-digital-angels-4494861733"
+    },
+    {
+      "company": "Openjobmetis",
+      "role": "Back office commerciale estero",
+      "location": "Fucecchio",
+      "salary": "28000–30000",
+      "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/back-office-commerciale-estero-gestione-ordini-e-spedizioni-144325"
+    },
+    {
+      "company": "Michael Page",
+      "role": "Gare Senior / Bid Manager General Contractor",
+      "location": "Lombardia",
+      "salary": "50000–60000",
+      "url": "https://it.linkedin.com/jobs/view/gare-senior-bid-manager-general-contractor-at-michael-page-4497996538"
+    }
+  ],
+  "blockers": [
+    "not all keyword/province combinations executed",
+    "direct live verification unavailable",
+    "jobs.json write failed HTTP/2; original file unchanged",
+    "Supabase publication and push not tested"
+  ]
+}
