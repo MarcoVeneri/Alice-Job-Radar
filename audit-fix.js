@@ -116,10 +116,26 @@ function syncLabels(){
   if(morning)morning.textContent="09:30";
   if(afternoon)afternoon.textContent="15:30";
   const footer=document.querySelector(".footer");
-  if(footer)footer.textContent="Alice Job Radar · PWA v6.48 · aggiornamento automatico 09:30 / 15:30";
+  if(footer)footer.textContent="Alice Job Radar · PWA v6.63 · aggiornamento automatico 09:30 / 15:30";
 }
-function runLabel(a,r){
-  const jobs=a.newJobs===1?"1 nuova":a.newJobs+" nuove";
+// Count distinct published offers by first discovery in Rome, not by the
+// automated adapter's (possibly zero) counter. Recovery offers are included
+// in the morning/afternoon period but not attributed to the automatic engine.
+function publishedInPeriod(jobs,slot){
+  if(!Array.isArray(jobs))return null;
+  const ids=new Set();
+  for(const j of jobs){
+    if(!j||j.active===false||!j.id||!j.firstSeenAt||dateKeyFromIso(j.firstSeenAt)!==todayKey())continue;
+    const d=new Date(j.firstSeenAt);
+    if(!Number.isFinite(d.getTime()))continue;
+    const p=parts(d), minutes=Number(p.hour)*60+Number(p.minute);
+    if((minutes<slotMinutes("15:30")?"09:30":"15:30")===slot)ids.add(String(j.id));
+  }
+  return ids.size;
+}
+function publishedLabel(n){return (n===1?"1 nuova":" "+n+" nuove").trim()+" pubblicate";}
+function runLabel(a,r,published){
+  const jobs=published===null?(a.newJobs===1?"1 nuova":a.newJobs+" nuove"):publishedLabel(published);
   if (r?.coordinationVersion >= 1 && r.coordination) {
     const d=r.coordination;
     return jobs+" · "+d.directSources+" fonti dirette · "+d.indexedOnly+" indicizzate";
@@ -151,6 +167,7 @@ function paint(audit,history=[],jobs=null){
     if(!el||!box)continue;
     box.classList.remove("ok","partial","failed");
     const r=validRun(audit,slot);
+    const published=publishedInPeriod(jobs,slot);
     let status="In programma", time="",detail="",fullDetail="";
     if(now>=slotMinutes(slot)){
       if(!r){
@@ -173,15 +190,15 @@ function paint(audit,history=[],jobs=null){
           box.classList.add("failed");
         }else if(r.status==="running"||r.status==="in_progress"){
           status="In corso";
-          detail=runLabel(a,r);
+          detail=runLabel(a,r,published);
           box.classList.add("partial");
         }else if(r.status==="complete"){
           status="Completata";
-          detail=runLabel(a,r);
+          detail=runLabel(a,r,published);
           box.classList.add("ok");
         }else if(r.status==="partial"){
           status="Parziale";
-          detail=runLabel(a,r);
+          detail=runLabel(a,r,published);
           box.classList.add("partial");
         }else{
           status="Esito non verificato";
@@ -189,6 +206,9 @@ function paint(audit,history=[],jobs=null){
           box.classList.add("partial");
         }
       }
+    }
+    if(now>=slotMinutes(slot)&&published!==null&&published>0&&!detail.includes("pubblicate")){
+      detail=publishedLabel(published)+" · "+detail;
     }
     if(state)state.textContent=status;
     const delayed=!!(r?.startedAt&&r?.scheduledFor&&
@@ -200,6 +220,7 @@ function paint(audit,history=[],jobs=null){
     const catalogDetail=catalog&&!catalog.hidden?catalog.textContent:"";
     box.title="Scansione "+slot+" · "+status+(time?" · ora reale "+time:"")+
       (r&&status!=="Dati duplicati"?" · "+(fullDetail||detail):"")+
+      (published!==null&&now>=slotMinutes(slot)?" · "+publishedLabel(published)+" nel periodo, recuperi inclusi":"")+
       (catalogDetail?" · "+catalogDetail:"");
   }
   paintToday(Array.isArray(jobs)?jobs.filter(j=>j&&j.active!==false):jobs);
