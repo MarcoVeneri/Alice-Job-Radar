@@ -9,12 +9,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Alice Jobs">
-<link rel="manifest" href="./manifest.webmanifest?v=664">
-<link rel="apple-touch-icon" href="./icon.svg?v=664">
+<link rel="manifest" href="./manifest.webmanifest?v=665">
+<link rel="apple-touch-icon" href="./icon.svg?v=665">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=664"></script>
-<script src="./config.js?v=664"></script>
-<script src="./audit-fix.js?v=664"></script>
+<script src="./scan-clock.js?v=665"></script>
+<script src="./config.js?v=665"></script>
+<script src="./audit-fix.js?v=665"></script>
 <style>
 :root{
   --bg:#f5f6fb;
@@ -470,7 +470,7 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
   </div><div id="notice" class="notice"></div>
   <section id="jobs" class="jobs"></section>
 
-<div class="footer">Alice Job Radar · PWA v6.64 · aggiornamento automatico 09:30 / 15:30</div>
+<div class="footer">Alice Job Radar · PWA v6.65 · aggiornamento automatico 09:30 / 15:30</div>
 </main>
 
 <script>
@@ -630,7 +630,7 @@ function isNew(j){
  // Cumulative inbox: an imported job remains new across days/scans until
  // the user marks it as applied or explicitly dismisses it.
  // Do not infer 'read' from the scan's date: it made jobs disappear each midnight.
- return !!j.firstSeenAt && !isApplied(j.id) && !isDismissed(j.id);
+ return Number.isFinite(Date.parse(j.firstSeenAt)) && !isApplied(j.id) && !isDismissed(j.id);
 }
 const TUSCANY_LOCALITIES=["toscana","tuscany","firenze","florence","arezzo","grosseto","livorno","leghorn","lucca","massa","carrara","pisa","pistoia","prato","siena","valdarno","mugello","empoli","pontassieve","figline","incisa","reggello","rignano sull arno","bagno a ripoli","scandicci","sesto fiorentino","campi bisenzio","calenzano","fiesole","signa","lastra a signa","impruneta","montelupo fiorentino","montespertoli","certaldo","castelfiorentino","fucecchio","vinci","cerreto guidi","capraia e limite","barberino","tavarnelle","san casciano","greve in chianti","pelago","rufina","dicomano","vicchio","borgo san lorenzo","scarperia","san piero a sieve","firenzuola","marradi","palazzuolo sul senio","vaglia","londa","san godenzo","montaione","gambassi terme","montevarchi","san giovanni valdarno","terranuova bracciolini","castelfranco piandisco","pian di sco","loro ciuffenna","cavriglia","bucine","laterina","pergine valdarno","castiglion fibocchi","civitella in val di chiana","monte san savino","lucignano","foiano","marciano della chiana","cortona","castiglion fiorentino","capolona","subbiano","bibbiena","poppi","pratovecchio","stia","chiusi della verna","caprese michelangelo","sansepolcro","anghiari","monterchi","sestino","badia tedalda","pieve santo stefano","talla","ortignano raggiolo","montemignaio","castel san niccolo","castel focognano","chitignano","follonica","orbetello","monte argentario","capalbio","magliano in toscana","scansano","manciano","pitigliano","sorano","castiglione della pescaia","gavorrano","scarlino","massa marittima","montieri","monterotondo marittimo","roccastrada","campagnatico","civitella paganico","cinigiano","arcidosso","castel del piano","seggiano","santa fiora","semproniano","roccalbegna","castell azzara","isola del giglio","capraia isola","cecina","rosignano marittimo","rosignano solvay","collesalvetti","piombino","san vincenzo","campiglia marittima","suvereto","sassetta","castagneto carducci","portoferraio","porto azzurro","capoliveri","marciana","marciana marina","campo nell elba","rio marina","rio nell elba","isola d elba","viareggio","camaiore","pietrasanta","forte dei marmi","seravezza","stazzema","massarosa","capannori","porcari","altopascio","montecarlo","villa basilica","borgo a mozzano","bagni di lucca","pescaglia","coreglia antelminelli","barga","gallicano","molazzana","fabbriche di vergemoli","castelnuovo di garfagnana","pieve fosciana","fosciandora","careggine","castiglione di garfagnana","villa collemandina","san romano in garfagnana","camporgiano","piazza al serchio","sillano","giuncugnano","minucciano","vagli sotto","fivizzano","fosdinovo","aulla","licciana nardi","podenzana","tresana","villafranca in lunigiana","bagnone","filattiera","pontremoli","mulazzo","zerri","comano","casola in lunigiana","montignoso","pontedera","cascina","san giuliano terme","vecchiano","calci","vicopisano","buti","bientina","calcinaia","santa croce sull arno","castelfranco di sotto","santa maria a monte","san miniato","montopoli in val d arno","palaia","peccioli","capannoli","terricciola","lajatico","chianni","casciana terme","lari","crespina","lorenzana","fauglia","orciano pisano","santa luce","castellina marittima","riparbella","montescudaio","guardistallo","casale marittimo","volterra","montecatini val di cecina","pomarance","castelnuovo di val di cecina","monteverdi marittimo","montecatini terme","monsummano terme","pescia","pieve a nievole","massa e cozzile","buggiano","chiesina uzzanese","uzzano","ponte buggianese","lamporecchio","larciano","quarrata","agliana","montale","serravalle pistoiese","sambuca pistoiese","abetone","cutigliano","san marcello piteglio","marliana","carmignano","poggio a caiano","montemurlo","vaiano","vernio","cantagallo","poggibonsi","colle di val d elsa","san gimignano","casole d elsa","radicondoli","monteriggioni","monteroni d arbia","sovicille","murlo","chiusdino","monticiano","buonconvento","montalcino","san quirico d orcia","pienza","montepulciano","chianciano terme","sarteano","chiusi","cetona","san casciano dei bagni","radicofani","abbadia san salvatore","piancastagnaio","trequanda","sinalunga","torrita di siena","asciano","rapolano terme","castelnuovo berardenga","gaiole in chianti","radda in chianti","castellina in chianti"];
 function tuscanyLocation(j){const loc=normalizeSearch(j.location).replace(/[^a-z0-9]+/g," ").trim();return !/da verificare|da confermare/.test(loc)&&TUSCANY_LOCALITIES.some(c=>(" "+loc+" ").includes(" "+c+" "))}
@@ -650,7 +650,7 @@ function counts(){
  const previous=pending.length-todayPending;
  ui.stNew.textContent=pending.length;
  const breakdown=$("#stNewBreakdown");
- if(breakdown)breakdown.textContent=todayPending+" oggi · "+previous+" preced.";
+ if(breakdown)breakdown.textContent=todayPending+" oggi · "+previous+(previous===1?" precedente":" precedenti");
  ui.stApplied.textContent=DATA.filter(x=>isApplied(x.id)).length;
 }
 function normalizeSearch(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim()}
@@ -721,7 +721,7 @@ function render(){
   const applied=isApplied(j.id);
   const fresh=isNew(j);
   const badges='<div class="badges">'+
-    (fresh?'<span class="badge new">NUOVA '+esc(j.firstSeenRun||"")+'</span>':'')+
+    (fresh?'<span class="badge new">'+esc(romeDateKey(new Date(j.firstSeenAt))===romeDateKey()?"NUOVA OGGI":"DA VALUTARE · "+new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"short",timeZone:"Europe/Rome"}).format(new Date(j.firstSeenAt)))+'</span>':'')+
     (j.remote?'<span class="badge remote">REMOTE</span>':'')+
     (applied?'<span class="badge applied">✓ GIÀ CANDIDATA</span>':'')+
     '</div>';
@@ -898,7 +898,7 @@ setInterval(()=>{if(document.visibilityState==="visible")load()},60*1000);
 if('serviceWorker' in navigator){
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=664',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=665',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
