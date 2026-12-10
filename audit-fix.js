@@ -116,7 +116,7 @@ function syncLabels(){
   if(morning)morning.textContent="09:30";
   if(afternoon)afternoon.textContent="15:30";
   const footer=document.querySelector(".footer");
-  if(footer)footer.textContent="Alice Job Radar · PWA v7.00 · aggiornamento automatico 09:30 / 15:30";
+  if(footer)footer.textContent="Alice Job Radar · PWA v7.01 · aggiornamento automatico 09:30 / 15:30";
 }
 // Count distinct published offers by first discovery in Rome, not by the
 // automated adapter's (possibly zero) counter. Recovery offers are included
@@ -210,18 +210,19 @@ function paint(audit,history=[],jobs=null){
     if(now>=slotMinutes(slot)&&published!==null&&published>0&&!detail.includes(publishedLabel(published,slot))){
       detail=publishedLabel(published,slot)+" · "+detail;
     }
-    if(state)state.textContent=status;
+    const displayStatus=status==="Completata"?"Conclusa":status==="Parziale"?"Conclusa · parziale":status;
+    if(state)state.textContent=displayStatus;
     const delayed=!!(r?.startedAt&&r?.scheduledFor&&
       (Date.parse(r.startedAt)-Date.parse(r.scheduledFor)>10*60*1000));
-    if(moment)moment.textContent=time?((status==="In corso"?"Avviata":"Eseguita")+" alle "+time+
-      (delayed?" · in ritardo":"")):"";
-    el.textContent=detail;
+    const start=actualTime(r?.startedAt);
+    const finish=["complete","partial","failed"].includes(r?.status)?actualTime(r?.completedAt):"";
+    if(moment)moment.textContent=[start?"Avviata alle "+start+(delayed?" · in ritardo":""):"",finish?"Terminata alle "+finish:"",!start&&!finish&&time?"Registrata alle "+time:""].filter(Boolean).join(" · ");
+    el.textContent=detail||"Nessuna scansione ancora avviata.";
+    const coverage=document.getElementById(isMorning?"run08Coverage":"run15Coverage");
+    if(coverage)coverage.textContent=fullDetail;
     const catalog=document.getElementById(isMorning?"catalog08":"catalog15");
     const catalogDetail=catalog&&!catalog.hidden?catalog.textContent:"";
-    box.title="Scansione "+slot+" · "+status+(time?" · ora reale "+time:"")+
-      (r&&status!=="Dati duplicati"?" · "+(fullDetail||detail):"")+
-      (published!==null&&now>=slotMinutes(slot)?" · "+publishedLabel(published,slot)+", recuperi inclusi":"")+
-      (catalogDetail?" · "+catalogDetail:"");
+    box.removeAttribute("title");
   }
   paintToday(Array.isArray(jobs)?jobs.filter(j=>j&&j.active!==false):jobs);
   // Manual searches are represented by inline offers only.
