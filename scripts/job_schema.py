@@ -86,22 +86,51 @@ def normalize_catalog(data):
     return counts
 
 
+def independent_original(job):
+    """Allow verified independent originals from both primary portals."""
+    from urllib.parse import parse_qs
+    if job.get("active") is not True or job.get("verificationLevel") != "individual_original_posting":
+        return False
+    parsed = urlparse(str(job.get("url") or ""))
+    host = parsed.hostname or ""
+    if parsed.scheme != "https" or not job.get("verifiedAt") or not job.get("verificationEvidenceUrl"):
+        return False
+    if national_linkedin(job):
+        return "/jobs/view/" in parsed.path
+    return ((host == "indeed.com" or host.endswith(".indeed.com"))
+            and parsed.path.rstrip("/") == "/viewjob"
+            and bool(parse_qs(parsed.query).get("jk"))
+            and in_tuscany(job.get("location")))
+
+
 def merge_independent_recovery(data, recovery):
-    """Add independently verified originals once; never resurrect a closed/dismissed job."""
+    """Merge fresh independently verified originals, keeping identity and tracking."""
     from job_url import job_url
     jobs = data["jobs"]
-    ids = {j["id"] for j in jobs}
-    urls = {job_url(j.get("url", "")) for j in jobs}
+    by_id = {j["id"]: j for j in jobs}
+    by_url = {job_url(j.get("url", "")): j for j in jobs if j.get("url")}
     for job in recovery.get("jobs", []):
-        if job.get("active") is not True or not national_linkedin(job):
+        if not independent_original(job):
             continue
         link = job_url(job["url"])
-        if job["id"] in ids or link in urls:
+        previous = by_id.get(job["id"]) or by_url.get(link)
+        if previous is not None:
+            if str(job.get("verifiedAt") or "") <= str(previous.get("verifiedAt") or ""):
+                continue
+            for key in ("verifiedAt", "verificationLevel", "verificationEvidenceUrl",
+                        "italyVerified", "searchScope", "location", "workMode",
+                        "remote", "checks", "contract", "salary"):
+                if key in job and job[key] not in ("Non indicata", "Da verificare", ""):
+                    previous[key] = job[key]
+            if (previous.get("scopeExcluded") == "outside_or_unconfirmed_tuscany"
+                    and independent_original({**previous, "active": True})
+                    and not any(previous.get(k) for k in ("dismissed", "expired", "closed", "inactiveReason"))):
+                previous["active"] = True
+                previous.pop("scopeExcluded", None)
             continue
-        jobs.insert(0, job)
-        ids.add(job["id"])
-        urls.add(link)
-
+        jobs.insert(0, dict(job))
+        by_id[job["id"]] = jobs[0]
+        by_url[link] = jobs[0]
 
 def write_catalog(path, data):
     recovery_file = Path(path).with_name("independent_recovery.json")
@@ -140,6 +169,26 @@ def self_test():
             pass
         else:
             raise AssertionError("Invalid catalogue accepted")
+    linked = {"id":"li", "url":"https://www.linkedin.com/jobs/view/1234567890",
+              "location":"Roma, Italia", "active":True, "italyVerified":True,
+              "verificationLevel":"individual_original_posting",
+              "verificationEvidenceUrl":"https://www.linkedin.com/jobs/view/1234567890",
+              "verifiedAt":"2026-12-10T09:00:00Z"}
+    indeed = {**linked, "id":"in", "url":"https://it.indeed.com/viewjob?jk=abcdef1234567890",
+              "verificationEvidenceUrl":"https://it.indeed.com/viewjob?jk=abcdef1234567890",
+              "location":"Firenze"}
+    assert independent_original(linked) and independent_original(indeed)
+    assert not independent_original({**indeed, "location":"Milano"})
+    assert not independent_original({**indeed, "url":"https://it.indeed.com/jobs?q=tender"})
+    historic = {**linked, "active":False, "italyVerified":False, "saved":True,
+                "scopeExcluded":"outside_or_unconfirmed_tuscany",
+                "verifiedAt":"2026-12-09T08:00:00Z"}
+    sample = {"jobs":[historic]}
+    merge_independent_recovery(sample, {"jobs":[linked, indeed]})
+    assert len(sample["jobs"]) == 2 and historic["active"] and historic["saved"]
+    assert "scopeExcluded" not in historic
+    merge_independent_recovery(sample, {"jobs":[linked, indeed]})
+    assert len(sample["jobs"]) == 2
     print("Job schema normalization regression tests: OK")
 
 
