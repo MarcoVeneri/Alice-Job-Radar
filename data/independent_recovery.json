@@ -213,7 +213,8 @@
       "workMode": "Modalità non dichiarata",
       "checks": [
         "Scheda individuale con candidatura consultata mediante ricerca web indipendente il 10/12/2026.",
-        "Verificare requisiti e disponibilità prima di candidarsi."
+        "Verificare requisiti e disponibilità prima di candidarsi.",
+        "Storico del 14 novembre: scheda individuale ancora candidabile e RAL aggiornata; riattivazione esplicitamente verificata senza modificare l'identificativo."
       ],
       "id": "national-20261114-4482511397",
       "company": "Ricam Group",
@@ -233,7 +234,8 @@
       "summary": "Gestione operativa gare pubbliche e private, documentazione amministrativa, portali MePA/Sintel, scadenze e coordinamento interno.",
       "italyVerified": true,
       "searchScope": "linkedin-italy",
-      "region": "Lombardia"
+      "region": "Lombardia",
+      "reactivationReviewed": true
     }
   ]
 }
