@@ -184,6 +184,8 @@ function paint(audit,history=[],jobs=null){
         time=actualTime((r.status==="running"||r.status==="in_progress")?r.startedAt:(r.completedAt||r.startedAt||r.scheduledFor));
         if(r.status==="queued"){
           status="In attesa di avvio";time="";detail="Scansione registrata";box.classList.add("partial");
+        }else if(r.status==="interrupted"){
+          status="Interrotta · recupero necessario";detail="Nessun aggiornamento dal motore da oltre 90 minuti";box.classList.add("failed");
         }else if(r.status==="failed"){
           status="Fallita";
           detail="Risultati non confermati";
