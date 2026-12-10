@@ -51,6 +51,7 @@ jobs:
         run: |
           python -m py_compile scripts/scan_backup.py scripts/merge_scan_result.py scripts/verify_vacancies.py scripts/linkedin_search.py scripts/indexed_jobs.py scripts/catalog_scout.py
           python scripts/merge_scan_result.py --self-test
+          python scripts/job_schema.py --self-test
           python scripts/jobsora_extract.py --self-test
           python scripts/scan_backup.py --self-test
           python scripts/verify_vacancies.py
