@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "verifiedAt": "2026-12-10T08:47:08Z",
+  "verifiedAt": "2026-12-10T08:51:35Z",
   "method": "independent public web search + individual original posting",
-  "coverage": "partial; not a full scheduled scan",
+  "coverage": "partial; independent recovery of individual LinkedIn and Indeed postings, not a full scheduled scan",
   "jobs": [
     {
       "id": "linkedin-4497189785",
@@ -177,6 +177,63 @@
         "Scheda individuale LinkedIn consultata via ricerca web indipendente; candidatura presente.",
         "Modalità di lavoro non dichiarata; verificare requisiti e disponibilità."
       ]
+    },
+    {
+      "active": true,
+      "remote": false,
+      "verifiedAt": "2026-12-10T08:51:35Z",
+      "verificationLevel": "individual_original_posting",
+      "workMode": "Modalità non dichiarata",
+      "checks": [
+        "Scheda individuale con candidatura consultata mediante ricerca web indipendente il 10/12/2026.",
+        "Verificare requisiti e disponibilità prima di candidarsi."
+      ],
+      "id": "indeed-bb19b5cef618f953",
+      "company": "FRI Communication Group",
+      "title": "Impiegato/a Back Office Commerciale",
+      "location": "Firenze, Toscana",
+      "salary": "30.000–35.000 €/anno",
+      "contract": "Tempo indeterminato, full-time",
+      "category": "Back Office Commerciale / Business Support",
+      "score": 9,
+      "source": "Indeed Italia",
+      "date": "2026-12-10",
+      "firstSeenAt": "2026-12-10T08:51:35Z",
+      "firstSeenRun": "Recupero manuale",
+      "url": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+      "verificationEvidenceUrl": "https://it.indeed.com/viewjob?jk=bb19b5cef618f953",
+      "summary": "Supporto al team Account, documentazione commerciale, monitoraggio scadenze, preventivi, ordini e fornitori. Inglese e almeno 3 anni di esperienza richiesti; verificare titolo di studio."
+    },
+    {
+      "active": true,
+      "remote": false,
+      "verifiedAt": "2026-12-10T08:51:35Z",
+      "verificationLevel": "individual_original_posting",
+      "workMode": "Modalità non dichiarata",
+      "checks": [
+        "Scheda individuale con candidatura consultata mediante ricerca web indipendente il 10/12/2026.",
+        "Verificare requisiti e disponibilità prima di candidarsi."
+      ],
+      "id": "national-20261114-4482511397",
+      "company": "Ricam Group",
+      "title": "Tender Specialist",
+      "location": "Grumello del Monte (BG), Lombardia, Italia",
+      "salary": "35.000–45.000 €/anno",
+      "contract": "Tempo indeterminato, full-time",
+      "category": "Tender",
+      "score": 8.2,
+      "source": "LinkedIn Jobs",
+      "date": "2026-11-14",
+      "firstSeenAt": "2026-11-14T11:02:35.268Z",
+      "firstSeenRun": "14/11 · Scansione nazionale straordinaria",
+      "url": "https://it.linkedin.com/jobs/view/tender-specialist-at-ricam-group-4482511397",
+      "originalUrl": "https://it.linkedin.com/jobs/view/tender-specialist-at-ricam-group-4482511397",
+      "verificationEvidenceUrl": "https://it.linkedin.com/jobs/view/tender-specialist-at-ricam-group-4482511397",
+      "summary": "Gestione operativa gare pubbliche e private, documentazione amministrativa, portali MePA/Sintel, scadenze e coordinamento interno.",
+      "italyVerified": true,
+      "searchScope": "linkedin-italy",
+      "region": "Lombardia"
     }
   ]
 }
