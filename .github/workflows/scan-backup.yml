@@ -13,6 +13,7 @@ on:
     branches: [main]
     paths:
       - 'data/source_catalog.json'
+      - 'data/independent_recovery.json'
       - 'scripts/scan_backup.py'
       - 'scripts/job_schema.py'
       - 'scripts/work_terms.py'

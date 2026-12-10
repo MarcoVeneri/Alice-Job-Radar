@@ -41,7 +41,7 @@ def salary_from_posting(job, description):
         if isinstance(upper, (int, float)):
             lower = value.get("minValue") or upper
             return f"{lower}–{upper} €/anno" if lower != upper else f"{upper} €/anno", upper >= 28000
-    match = re.search(r"\bRAL\s*(?:di\s*)?[:€]?\s*(\d{1,3}(?:\.\d{3})+|\d{5,6})(?:\s*[-–]\s*(\d{1,3}(?:\.\d{3})+|\d{5,6}))?", description, re.I)
+    match = re.search(r"\bRAL\s*\)?\s*:?\s*(?:di\s+|da\s+|a partire da\s+)?€?\s*(\d{1,3}(?:\.\d{3})+|\d{5,6})(?:\s*(?:[-–]|a)\s*€?\s*(\d{1,3}(?:\.\d{3})+|\d{5,6}))?", description, re.I)
     if match:
         upper = int((match[2] or match[1]).replace(".", ""))
         return (match[1] + ("–" + match[2] if match[2] else "") + " €/anno", upper >= 28000)

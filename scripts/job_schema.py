@@ -86,7 +86,27 @@ def normalize_catalog(data):
     return counts
 
 
+def merge_independent_recovery(data, recovery):
+    """Add independently verified originals once; never resurrect a closed/dismissed job."""
+    from job_url import job_url
+    jobs = data["jobs"]
+    ids = {j["id"] for j in jobs}
+    urls = {job_url(j.get("url", "")) for j in jobs}
+    for job in recovery.get("jobs", []):
+        if job.get("active") is not True or not national_linkedin(job):
+            continue
+        link = job_url(job["url"])
+        if job["id"] in ids or link in urls:
+            continue
+        jobs.insert(0, job)
+        ids.add(job["id"])
+        urls.add(link)
+
+
 def write_catalog(path, data):
+    recovery_file = Path(path).with_name("independent_recovery.json")
+    if recovery_file.is_file():
+        merge_independent_recovery(data, json.loads(recovery_file.read_text(encoding="utf-8")))
     data.setdefault("filterPolicy", {}).update({"scope":"linkedin-italy-other-sources-tuscany","version":"2026-12-10-r7","minimum":"verified original vacancy; LinkedIn Italy, other sources Tuscany; all work arrangements; declared annual salary at least EUR 28000 or unspecified","preservedHistoricalJobs":True})
     normalize_catalog(data)
     path = Path(path)

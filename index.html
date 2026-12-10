@@ -797,7 +797,15 @@ async function fetchCatalogue(){
    const response=await fetch(url,{cache:"no-store",signal:AbortSignal.timeout(15000)});
    if(response.ok){
     const data=await response.json();
-    if(Array.isArray(data.jobs))return data;
+    if(Array.isArray(data.jobs)){
+     try{
+      const recoveryURL=new URL("./data/independent_recovery.json",document.baseURI);
+      recoveryURL.searchParams.set("t",Date.now());
+      const rr=await fetch(recoveryURL,{cache:"no-store",signal:AbortSignal.timeout(6000)});
+      if(rr.ok){const recovery=await rr.json();const ids=new Set(data.jobs.map(j=>String(j.id)));for(const job of recovery.jobs||[]){if(job.active===true&&nationalRecovery(job)&&!ids.has(String(job.id))){data.jobs.unshift(job);ids.add(String(job.id))}}}
+     }catch(e){console.warn("Recupero indipendente non disponibile",e)}
+     return data;
+    }
    }
   }catch(e){console.warn("Catalogo non raggiungibile",endpoint,e)}
  }
