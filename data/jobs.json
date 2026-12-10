@@ -1,7 +1,58 @@
 {
-  "generatedAt": "2026-12-10T08:45:26.079421Z",
+  "generatedAt": "2026-12-10T20:23:00Z",
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
+    {
+      "id": "linkedin-4496122183",
+      "url": "https://www.linkedin.com/jobs/view/4496122183",
+      "date": "2026-12-10",
+      "score": 8,
+      "title": "CUSTOMER CARE & SALES SUPPORT SPECIALIST",
+      "active": true,
+      "checks": [
+        "Annuncio originale individuale e candidatura verificati; modalità: Modalità non dichiarata"
+      ],
+      "remote": false,
+      "salary": "Non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "Reverse",
+      "summary": "Per conto di una storica realtà industriale multi-sito operante nel settore cartario , leader nel proprio mercato e fortemente orientata all'innovazione e alla sostenibilità, siamo alla ricerca di un/una CUSTOMER CARE & SALES SUPPORT SPECIALIST Il Ruolo A diretto riporto del Sales Director , in un team di 4 persone, la risorsa sarà il punto di riferimento per i clienti internazionali, garantendo una gestione fluida ed efficace dell'intero ciclo d",
+      "category": "Sales Support",
+      "contract": "Da verificare",
+      "location": "Capannori, Tuscany, Italy",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-12-10T15:39:01.367062+00:00",
+      "firstSeenAt": "2026-12-10T15:39:01.367062+00:00",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4496122183",
+      "searchScope": "linkedin-italy",
+      "firstSeenRun": "15:30",
+      "italyVerified": true,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4496122183"
+    },
+    {
+      "id": "radar-683b3ba2048483dcf89ed9b9c06ea63a",
+      "url": "https://www.randstad.it/offerte-lavoro/back-office-commerciale_scandicci_00571fb8-4d9d-4afe-8436-dddc50ce6479/",
+      "date": "2026-12-10",
+      "title": "Back office commerciale",
+      "active": true,
+      "region": "Toscana",
+      "remote": false,
+      "salary": "28000–36000 EUR annui",
+      "source": "Randstad Italia",
+      "company": "Randstad",
+      "summary": "Randstad Italia Spa ricerca per grande azienda del territorio:  - BACK OFFICE COMMERCIALE     Orario: Full-time Luogo: Firenze Contratto: Assunzione diretta Retribuzione annua: 28000€ - 36000€   esperienza 2 anni  responsabilità  Responsabilità:    fornire un servizio di amministrazione delle vendite accurato ed efficiente, utilizzando Microsoft Office e SAP per la produzione di una varietà di documenti;  prestare assistenza al cliente;   collaborare con l'ufficio vendite e marketing;  controlla",
+      "contract": "[\"TEMPORARY\", \"FULL_TIME\"]",
+      "location": "Scandicci, Italia",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-12-10T14:37:00.077591+00:00",
+      "firstSeenAt": "2026-12-10T14:37:00.077591+00:00",
+      "searchScope": "tuscany",
+      "firstSeenRun": "15:30",
+      "italyVerified": false,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.randstad.it/offerte-lavoro/back-office-commerciale_scandicci_00571fb8-4d9d-4afe-8436-dddc50ce6479/"
+    },
     {
       "active": true,
       "remote": false,
@@ -22416,6 +22467,248 @@
           "verifiedCommit": "cff227ebba596318e51d92e94bd2f21ae1d6ebd5",
           "method": "HTTP 200 public feed verified by Supabase pg_net request 4900; all 12 job IDs read back from database; terminal partial slot confirmed"
         }
+      },
+      "15:30": {
+        "scope": "Toscana",
+        "engine": "direct_ats",
+        "status": "partial",
+        "startedAt": "2026-12-10T14:30:00.097519+00:00",
+        "queriesRun": 122,
+        "completedAt": "2026-12-10T16:14:00.992441+00:00",
+        "heartbeatAt": "2026-12-10T15:38:21.58665+00:00",
+        "coordination": {
+          "pending": false,
+          "portals": {
+            "Indeed": {
+              "blocked": true,
+              "planned": 176,
+              "attempted": 1,
+              "connector": {
+                "note": "Schede API reali. IHS esclusa: minimo 25000 EUR annui. Orienta Prato: 2000–2800 EUR mensili, mensilità ignote. Sicuring e Samminiatese già in archivio. Verifica e copertura parziali.",
+                "status": "partial",
+                "channel": "Indeed Job Search API",
+                "queries": [
+                  {
+                    "keyword": "ufficio gare",
+                    "location": "Firenze, IT",
+                    "returned": 3
+                  },
+                  {
+                    "keyword": "tender specialist",
+                    "location": "Firenze, IT",
+                    "returned": 3
+                  },
+                  {
+                    "keyword": "bid manager",
+                    "location": "Firenze, IT",
+                    "returned": 0
+                  },
+                  {
+                    "keyword": "bid coordinator",
+                    "location": "Firenze, IT",
+                    "returned": 0
+                  },
+                  {
+                    "keyword": "proposal specialist",
+                    "location": "Firenze, IT",
+                    "returned": 2
+                  },
+                  {
+                    "keyword": "segreteria commerciale",
+                    "location": "Firenze, IT",
+                    "returned": 5
+                  },
+                  {
+                    "keyword": "back office commerciale",
+                    "location": "Firenze, IT",
+                    "returned": 10
+                  }
+                ],
+                "timeout": false,
+                "published": 0,
+                "completedAt": "2026-12-10T15:38:19Z",
+                "entriesRead": 23,
+                "timeoutPolicy": "45 minuti dallo slot e nessun heartbeat API negli ultimi 10 minuti",
+                "locationCoverage": [
+                  "Firenze"
+                ],
+                "nativeHttpStatus": 403,
+                "queriesSucceeded": 7
+              },
+              "successful": 0,
+              "lastChecked": "2026-12-10T14:31:00.186372+00:00"
+            },
+            "LinkedIn": {
+              "blocked": false,
+              "planned": 54,
+              "attempted": 54,
+              "successful": 54,
+              "lastChecked": "2026-12-10T15:40:00.669024+00:00"
+            }
+          },
+          "timedOut": false,
+          "published": 2,
+          "indexedOnly": 9,
+          "catalogTotal": 10,
+          "detailsTotal": 334,
+          "directSources": 5,
+          "indeedPublished": 0,
+          "catalogProcessed": 10,
+          "detailsAttempted": 334,
+          "catalogUnavailable": 0,
+          "detailsUnavailable": 48
+        },
+        "scheduledFor": "2026-12-10T14:30:00+00:00",
+        "directAttempts": 1,
+        "priorityWorker": {
+          "published": 1,
+          "updatedAt": "2026-12-10T20:24:00.148304+00:00",
+          "detailsTotal": 293,
+          "searchesTotal": 230,
+          "detailsAttempted": 293,
+          "searchesAttempted": 55
+        },
+        "sourcesChecked": [],
+        "agencyDiscovery": {
+          "Gi Group": {
+            "blocked": 0,
+            "planned": 6,
+            "finished": 6,
+            "attempted": 6,
+            "candidates": 2,
+            "unavailable": 0,
+            "verifiedOriginals": 2
+          },
+          "Openjobmetis": {
+            "blocked": 0,
+            "planned": 5,
+            "finished": 5,
+            "attempted": 5,
+            "candidates": 0,
+            "unavailable": 0,
+            "verifiedOriginals": 0
+          },
+          "Adecco Italia": {
+            "blocked": 0,
+            "planned": 4,
+            "finished": 4,
+            "attempted": 4,
+            "candidates": 0,
+            "unavailable": 0,
+            "verifiedOriginals": 0
+          },
+          "Manpower Italia": {
+            "blocked": 0,
+            "planned": 5,
+            "finished": 5,
+            "attempted": 5,
+            "candidates": 18,
+            "unavailable": 0,
+            "verifiedOriginals": 18
+          },
+          "Randstad Italia": {
+            "blocked": 0,
+            "planned": 9,
+            "finished": 9,
+            "attempted": 9,
+            "candidates": 41,
+            "unavailable": 0,
+            "verifiedOriginals": 17
+          },
+          "Synergie Italia": {
+            "blocked": 0,
+            "planned": 7,
+            "finished": 7,
+            "attempted": 7,
+            "candidates": 0,
+            "unavailable": 0,
+            "verifiedOriginals": 0
+          },
+          "Michael Page Italia": {
+            "blocked": 0,
+            "planned": 5,
+            "finished": 5,
+            "attempted": 5,
+            "candidates": 3,
+            "unavailable": 0,
+            "verifiedOriginals": 0
+          },
+          "Lavoro per Te Toscana": {
+            "blocked": 0,
+            "planned": 5,
+            "finished": 5,
+            "attempted": 5,
+            "candidates": 0,
+            "unavailable": 0,
+            "verifiedOriginals": 0
+          }
+        },
+        "directStartedAt": "2026-12-10T14:30:00.097519+00:00",
+        "indeedConnector": {
+          "note": "Schede API reali. IHS esclusa: minimo 25000 EUR annui. Orienta Prato: 2000–2800 EUR mensili, mensilità ignote. Sicuring e Samminiatese già in archivio. Verifica e copertura parziali.",
+          "status": "partial",
+          "channel": "Indeed Job Search API",
+          "queries": [
+            {
+              "keyword": "ufficio gare",
+              "location": "Firenze, IT",
+              "returned": 3
+            },
+            {
+              "keyword": "tender specialist",
+              "location": "Firenze, IT",
+              "returned": 3
+            },
+            {
+              "keyword": "bid manager",
+              "location": "Firenze, IT",
+              "returned": 0
+            },
+            {
+              "keyword": "bid coordinator",
+              "location": "Firenze, IT",
+              "returned": 0
+            },
+            {
+              "keyword": "proposal specialist",
+              "location": "Firenze, IT",
+              "returned": 2
+            },
+            {
+              "keyword": "segreteria commerciale",
+              "location": "Firenze, IT",
+              "returned": 5
+            },
+            {
+              "keyword": "back office commerciale",
+              "location": "Firenze, IT",
+              "returned": 10
+            }
+          ],
+          "timeout": false,
+          "published": 0,
+          "completedAt": "2026-12-10T15:38:19Z",
+          "entriesRead": 23,
+          "timeoutPolicy": "45 minuti dallo slot e nessun heartbeat API negli ultimi 10 minuti",
+          "locationCoverage": [
+            "Firenze"
+          ],
+          "nativeHttpStatus": 403,
+          "queriesSucceeded": 7
+        },
+        "sourcesExplored": 5,
+        "sourcesVerified": [
+          "Gi Group",
+          "Indeed Italia",
+          "LinkedIn Jobs",
+          "Manpower Italia",
+          "Randstad Italia"
+        ],
+        "directCompletedAt": "2026-12-10T14:30:00.097519+00:00",
+        "coordinatedQueries": 122,
+        "coordinationVersion": 1,
+        "requiredSourcesTotal": 10,
+        "newJobs": 2
       }
     }
   },
