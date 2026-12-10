@@ -1,7 +1,7 @@
 {
   "version": "multichannel-italy-tuscany-2026-12-10-r9",
   "mode": "italy-workable-from-tuscany",
-  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls.",
+  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -170,14 +170,18 @@
       "tier": "candidate",
       "verificationRequired": true,
       "additionalUrls": [
-        "https://openjobmetis.it/it/candidati/offerte-di-lavoro"
+        "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro?field_industry=37351",
+        "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro?field_function=37309"
       ],
       "discoveryFamilies": [
         "ufficio gare / appalti / bid manager",
         "tender / proposal / bid specialist",
         "back office commerciale / sales support",
         "segreteria commerciale / gestione ordini"
-      ]
+      ],
+      "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro",
+      "nativeSearchRequired": true,
+      "searchScope": "tuscany-plus-italy-workable-from-tuscany"
     },
     {
       "name": "Michael Page Italia",
@@ -257,12 +261,19 @@
       "proposal",
       "gare e contratti",
       "addetto bandi",
-      "contract and tender"
+      "contract and tender",
+      "sales support",
+      "supporto commerciale",
+      "back office commerciale",
+      "back office commerciale estero",
+      "segreteria commerciale",
+      "gestione ordini commerciali"
     ],
     "channels": [
       "LinkedIn Jobs",
       "Indeed Italia",
-      "Portali carriera aziendali"
+      "Portali carriera aziendali",
+      "Openjobmetis (ricerca diretta)"
     ],
     "workplaceTypes": [
       "remote",
