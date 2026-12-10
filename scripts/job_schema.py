@@ -115,14 +115,18 @@ def merge_independent_recovery(data, recovery):
         link = job_url(job["url"])
         previous = by_id.get(job["id"]) or by_url.get(link)
         if previous is not None:
-            if str(job.get("verifiedAt") or "") <= str(previous.get("verifiedAt") or ""):
+            review = (job.get("reactivationReviewed") is True and previous.get("id") == job.get("id")
+                      and previous.get("active") is False
+                      and not any(previous.get(k) for k in ("dismissed", "expired", "closed", "inactiveReason")))
+            if (str(job.get("verifiedAt") or "") < str(previous.get("verifiedAt") or "")
+                    or (str(job.get("verifiedAt") or "") == str(previous.get("verifiedAt") or "") and not review)):
                 continue
             for key in ("verifiedAt", "verificationLevel", "verificationEvidenceUrl",
                         "italyVerified", "searchScope", "location", "workMode",
                         "remote", "checks", "contract", "salary"):
                 if key in job and job[key] not in ("Non indicata", "Da verificare", ""):
                     previous[key] = job[key]
-            if (previous.get("scopeExcluded") == "outside_or_unconfirmed_tuscany"
+            if ((previous.get("scopeExcluded") == "outside_or_unconfirmed_tuscany" or review)
                     and independent_original({**previous, "active": True})
                     and not any(previous.get(k) for k in ("dismissed", "expired", "closed", "inactiveReason"))):
                 previous["active"] = True
@@ -189,6 +193,12 @@ def self_test():
     assert "scopeExcluded" not in historic
     merge_independent_recovery(sample, {"jobs":[linked, indeed]})
     assert len(sample["jobs"]) == 2
+    inactive = {**linked, "active":False, "saved":True}
+    merge_independent_recovery({"jobs":[inactive]}, {"jobs":[{**linked, "reactivationReviewed":True}]})
+    assert inactive["active"] and inactive["saved"]
+    closed = {**linked, "active":False, "closed":True}
+    merge_independent_recovery({"jobs":[closed]}, {"jobs":[{**linked, "reactivationReviewed":True}]})
+    assert not closed["active"]
     print("Job schema normalization regression tests: OK")
 
 
