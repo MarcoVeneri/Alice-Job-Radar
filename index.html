@@ -9,12 +9,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Alice Jobs">
-<link rel="manifest" href="./manifest.webmanifest?v=647">
-<link rel="apple-touch-icon" href="./icon.svg?v=647">
+<link rel="manifest" href="./manifest.webmanifest?v=664">
+<link rel="apple-touch-icon" href="./icon.svg?v=664">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=661"></script>
-<script src="./config.js?v=647"></script>
-<script src="./audit-fix.js?v=663"></script>
+<script src="./scan-clock.js?v=664"></script>
+<script src="./config.js?v=664"></script>
+<script src="./audit-fix.js?v=664"></script>
 <style>
 :root{
   --bg:#f5f6fb;
@@ -106,6 +106,7 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
 
 .stat[data-stat="Candidata"] .iconWrap{color:var(--accent);background:var(--accent-soft)}
 .statLabel{font-size:12px;color:var(--muted);margin-bottom:3px}
+.statBreakdown{font-size:10px;color:var(--muted);line-height:1.2;white-space:normal;overflow-wrap:normal}
 .stat strong{display:block;font-size:26px;line-height:1;font-weight:850;letter-spacing:-.04em}
 .searchRow{display:none;gap:10px;align-items:center;margin:0 0 12px}.searchRow.searchVisible{display:flex}
 .search{flex:1;height:54px;border-radius:27px;border:1px solid rgba(255,255,255,.70);background:rgba(255,255,255,.54);display:flex;align-items:center;gap:10px;padding:0 18px;box-shadow:var(--shadow-soft);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
@@ -454,9 +455,9 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
 </section>
 
   <section class="stats">
-    <div class="stat active" data-stat="Nuove" title="Tutte le offerte mai trovate ancora da valutare: non scadono a mezzanotte.">
+    <div class="stat active" data-stat="Nuove" title="Totale cumulativo delle offerte ancora da valutare, anche dei giorni precedenti.">
       <div class="iconWrap">◫</div>
-      <div><div class="statLabel">Nuove offerte</div><strong id="stNew">…</strong></div>
+      <div><div class="statLabel">Da valutare</div><strong id="stNew">…</strong><div id="stNewBreakdown" class="statBreakdown" aria-live="polite"></div></div>
     </div>
     <div class="stat" data-stat="Candidata">
       <div class="iconWrap">✓</div>
@@ -469,7 +470,7 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
   </div><div id="notice" class="notice"></div>
   <section id="jobs" class="jobs"></section>
 
-<div class="footer">Alice Job Radar · PWA v6.63 · aggiornamento automatico 09:30 / 15:30</div>
+<div class="footer">Alice Job Radar · PWA v6.64 · aggiornamento automatico 09:30 / 15:30</div>
 </main>
 
 <script>
@@ -636,15 +637,25 @@ function tuscanyLocation(j){const loc=normalizeSearch(j.location).replace(/[^a-z
 function nationalRecovery(j){try{const host=new URL(j.url).hostname;return /(^|\.)linkedin\.com$/i.test(host)&&j.verificationLevel==="individual_original_posting"&&(j.italyVerified===true||j.searchScope==="linkedin-italy-extraordinary")}catch{return false}}
 function independentOriginal(j){try{const u=new URL(j.url);if(j.active!==true||j.verificationLevel!=="individual_original_posting"||!j.verifiedAt||!j.verificationEvidenceUrl||u.protocol!=="https:")return false;return (nationalRecovery(j)&&u.pathname.includes("/jobs/view/"))||(/(^|\.)indeed\.com$/i.test(u.hostname)&&u.pathname.replace(/\/$/,"")==="/viewjob"&&!!u.searchParams.get("jk")&&tuscanyLocation(j))}catch{return false}}
 function allowedLocation(j){return tuscanyLocation(j)||nationalRecovery(j)}
+function eligibleOffer(x){return x.active!==false&&allowedLocation(x)&&!!applicationLink(x)}
+function publishedOffers(){return DATA.filter(eligibleOffer)}
+function pendingOffers(){return publishedOffers().filter(isNew)}
 function counts(){
- const visible=DATA.filter(x=>((x.active!==false&&allowedLocation(x))||isApplied(x.id))&&!isDismissed(x.id)&&(applicationLink(x)||isApplied(x.id)));
- ui.stNew.textContent=visible.filter(isNew).length;
- ui.stApplied.textContent=visible.filter(x=>isApplied(x.id)).length;
+ const pending=pendingOffers();
+ const today=romeDateKey();
+ const todayPending=pending.filter(j=>{
+  const d=new Date(j.firstSeenAt);
+  return Number.isFinite(d.getTime())&&romeDateKey(d)===today;
+ }).length;
+ const previous=pending.length-todayPending;
+ ui.stNew.textContent=pending.length;
+ const breakdown=$("#stNewBreakdown");
+ if(breakdown)breakdown.textContent=todayPending+" oggi · "+previous+" preced.";
+ ui.stApplied.textContent=DATA.filter(x=>isApplied(x.id)).length;
 }
 function normalizeSearch(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim()}
 function match(j){
-  if((j.active===false||!allowedLocation(j))&&!(statFilter==="Candidata"&&isApplied(j.id)))return false;
-  if(!applicationLink(j)&&!isApplied(j.id))return false;
+  if(!eligibleOffer(j)&&!(statFilter==="Candidata"&&isApplied(j.id)))return false;
   if(isDismissed(j.id))return false;
  const q=normalizeSearch(ui.q.value);
  if(q){
@@ -677,6 +688,7 @@ function searchRelevance(j,q){
 }
 function render(){
  counts();
+ window.paintAliceAudit?.(AUDIT,[],publishedOffers());
  const arr=DATA.filter(match).sort((a,b)=>{
   const searchTerm=searchOpen?normalizeSearch(ui.q.value):"";
   if(searchTerm){
@@ -820,13 +832,13 @@ async function load(){ if(loading)return;loading=true;ui.notice.classList.remove
    await syncCycle();
    mergePersistedTrackedJobs();
    renderAudit(AUDIT);
-   window.paintAliceAudit?.(AUDIT,j.auditHistory||[],DATA.filter(x=>x.active!==false&&allowedLocation(x)&&applicationLink(x)));
+   
    if(ageHours(j.generatedAt)>36){ui.notice.textContent='La ricerca non risulta aggiornata nelle ultime 36 ore.';ui.notice.classList.add('show')}
    render();
  }catch(e){
    if(!DATA.length){
      const local=await window.mergeAliceClock?.({}).catch(()=>({})) || {};
-     if(local.jobs?.length){DATA=local.jobs;AUDIT=local.audit;await syncCycle();mergePersistedTrackedJobs();renderAudit(AUDIT);window.paintAliceAudit?.(AUDIT,[],DATA.filter(x=>x.active!==false&&allowedLocation(x)&&applicationLink(x)));render()}
+     if(local.jobs?.length){DATA=local.jobs;AUDIT=local.audit;await syncCycle();mergePersistedTrackedJobs();renderAudit(AUDIT);render()}
    }
    ui.notice.textContent='Non riesco a leggere i dati della ricerca. Riprova con ↻.';ui.notice.classList.add('show');
  }finally{
@@ -886,7 +898,7 @@ setInterval(()=>{if(document.visibilityState==="visible")load()},60*1000);
 if('serviceWorker' in navigator){
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=663',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=664',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
