@@ -9,12 +9,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Alice Jobs">
-<link rel="manifest" href="./manifest.webmanifest?v=709">
-<link rel="apple-touch-icon" href="./icon.svg?v=709">
+<link rel="manifest" href="./manifest.webmanifest?v=710">
+<link rel="apple-touch-icon" href="./icon.svg?v=710">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=709"></script>
-<script src="./config.js?v=709"></script>
-<script src="./audit-fix.js?v=709"></script>
+<script src="./scan-clock.js?v=710"></script>
+<script src="./config.js?v=710"></script>
+<script src="./audit-fix.js?v=710"></script>
 <style>
 :root{color-scheme:light dark;--bg:#f5f5f7;--panel:#fff;--soft:#eaeaf0;--ink:#202126;--muted:#696b76;--line:#dedee5;--accent:#1262df;--accent-soft:#e5efff;--green:#198856;--green-soft:#e3f5e9;--orange:#b36b16;--red:#c13a4a;--shadow:0 2px 6px #20203008}
 @media(prefers-color-scheme:dark){:root{--bg:#101114;--panel:#292c33;--soft:#1b1d22;--ink:#f2f3f5;--muted:#a9adb9;--line:#363941;--accent:#78aaff;--accent-soft:#233e67;--green:#44d39a;--green-soft:#173d30;--orange:#f5b765;--red:#ff6670;--shadow:0 2px 6px #0002}}
@@ -427,9 +427,13 @@ function livePublicationMatches(base,r,slot,day,proof,jobs,now){
   const live=proof.slots?.find(x=>x.slot===slot)?.run;
   if(!base?.completedAt||!["complete","partial"].includes(base.status)||!live||live.status!==base.status||r?.status!==base.status||live.completedAt!==base.completedAt||r.completedAt!==base.completedAt||live.startedAt!==base.startedAt||r.startedAt!==base.startedAt||!base.startedAt||live.coordination?.pending!==false)return false;
   const count=live.coordination?.published, indeed=live.coordination?.indeedPublished;
-  if(!Number.isInteger(count)||count<0||!Number.isInteger(indeed)||indeed<0||!Number.isInteger(base.newJobs)||base.newJobs!==count+indeed)return false;
-  const ids=new Set((proof.listings||[]).map(x=>x.job).filter(j=>j?.active!==false&&j?.id&&j.date===day&&j.firstSeenRun===slot).map(j=>String(j.id)));
-  return ids.size===count+indeed&&[...ids].every(id=>jobs.some(j=>String(j.id)===id&&j.active!==false&&j.date===day&&j.firstSeenRun===slot));
+  if(!Number.isInteger(count)||count<0||!Number.isInteger(indeed)||indeed<0)return false;
+  const slotIds=items=>new Set(items.filter(j=>j?.active!==false&&j?.id&&j.date===day&&j.firstSeenRun===slot).map(j=>String(j.id)));
+  const liveIds=slotIds((proof.listings||[]).map(x=>x.job)), catalogueIds=slotIds(jobs);
+  // A combined audit counter can count the same IDs twice. Verify the exact
+  // published roster independently in both channels, not the summed audit.
+  const expected=count+indeed;
+  return (expected>0||base.newJobs===0)&&liveIds.size===expected&&catalogueIds.size===expected&&[...liveIds].every(id=>catalogueIds.has(id));
 }
 window.alicePublicationVerified=(r,slot)=>{const a=publicationCatalogue?.audit,base=a?.runs?.[slot],p=base?.publication;if(syncReady&&a?.date===romeDateKey()&&livePublicationMatches(base,r,slot,a.date,window.aliceLivePublicationProof,publicationCatalogue.jobs,Date.now()))return true;return !!(syncReady&&a?.date===romeDateKey()&&base?.completedAt&&r?.completedAt===base.completedAt&&r?.status===base.status&&p?.verified===true&&p?.runCompletedAt===base.completedAt&&p?.slot===slot&&p?.date===a.date&&p?.pagesVerified===true&&p?.supabaseVerified===true&&Array.isArray(p.expectedJobIds)&&p.expectedJobIds.every(id=>publicationCatalogue.jobs.some(j=>String(j.id)===String(id)&&j.active!==false))&&Number.isInteger(p.expectedJobCount)&&p.expectedJobCount===new Set(p.expectedJobIds.map(String)).size);};
 async function fetchCatalogue(){
@@ -515,7 +519,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener("controllerchange",()=>{if(wasControlled&&!reloading){reloading=true;location.reload()}});
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=709',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=710',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
