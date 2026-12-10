@@ -1,6 +1,6 @@
 window.ALICE_RADAR_CONFIG={
   dataUrl:"https://raw.githubusercontent.com/MarcoVeneri/Alice-Job-Radar/main/data/jobs.json",
-  appVersion:"7.01",
+  appVersion:"7.02",
   sync:{
     enabled:true,
     url:"https://nlhxjpartgvplythgzrz.supabase.co",
