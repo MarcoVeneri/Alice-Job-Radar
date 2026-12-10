@@ -24,6 +24,9 @@
       ]);
     }
     const [slots, listings, timing] = await cached;
+    // Runtime evidence from both successful database reads; never infer a publication from an audit alone.
+    window.aliceLivePublicationProof = slots.status === "fulfilled" && listings.status === "fulfilled"
+      ? {day, slots: slots.value, listings: listings.value, readAt: Date.now()} : null;
     const formatter = new Intl.DateTimeFormat("it-IT", {timeZone:"Europe/Rome", hour:"2-digit", minute:"2-digit", second:"2-digit"});
     for (const [slot, id] of [["09:30","catalog08"],["15:30","catalog15"]]) {
       const line = document.getElementById(id);
