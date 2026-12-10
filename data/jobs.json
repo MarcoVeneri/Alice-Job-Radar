@@ -22710,7 +22710,3072 @@
         "coordinatedQueries": 122,
         "coordinationVersion": 1,
         "requiredSourcesTotal": 10,
-        "newJobs": 2
+        "newJobs": 4,
+        "directNewJobsIncluded": 2
+      },
+      "automated_fallback": {
+        "scheduledFor": "2026-12-10T15:30:00+01:00",
+        "engine": "github_backup",
+        "startedAt": "2026-12-10T20:50:19.651872Z",
+        "completedAt": "2026-12-10T20:50:44.836618Z",
+        "status": "failed",
+        "coverageMode": "tuscany_core_catalog",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourcesExplored": 0,
+        "sourcesChecked": [],
+        "directSourcesChecked": [],
+        "siteRestrictedSourcesChecked": [],
+        "indexedFallbackSourcesChecked": [],
+        "sourcesUnavailable": [
+          "Indeed Italia",
+          "LinkedIn Jobs",
+          "Tuscany job-board catalog"
+        ],
+        "queriesRun": 246,
+        "primaryPortalAttempts": {
+          "LinkedIn Jobs": 1,
+          "Indeed Italia": 1
+        },
+        "primaryPortalVerified": {
+          "LinkedIn Jobs": 0,
+          "Indeed Italia": 0
+        },
+        "primaryNativeTerminal": {
+          "LinkedIn Jobs": {
+            "source": "LinkedIn Jobs",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-10T20:50:19.828157+00:00",
+            "plannedQueries": 372,
+            "attemptedQueries": 1,
+            "deferredQueries": 371,
+            "blockedHttpStatus": 429,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 429; use independent authorized connector/web discovery"
+          },
+          "Indeed Italia": {
+            "source": "Indeed Italia",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-10T20:50:19.944192+00:00",
+            "plannedQueries": 242,
+            "attemptedQueries": 1,
+            "deferredQueries": 241,
+            "blockedHttpStatus": 403,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 403; use independent authorized connector/web discovery"
+          }
+        },
+        "catalogSearchDiagnostics": {
+          "catalogSourcesAccountedFor": 0,
+          "catalogSourcesProbed": 0,
+          "catalogSourcesDelegated": 0,
+          "catalogSourcesUnavailable": 0,
+          "catalogOriginalJobsVerified": 0,
+          "note": "Index results are discovery only, not verified jobs."
+        },
+        "sourceCoverageDiagnostics": {
+          "sourceAdaptersAttempted": 3,
+          "attemptedNames": [
+            "Indeed Italia",
+            "LinkedIn Jobs",
+            "Tuscany job-board catalog"
+          ],
+          "unavailableNames": [
+            "Indeed Italia",
+            "LinkedIn Jobs",
+            "Tuscany job-board catalog"
+          ],
+          "verifiedOriginalPostingNames": [],
+          "note": "Independent catalog-clock request count must never be read as verified vacancies."
+        },
+        "universalDetailGate": {
+          "candidatePagesAttempted": 0,
+          "verified": 0,
+          "unavailable": 0,
+          "filteredByRoleLocation": 0,
+          "rejectedAfterDetail": 0,
+          "deferredAfterCap": 0,
+          "aggregatorOnlyNotPublished": 0
+        },
+        "specificJobPagesOpened": 0,
+        "specificJobPagesVerified": 0,
+        "excludedUnconfirmedSmartWorking": 0,
+        "newRegionalJobs": 0,
+        "newJobs": 0,
+        "regionsTarget": 1,
+        "regionsAttempted": [
+          "Toscana"
+        ],
+        "provincesTarget": [
+          "Firenze",
+          "Arezzo",
+          "Grosseto",
+          "Livorno",
+          "Lucca",
+          "Massa-Carrara",
+          "Pisa",
+          "Pistoia",
+          "Prato",
+          "Siena"
+        ],
+        "regionCoverage": {
+          "Toscana": {
+            "attempted": 0,
+            "indexPagesAccessible": 0,
+            "status": "covered_by_active_portals"
+          }
+        },
+        "activeJobs": 75,
+        "searchLog": [
+          {
+            "source": "LinkedIn Jobs",
+            "query": "tender office",
+            "area": "Italia",
+            "method": "direct_public_cards",
+            "checkedAt": "2026-12-10T20:50:19.717799+00:00",
+            "evidenceUrls": [
+              "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tender+office&location=Italia&start=0&sortBy=DD"
+            ],
+            "outcome": "unavailable: HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-10T20:50:19.828157+00:00",
+            "plannedQueries": 372,
+            "attemptedQueries": 1,
+            "deferredQueries": 371,
+            "blockedHttpStatus": 429,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 429; use independent authorized connector/web discovery"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "tender office",
+            "area": "Toscana, Italia",
+            "method": "direct_public_cards",
+            "checkedAt": "2026-12-10T20:50:19.829262+00:00",
+            "evidenceUrls": [
+              "https://it.indeed.com/jobs?q=tender+office&l=Toscana&sort=date"
+            ],
+            "outcome": "unavailable: HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "Indeed Italia",
+            "method": "native_channel_terminal",
+            "checkedAt": "2026-12-10T20:50:19.944192+00:00",
+            "plannedQueries": 242,
+            "attemptedQueries": 1,
+            "deferredQueries": 241,
+            "blockedHttpStatus": 403,
+            "retryAfter": null,
+            "outcome": "unavailable: native channel HTTP 403; use independent authorized connector/web discovery"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:19.963634+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:19.964038+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:19.964402+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:19.964780+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:19.965198+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:19.968278+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:20.083872+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:20.105830+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:20.109929+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:20.117594+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Italia",
+            "area": "Italia",
+            "checkedAt": "2026-12-10T20:50:20.152370+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Italia&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.206226+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.219213+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.247411+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.257900+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.272612+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.307627+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.349931+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.378480+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.407761+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.415615+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:20.489167+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.493843+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.519036+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.570533+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.591669+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.604981+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.606729+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.621744+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.718687+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.733510+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.745965+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:20.766139+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.801535+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.806439+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.887482+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.904673+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.922222+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.931508+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.955615+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:20.998245+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:21.024222+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:21.045408+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:21.045782+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.075257+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.082465+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.113076+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.161585+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.188534+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.215070+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.223026+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.248063+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.254318+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.291846+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:21.322850+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.346263+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.360121+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.378862+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.379596+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.413184+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.436048+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.465594+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.469221+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.500268+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.513140+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:21.608963+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.609425+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.621200+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.683019+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.740294+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.762315+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.772896+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.773650+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.787556+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.793574+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.902861+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:21.917558+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:21.928578+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:21.969655+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.011015+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.042917+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.048162+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.064784+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.076470+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.089277+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.148869+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.158526+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:22.163787+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.173035+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.209874+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.270524+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.281485+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.290627+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.329750+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.363678+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.407327+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.422295+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.457369+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:22.458273+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.458635+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.489217+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.560084+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.573825+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.588373+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.590576+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.624741+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.645625+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.675841+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.702836+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:22.749577+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.768491+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.773118+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.819631+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.847293+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.885216+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.923170+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.944586+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.962051+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.981016+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:22.986404+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:23.035994+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.106069+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.129466+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.138813+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.149824+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.161347+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.204696+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.221411+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.276288+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.278384+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.292263+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:23.351605+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.365810+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.366658+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.439925+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.443610+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.516001+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"bid coordinator\" OR \"bid & tender coordinator\" OR \"tender coordinator\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.557349+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22bid+coordinator%22+OR+%22bid+%26+tender+coordinator%22+OR+%22tender+coordinator%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"tender specialist\" OR \"proposal coordinator\" OR \"commercial administration\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.564075+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22tender+specialist%22+OR+%22proposal+coordinator%22+OR+%22commercial+administration%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"commercial coordinator\" OR \"commercial administration logistics coordinator\" OR \"logistics coordinator\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.601371+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22commercial+coordinator%22+OR+%22commercial+administration+logistics+coordinator%22+OR+%22logistics+coordinator%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"back office amministrativo commerciale\" OR \"coordinatore ufficio gare\" OR \"bid and tender coordinator\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.667950+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22back+office+amministrativo+commerciale%22+OR+%22coordinatore+ufficio+gare%22+OR+%22bid+and+tender+coordinator%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.669479+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "query": "site:linkedin.com/jobs/view (\"contract and tender specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:23.675957+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Alinkedin.com%2Fjobs%2Fview+%28%22contract+and+tender+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.699586+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.712915+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.774733+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.781504+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.805621+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.818768+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.916179+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Firenze Toscana",
+            "area": "Firenze Toscana",
+            "checkedAt": "2026-12-10T20:50:23.916964+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Firenze+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:23.944514+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:23.949629+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:23.961583+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:23.988280+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:24.048999+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:24.065736+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:24.077437+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Arezzo Toscana",
+            "area": "Arezzo Toscana",
+            "checkedAt": "2026-12-10T20:50:24.091179+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Arezzo+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.105981+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.144288+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.186430+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.191961+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.234650+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.242709+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.269481+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Grosseto Toscana",
+            "area": "Grosseto Toscana",
+            "checkedAt": "2026-12-10T20:50:24.320196+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Grosseto+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.324188+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.346527+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.371887+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.385217+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.392109+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.451603+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.454975+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Livorno Toscana",
+            "area": "Livorno Toscana",
+            "checkedAt": "2026-12-10T20:50:24.509690+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Livorno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.545689+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.588604+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.603609+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.612838+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.643531+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.685346+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.692403+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Lucca Toscana",
+            "area": "Lucca Toscana",
+            "checkedAt": "2026-12-10T20:50:24.699488+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Lucca+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.716944+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.774043+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.779674+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.790280+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.830186+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.852595+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.895698+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Massa-Carrara Toscana",
+            "area": "Massa-Carrara Toscana",
+            "checkedAt": "2026-12-10T20:50:24.903201+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Massa-Carrara+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:24.912830+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:24.944546+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:24.963448+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:25.012595+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:25.016863+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:25.038832+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:25.090289+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Pisa Toscana",
+            "area": "Pisa Toscana",
+            "checkedAt": "2026-12-10T20:50:25.111359+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Pisa+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.125317+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.133421+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.152348+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.166978+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.226837+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.234245+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.252433+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Pistoia Toscana",
+            "area": "Pistoia Toscana",
+            "checkedAt": "2026-12-10T20:50:25.261169+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Pistoia+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.267610+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.286321+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.341909+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.381983+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.388579+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.415377+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.439522+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Prato Toscana",
+            "area": "Prato Toscana",
+            "checkedAt": "2026-12-10T20:50:25.488999+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Prato+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.501620+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.504808+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.536531+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.557747+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.610918+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.618362+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.632729+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Siena Toscana",
+            "area": "Siena Toscana",
+            "checkedAt": "2026-12-10T20:50:25.666826+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Siena+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.732560+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.739310+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.741081+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.742897+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.782442+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.855293+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.858274+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Toscana",
+            "area": "Toscana",
+            "checkedAt": "2026-12-10T20:50:25.912871+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender office\" OR \"ufficio gare\" OR \"addetto gare\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:25.929032+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+office%22+OR+%22ufficio+gare%22+OR+%22addetto+gare%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"specialista gare\" OR \"gare e appalti\" OR \"bid specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:25.936571+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22specialista+gare%22+OR+%22gare+e+appalti%22+OR+%22bid+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"bid manager\" OR \"responsabile gare e offerte\" OR \"proposal specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:25.962212+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22bid+manager%22+OR+%22responsabile+gare+e+offerte%22+OR+%22proposal+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"proposal manager\" OR \"sales support\" OR \"senior sales support\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:25.978004+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22proposal+manager%22+OR+%22sales+support%22+OR+%22senior+sales+support%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"back office commerciale\" OR \"segreteria commerciale\" OR \"sales operations\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:26.057489+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22back+office+commerciale%22+OR+%22segreteria+commerciale%22+OR+%22sales+operations%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"gare e contratti\" OR \"addetto bandi\" OR \"amministrativo gare\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:26.079637+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22gare+e+contratti%22+OR+%22addetto+bandi%22+OR+%22amministrativo+gare%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"tender coordinator\" OR \"bid coordinator\" OR \"proposal coordinator\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:26.100526+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22tender+coordinator%22+OR+%22bid+coordinator%22+OR+%22proposal+coordinator%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "Indeed Italia",
+            "query": "site:it.indeed.com (\"contract and tender specialist\") Valdarno Toscana",
+            "area": "Valdarno Toscana",
+            "checkedAt": "2026-12-10T20:50:26.109429+00:00",
+            "method": "indexed_public_discovery",
+            "candidateLinksFound": 0,
+            "evidenceUrls": [
+              "https://www.bing.com/search?q=site%3Ait.indeed.com+%28%22contract+and+tender+specialist%22%29+Valdarno+Toscana&format=rss&cc=IT&setlang=it&mkt=it-IT"
+            ],
+            "outcome": "unconfirmed: zero relevant indexed posting links"
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "method": "individual_detail_verification",
+            "checkedAt": "2026-12-10T20:50:26.242389+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesErrors": 0,
+            "specificJobPagesDeferred": 0,
+            "specificJobPagesVerified": 0,
+            "blockedHttpStatus": 429,
+            "indexedFallback": true,
+            "outcome": "unavailable: detail channel blocked"
+          },
+          {
+            "source": "Indeed Italia",
+            "method": "individual_detail_verification",
+            "checkedAt": "2026-12-10T20:50:26.242424+00:00",
+            "candidateLinksFound": 0,
+            "specificJobPagesAttempted": 0,
+            "specificJobPagesOpened": 0,
+            "specificJobPagesErrors": 0,
+            "specificJobPagesDeferred": 0,
+            "specificJobPagesVerified": 0,
+            "blockedHttpStatus": 403,
+            "indexedFallback": true,
+            "outcome": "unavailable: detail channel blocked"
+          },
+          {
+            "source": "Tuscany job-board catalog",
+            "method": "source_group_recovery",
+            "checkedAt": "2026-12-10T20:50:44.818500+00:00",
+            "outcome": "unavailable: IncompleteRead: IncompleteRead(684083 bytes read)",
+            "evidenceUrls": []
+          }
+        ],
+        "note": "All providers share original-posting availability, role, employer and remote/hybrid publication gate. Aggregator-only and indexed results cannot be published. Catalog queries do not imply complete coverage; partial status is deliberate."
       }
     }
   },
