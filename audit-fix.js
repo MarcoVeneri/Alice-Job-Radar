@@ -116,7 +116,7 @@ function syncLabels(){
   if(morning)morning.textContent="09:30";
   if(afternoon)afternoon.textContent="15:30";
   const footer=document.querySelector(".footer");
-  if(footer)footer.textContent="Alice Job Radar · PWA v6.63 · aggiornamento automatico 09:30 / 15:30";
+  if(footer)footer.textContent="Alice Job Radar · PWA v6.64 · aggiornamento automatico 09:30 / 15:30";
 }
 // Count distinct published offers by first discovery in Rome, not by the
 // automated adapter's (possibly zero) counter. Recovery offers are included
@@ -133,9 +133,9 @@ function publishedInPeriod(jobs,slot){
   }
   return ids.size;
 }
-function publishedLabel(n){return (n===1?"1 nuova":" "+n+" nuove").trim()+" pubblicate";}
-function runLabel(a,r,published){
-  const jobs=published===null?(a.newJobs===1?"1 nuova":a.newJobs+" nuove"):publishedLabel(published);
+function publishedLabel(n,slot){return n+(n===1?" trovata":" trovate")+(slot==="09:30"?" stamattina":" nel pomeriggio");}
+function runLabel(a,r,published,slot){
+  const jobs=published===null?(a.newJobs===1?"1 nuova":a.newJobs+" nuove"):publishedLabel(published,slot);
   if (r?.coordinationVersion >= 1 && r.coordination) {
     const d=r.coordination;
     return jobs+" · "+d.directSources+" fonti dirette · "+d.indexedOnly+" indicizzate";
@@ -190,15 +190,15 @@ function paint(audit,history=[],jobs=null){
           box.classList.add("failed");
         }else if(r.status==="running"||r.status==="in_progress"){
           status="In corso";
-          detail=runLabel(a,r,published);
+          detail=runLabel(a,r,published,slot);
           box.classList.add("partial");
         }else if(r.status==="complete"){
           status="Completata";
-          detail=runLabel(a,r,published);
+          detail=runLabel(a,r,published,slot);
           box.classList.add("ok");
         }else if(r.status==="partial"){
           status="Parziale";
-          detail=runLabel(a,r,published);
+          detail=runLabel(a,r,published,slot);
           box.classList.add("partial");
         }else{
           status="Esito non verificato";
@@ -207,8 +207,8 @@ function paint(audit,history=[],jobs=null){
         }
       }
     }
-    if(now>=slotMinutes(slot)&&published!==null&&published>0&&!detail.includes("pubblicate")){
-      detail=publishedLabel(published)+" · "+detail;
+    if(now>=slotMinutes(slot)&&published!==null&&published>0&&!detail.includes(publishedLabel(published,slot))){
+      detail=publishedLabel(published,slot)+" · "+detail;
     }
     if(state)state.textContent=status;
     const delayed=!!(r?.startedAt&&r?.scheduledFor&&
@@ -220,7 +220,7 @@ function paint(audit,history=[],jobs=null){
     const catalogDetail=catalog&&!catalog.hidden?catalog.textContent:"";
     box.title="Scansione "+slot+" · "+status+(time?" · ora reale "+time:"")+
       (r&&status!=="Dati duplicati"?" · "+(fullDetail||detail):"")+
-      (published!==null&&now>=slotMinutes(slot)?" · "+publishedLabel(published)+" nel periodo, recuperi inclusi":"")+
+      (published!==null&&now>=slotMinutes(slot)?" · "+publishedLabel(published,slot)+", recuperi inclusi":"")+
       (catalogDetail?" · "+catalogDetail:"");
   }
   paintToday(Array.isArray(jobs)?jobs.filter(j=>j&&j.active!==false):jobs);
