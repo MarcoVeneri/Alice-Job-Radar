@@ -18,6 +18,14 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(verify_candidate(mapped, "employer", raw)[0], "verified")
         self.assertIsNone(mapped_job("Agency", "employer", dict(raw, place="Bologna"), "", ""))
         self.assertIsNone(employment_terms("Orario da definire.", "", None))
+        self.assertEqual(employment_terms("Part-time in presenza.", "", None)["contract"], "Part-time")
+        national = dict(raw, place="Roma, Italia", italyVerified=True, **{})
+        national.update(employment_terms("Orario non dichiarato.", "", None, allow_unspecified=True))
+        national["url"] = "https://www.linkedin.com/jobs/view/1234567890"
+        mapped_national = mapped_job("LinkedIn Jobs", "linkedin", national, "2026-12-10", "2026-12-10T09:00:00Z")
+        self.assertIsNotNone(mapped_national)
+        self.assertTrue(mapped_national["italyVerified"])
+        self.assertEqual(verify_candidate(mapped_national, "linkedin", national)[0], "verified")
 
     def test_missing_morning_is_not_lost_after_afternoon(self):
         for month in (1, 7, 11):

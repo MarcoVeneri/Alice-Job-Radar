@@ -16,7 +16,36 @@ from urllib.request import Request, urlopen
 
 from jobsora_extract import clean, field
 from work_terms import employment_terms
-from tuscany_scope import PROVINCES, in_tuscany
+from tuscany_scope import PROVINCES, in_tuscany, normalized
+from pathlib import Path
+
+ITALIAN_REGIONS = ("abruzzo", "basilicata", "calabria", "campania", "emilia romagna", "friuli venezia giulia", "lazio", "liguria", "lombardia", "marche", "molise", "piemonte", "puglia", "sardegna", "sicilia", "trentino alto adige", "umbria", "valle d aosta", "veneto", "lombardy", "piedmont", "sicily", "apulia", "sardinia", "rome", "milan", "roma", "milano", "torino", "bologna", "napoli", "genova", "venezia", "palermo", "bari", "italia", "italy")
+
+def italy_location(place):
+    loc = normalized(place)
+    return bool(loc and "da verificare" not in loc and "da confermare" not in loc and (in_tuscany(place) or any(" " + v + " " in " " + loc + " " for v in ITALIAN_REGIONS)))
+
+def catalog_terms(provider):
+    try:
+        catalog = json.loads((Path(__file__).resolve().parents[1] / "data/source_catalog.json").read_text())
+        source = next(s for s in catalog["sources"] if s["name"] == provider)
+        return tuple(dict.fromkeys(source.get("keywords") or catalog["keywords"]))
+    except (OSError, ValueError, KeyError, StopIteration):
+        return TERMS
+
+def salary_from_posting(job, description):
+    pay = job.get("baseSalary") or {}
+    value = pay.get("value") if isinstance(pay, dict) else None
+    if isinstance(value, dict) and str(pay.get("currency", "")).upper() == "EUR" and str(value.get("unitText", "")).upper() == "YEAR":
+        upper = value.get("maxValue") or value.get("value") or value.get("minValue")
+        if isinstance(upper, (int, float)):
+            lower = value.get("minValue") or upper
+            return f"{lower}–{upper} €/anno" if lower != upper else f"{upper} €/anno", upper >= 28000
+    match = re.search(r"\bRAL\s*(?:di\s*)?[:€]?\s*(\d{1,3}(?:\.\d{3})+|\d{5,6})(?:\s*[-–]\s*(\d{1,3}(?:\.\d{3})+|\d{5,6}))?", description, re.I)
+    if match:
+        upper = int((match[2] or match[1]).replace(".", ""))
+        return (match[1] + ("–" + match[2] if match[2] else "") + " €/anno", upper >= 28000)
+    return "", True
 
 TERMS = (
     "tender office", "ufficio gare", "gare e appalti", "tender specialist",
@@ -25,6 +54,7 @@ TERMS = (
     "PMO", "project coordinator", "order management",
 )
 AREAS = ("Toscana, Italia",) + tuple(p + ", Toscana, Italia" for p in PROVINCES)
+LINKEDIN_AREAS = ("Italia",) + AREAS
 MODE = re.compile(
     r"\b(?:smart[\s-]?working|lavoro\s+(?:ibrido|da remoto|agile)|"
     r"modalit[aà]\s+(?:di\s+lavoro\s+)?ibrid[ao]|"
@@ -137,8 +167,14 @@ def _linked_job(item, diagnostics=None):
     company = field(body, "a", "topcard__org-name-link") or field(body, "a", "top-card-layout__first-subline")
     # Some public detail templates expose JSON-LD rather than topcard fields.
     jobs = _json_ld_jobs(body)
+    confirmed_italy = False
+    original_location = field(body, "span", "topcard__flavor--bullet") or field(body, "span", "top-card-layout__second-subline")
+    if original_location:
+        listed_location = original_location
     if jobs:
         first = jobs[0]
+        if str(first.get("validThrough") or "9999")[:10] < date.today().isoformat():
+            return None
         desc = desc or clean(first.get("description"))
         title = title or clean(first.get("title"))
         company = company or clean((first.get("hiringOrganization") or {}).get("name"))
@@ -151,20 +187,23 @@ def _linked_job(item, diagnostics=None):
         country = address.get("addressCountry") if isinstance(address, dict) else ""
         if isinstance(country, dict):
             country = country.get("name") or ""
-        if country and str(country).lower() not in ("it", "ita", "italia", "italy"):
-            eligible = clean(first.get("applicantLocationRequirements"))
-            if not re.search(r"\\b(?:Italia|Italy|Europe|EU)\\b", eligible, re.I):
-                return None
+        confirmed_italy = str(country).strip().lower() in ("it", "ita", "italia", "italy")
+        if country and not confirmed_italy:
+            return None
         if isinstance(address, dict):
-            listed_location = clean(address.get("addressLocality") or address.get("addressRegion")) or listed_location
+            structured_location = ", ".join(filter(None, (clean(address.get("addressLocality")), clean(address.get("addressRegion")))))
+            listed_location = structured_location or listed_location
+            if confirmed_italy and not italy_location(listed_location):
+                listed_location = (structured_location + ", Italia") if structured_location else "Italia"
     mode = _verified_mode(desc)
-    terms = employment_terms(desc, jobs[0].get("employmentType") if jobs else "", mode)
-    if not (title and company and terms and in_tuscany(listed_location)):
+    terms = employment_terms(desc, jobs[0].get("employmentType") if jobs else "", mode, bool(jobs and jobs[0].get("jobLocationType") == "TELECOMMUTE" and not NEGATIVE.search(desc)), allow_unspecified=True)
+    salary, salary_ok = salary_from_posting(jobs[0] if jobs else {}, desc)
+    if not (title and company and desc and salary_ok and (confirmed_italy or italy_location(listed_location))):
         return None
     return {
         "title": title, "company": company, "place": listed_location,
         "url": "https://www.linkedin.com/jobs/view/" + ident,
-        **terms,
+        "salary": salary, "italyVerified": True, **terms,
     }
 
 
@@ -188,7 +227,10 @@ def _indeed_job(key, diagnostics=None):
             continue
         desc = clean(job.get("description"))
         mode = _verified_mode(desc)
-        terms = employment_terms(desc, job.get("employmentType"), mode)
+        terms = employment_terms(desc, job.get("employmentType"), mode, allow_unspecified=True)
+        salary, salary_ok = salary_from_posting(job, desc)
+        if not desc or not salary_ok:
+            continue
         if not terms:
             continue
         location = job.get("jobLocation") or {}
@@ -210,7 +252,7 @@ def _indeed_job(key, diagnostics=None):
         return {
             "title": title, "company": company,
             "place": clean(address.get("addressLocality")) or "Italia",
-            "url": url, **terms,
+            "url": url, "salary": salary, **terms,
         }
     return None
 
@@ -269,10 +311,10 @@ def _search_indeed(pair):
 
 def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
     """Stop a blocked native channel and hand off to independent authorized search."""
-    pairs = [(term, area) for area in AREAS for term in TERMS]
     linkedin, indeed = {}, {}
     linked, verified_indeed, logs = [], [], []
     def native(provider, search, detail, found_all, accepted):
+        pairs = [(term, area) for area in (LINKEDIN_AREAS if provider == "LinkedIn Jobs" else AREAS) for term in catalog_terms(provider)]
         d, visited, attempted = {}, set(), 0
         from time import monotonic
         deadline = monotonic() + 100
@@ -362,7 +404,9 @@ def self_test():
     assert _verified_mode("Solo in sede, senza smart working") is None
     from indexed_jobs import self_test as indexed_self_test
     indexed_self_test()
-    assert len(AREAS) == 11 and 'Italia' not in AREAS
+    assert len(AREAS) == 11 and "Italia" not in AREAS and LINKEDIN_AREAS[0] == "Italia"
+    assert italy_location("Milano, Lombardia") and not italy_location("Italia (località da verificare)")
+    assert salary_from_posting({}, "RAL 28.000")[1] and not salary_from_posting({}, "RAL 27.000")[1]
     print("LinkedIn city parsing and independent Indeed discovery: OK")
 
 

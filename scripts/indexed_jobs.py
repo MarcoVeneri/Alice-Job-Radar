@@ -22,6 +22,7 @@ GROUPS = (
 )
 from tuscany_scope import PROVINCES
 AREAS = tuple(p + " Toscana" for p in PROVINCES) + ("Toscana", "Valdarno Toscana")
+LINKEDIN_AREAS = ("Italia",) + AREAS
 LI_RE = re.compile(r"/jobs/view/(?:[^/?#]*?-)?(\d{9,})(?:[/?#]|$)", re.I)
 JK_RE = re.compile(r"[0-9a-f]{12,}", re.I)
 
@@ -86,8 +87,10 @@ def _one(task):
         return record, []
 
 def discover_indexed(platforms=("LinkedIn Jobs","Indeed Italia")):
+    from linkedin_search import catalog_terms
     tasks = [(provider, terms, area) for provider in platforms
-             for terms in GROUPS for area in AREAS]
+             for area in (LINKEDIN_AREAS if provider == "LinkedIn Jobs" else AREAS)
+             for terms in tuple(tuple(catalog_terms(provider)[i:i+3]) for i in range(0, len(catalog_terms(provider)), 3))]
     logs = []
     linkedin = {}
     indeed = []
@@ -107,7 +110,7 @@ def self_test():
     assert _extract("https://it.indeed.com/viewjob?jk=51921db8917b2edf", "Indeed Italia") == "51921db8917b2edf"
     assert _extract("https://fake.example/jobs/view/tender-4491829304", "LinkedIn Jobs") is None
     assert _extract("https://fake.example/viewjob?jk=51921db8917b2edf", "Indeed Italia") is None
-    assert len(AREAS) == 12 and "Italia" not in AREAS
+    assert len(AREAS) == 12 and "Italia" not in AREAS and LINKEDIN_AREAS[0] == "Italia"
     print("Indexed fallback: safe posting IDs and Tuscany cross-portal queries OK")
 
 if __name__ == "__main__":

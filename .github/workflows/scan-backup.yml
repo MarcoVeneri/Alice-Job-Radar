@@ -14,6 +14,8 @@ on:
     paths:
       - 'data/source_catalog.json'
       - 'scripts/scan_backup.py'
+      - 'scripts/job_schema.py'
+      - 'scripts/work_terms.py'
       - 'scripts/catalog_scout.py'
       - 'scripts/test_scan_recovery.py'
       - 'scripts/verify_vacancies.py'

@@ -152,7 +152,7 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
         mode_match = MODE.search(details)
         tele = str(job.get("jobLocationType") or "").upper() == "TELECOMMUTE"
         negative = NEGATIVE.search(details)
-        terms = employment_terms(details, job.get("employmentType"), None if negative else mode_match, tele and not negative)
+        terms = employment_terms(details, job.get("employmentType"), None if negative else mode_match, tele and not negative, allow_unspecified=True)
         if not terms:
             continue
         if not allow_publisher:
@@ -170,18 +170,10 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
             continue
         if not re.search(r"(?i)\b(apply|candidati|candidarsi|invia (?:il |la )?(?:cv|candidatura))\b", page):
             continue
-        annual = re.search(r"\bRAL\s*(?:di\s*)?[:€]?\s*(\d{1,3}(?:\.\d{3})+(?:,\d{2})?|\d{5,6})(?!\d)", details, re.I)
-        if annual and float(annual[1].replace(".", "").replace(",", ".")) < 35000:
+        from linkedin_search import salary_from_posting
+        salary, salary_ok = salary_from_posting(job, details)
+        if not salary_ok:
             continue
-        salary = annual[1] + " €" if annual else ""
-        pay = job.get("baseSalary") or {}
-        value = pay.get("value") if isinstance(pay, dict) else None
-        if isinstance(value, dict) and pay.get("currency") == "EUR":
-            upper = value.get("maxValue") or value.get("value")
-            if isinstance(upper, (int, float)) and value.get("unitText") == "YEAR":
-                if upper < 35000:
-                    continue
-                salary = str(value.get("minValue") or upper) + "–" + str(upper) + " €/anno"
         return {**terms, "salary": salary,
                 "title": title, "company": company, "place": place, "url": url}
     return None

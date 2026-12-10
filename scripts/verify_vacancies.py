@@ -162,7 +162,9 @@ def verify_candidate(candidate, kind, raw):
     if not (candidate.get("company") and candidate.get("title") and _role(candidate)):
         return "unconfirmed", "role, title, or employer not confirmed"
     full_time = raw.get("fullTime") is True and candidate.get("contract") == "Full-time"
-    if not (full_time or candidate.get("remote")) or not candidate.get("workMode"):
+    if not candidate.get("workMode"):
+        return "unconfirmed", "work arrangement missing"
+    if kind not in ("linkedin", "employer") and not (full_time or candidate.get("remote")):
         return "unconfirmed", "remote/hybrid not confirmed"
     if kind == "smartrecruiters":
         return _smartrecruiters(candidate, raw)
@@ -170,8 +172,8 @@ def verify_candidate(candidate, kind, raw):
         # These adapters opened the individual posting, parsed the full
         # description and confirmed its status and modality already.
         desc = str(raw.get("details") or "")
-        if not (full_time or _mode(desc) or raw.get("telecommuteEvidence") is True):
-            return "unconfirmed", "source adapter lacks remote/hybrid evidence"
+        if not (raw.get("individualTermsRead") is True or full_time or _mode(desc) or raw.get("telecommuteEvidence") is True):
+            return "unconfirmed", "source adapter lacks original posting evidence"
         return "verified", candidate["url"]
     # Generic feeds/aggregators are discovery only until the actual detail
     # page has been opened. No assumption that a feed entry is still live.

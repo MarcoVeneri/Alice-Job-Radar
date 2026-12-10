@@ -7,6 +7,11 @@ import sys
 from collections import Counter
 from pathlib import Path
 from tuscany_scope import in_tuscany
+from urllib.parse import urlparse
+
+def national_linkedin(job):
+    host = urlparse(str(job.get("url") or "")).hostname or ""
+    return (host == "linkedin.com" or host.endswith(".linkedin.com")) and job.get("verificationLevel") == "individual_original_posting" and (job.get("italyVerified") is True or job.get("searchScope") == "linkedin-italy-extraordinary")
 
 
 def normalized_score(value):
@@ -70,9 +75,9 @@ def normalize_catalog(data):
                 # Missing/unknown eligibility must not become a positive claim.
                 job[key] = normalized_bool(old)
                 counts[key] += 1
-    if (data.get("filterPolicy") or {}).get("scope") == "tuscany-only":
+    if (data.get("filterPolicy") or {}).get("scope") in ("tuscany-only", "linkedin-italy-other-sources-tuscany"):
         for job in jobs:
-            if job.get("active") and not in_tuscany(job.get("location")):
+            if job.get("active") and not (in_tuscany(job.get("location")) or national_linkedin(job)):
                 job["active"] = False
                 job["scopeExcluded"] = "outside_or_unconfirmed_tuscany"
                 counts["scopeExcluded"] += 1
@@ -82,8 +87,7 @@ def normalize_catalog(data):
 
 
 def write_catalog(path, data):
-    if "filterPolicy" in data:
-        data["filterPolicy"].update({"scope":"tuscany-only","version":"tuscany-2026-11-28","minimum":"verified Tuscany site and explicit full-time or hybrid / remote work","preservedHistoricalJobs":True})
+    data.setdefault("filterPolicy", {}).update({"scope":"linkedin-italy-other-sources-tuscany","version":"2026-12-10-r7","minimum":"verified original vacancy; LinkedIn Italy, other sources Tuscany; all work arrangements; declared annual salary at least EUR 28000 or unspecified","preservedHistoricalJobs":True})
     normalize_catalog(data)
     path = Path(path)
     tmp = path.with_name(path.name + ".tmp")

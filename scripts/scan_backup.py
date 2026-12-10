@@ -203,7 +203,10 @@ def mapped_job(source, kind, raw, today, now):
     if not (title and company and url.startswith("https://") and (ROLE.search(title) or re.search(r"\b(?:backoffice|ufficio gare|gare e appalti|segreteria commerciale|gestione ordini|supporto commerciale|sales operations|revenue operations|MICE|inside sales|amministrazione commerciale|ufficio commerciale|supporto alle vendite|supporto amministrativo|customer operations|vendor administration|contract administrator)\b", title, re.I))):
         return None
     # Fail closed: regional presence and ambiguous geographic restrictions need manual verification.
-    if not (remote or raw.get("fullTime") is True) or not in_tuscany(place):
+    national_linkedin = kind == "linkedin" and raw.get("italyVerified") is True
+    if not (national_linkedin or in_tuscany(place)):
+        return None
+    if kind not in ("linkedin", "employer") and not (remote or raw.get("fullTime") is True):
         return None
     parsed = urllib.parse.urlparse(url)
     if parsed.path.strip("/") in ("", "jobs", "careers", "remote-jobs"):
@@ -216,8 +219,10 @@ def mapped_job(source, kind, raw, today, now):
     source_note = "Attiva nel feed API al momento del controllo; verificare requisiti e disponibilità prima della candidatura."
     if raw.get("fullTime"):
         source_note = "Orario full-time documentato nella scheda originale."
-    elif kind == "linkedin":
+    elif remote:
         source_note = "Smart working documentato nella descrizione della posizione."
+    elif kind in ("linkedin", "employer"):
+        source_note = "Scheda individuale consultata; modalità/orario come dichiarati o non indicati."
     return {"id": ("linkedin-" + url.rsplit("/", 1)[-1]) if kind == "linkedin" else f"feed-{key}", "company": company, "title": title,
             "location": place or "Remote (requisiti geografici da verificare)",
             "category": category, "url": url, "workMode": work_mode,
@@ -226,7 +231,7 @@ def mapped_job(source, kind, raw, today, now):
             "firstSeenRun": "Scansione automatica fallback", "verifiedAt": now,
             "source": source, "summary": details[:450],
             "checks": [source_note, f"Fonte: {source}. Lingue e località da verificare."],
-            "score": score}
+            "score": score, **({"searchScope": "linkedin-italy", "italyVerified": True} if national_linkedin else {})}
 
 
 def choose_slot(rome, scheduled, trigger=None):
@@ -566,6 +571,9 @@ def main(slot_override=None):
             existing = verified_urls[link]
             existing.update({k: candidate[k] for k in (
                 "verifiedAt", "verificationLevel", "verificationEvidenceUrl", "active", "remote", "workMode", "checks")})
+            if candidate.get("italyVerified") is True:
+                existing.update({"italyVerified": True, "searchScope": "linkedin-italy", "location": candidate["location"]})
+                existing.pop("scopeExcluded", None)
             for key in ("contract", "salary"):
                 if candidate[key] not in ("Da verificare", "Non indicata"):
                     existing[key] = candidate[key]
