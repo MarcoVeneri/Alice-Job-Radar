@@ -51,7 +51,9 @@
       "firstSeenRun": "15:30",
       "italyVerified": false,
       "verificationLevel": "individual_original_posting",
-      "verificationEvidenceUrl": "https://www.randstad.it/offerte-lavoro/back-office-commerciale_scandicci_00571fb8-4d9d-4afe-8436-dddc50ce6479/"
+      "verificationEvidenceUrl": "https://www.randstad.it/offerte-lavoro/back-office-commerciale_scandicci_00571fb8-4d9d-4afe-8436-dddc50ce6479/",
+      "score": 0.0,
+      "checks": []
     },
     {
       "active": true,
@@ -40595,9 +40597,9 @@
     }
   ],
   "filterPolicy": {
-    "version": "2026-12-10-r7",
-    "scope": "linkedin-italy-other-sources-tuscany",
-    "minimum": "verified original vacancy; LinkedIn Italy, other sources Tuscany; all work arrangements; declared annual salary at least EUR 28000 or unspecified",
+    "version": "2026-12-10-r9",
+    "scope": "italy-workable-from-tuscany",
+    "minimum": "verified original vacancy; Tuscany all work arrangements, other Italian locations require compatible remote or hybrid; EUR 28000 or undisclosed",
     "excludedFromActive": 429,
     "preservedHistoricalJobs": true
   }
