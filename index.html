@@ -9,12 +9,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Alice Jobs">
-<link rel="manifest" href="./manifest.webmanifest?v=710">
-<link rel="apple-touch-icon" href="./icon.svg?v=710">
+<link rel="manifest" href="./manifest.webmanifest?v=711">
+<link rel="apple-touch-icon" href="./icon.svg?v=711">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=710"></script>
-<script src="./config.js?v=710"></script>
-<script src="./audit-fix.js?v=710"></script>
+<script src="./scan-clock.js?v=711"></script>
+<script src="./config.js?v=711"></script>
+<script src="./audit-fix.js?v=711"></script>
 <style>
 :root{color-scheme:light dark;--bg:#f5f5f7;--panel:#fff;--soft:#eaeaf0;--ink:#202126;--muted:#696b76;--line:#dedee5;--accent:#1262df;--accent-soft:#e5efff;--green:#198856;--green-soft:#e3f5e9;--orange:#b36b16;--red:#c13a4a;--shadow:0 2px 6px #20203008}
 @media(prefers-color-scheme:dark){:root{--bg:#101114;--panel:#292c33;--soft:#1b1d22;--ink:#f2f3f5;--muted:#a9adb9;--line:#363941;--accent:#78aaff;--accent-soft:#233e67;--green:#44d39a;--green-soft:#173d30;--orange:#f5b765;--red:#ff6670;--shadow:0 2px 6px #0002}}
@@ -90,8 +90,8 @@
 <header class="top"><div class="hero"><span class="brandIcon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></svg></span><div><h1>Alice</h1><p class="kicker">Job Radar · <span id="mobileDate"></span></p></div></div><div class="desktopTitle"><h1>Offerte di lavoro</h1><p class="kicker" id="desktopDate"></p></div><div class="encourage" aria-label="ce la faremo amore">ce la faremo<span>amore!</span></div></header>
 <div id="syncLine" class="syncLine" role="status" data-state="busy"><span class="syncDot"></span><span id="syncText">Sincronizzazione in corso…</span></div>
 <div id="pushPanel"><div><span id="pushStatus" role="status" aria-live="polite">Ricevi le nuove offerte sul telefono.</span><button id="pushEnable" type="button">Attiva notifiche</button></div></div>
-<div class="overview" id="overview"><section class="stats" aria-label="Riepilogo"><button type="button" class="stat active" data-stat="Nuove"><div><div class="statLabel">Da valutare</div><strong id="stNew">…</strong><div id="stNewBreakdown" class="statBreakdown" aria-live="polite"></div></div><span class="iconWrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></svg></span></button><button type="button" class="stat" data-stat="Candidata"><div><div class="statLabel">Candidature</div><strong id="stApplied">…</strong><div class="statBreakdown">Storico condiviso</div></div><span class="iconWrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></button></section><section id="scanSection" class="runAudit" aria-label="Stato ricerche di oggi"><h2>Ultime scansioni</h2><details id="run08box" class="runChip"><summary class="runLine"><strong>09:30</strong><span class="runState" id="run08State" aria-live="polite">In programma</span><svg class="scanChevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><div class="runDetails"><span class="runMoment" id="run08At"></span><span class="runSummary" id="run08"></span><span class="runSummary" id="run08Coverage"></span><span class="runSummary" id="catalog08" hidden></span></div></details><details id="run15box" class="runChip"><summary class="runLine"><strong>15:30</strong><span class="runState" id="run15State" aria-live="polite">In programma</span><svg class="scanChevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><div class="runDetails"><span class="runMoment" id="run15At"></span><span class="runSummary" id="run15"></span><span class="runSummary" id="run15Coverage"></span><span class="runSummary" id="catalog15" hidden></span></div></details></section></div>
-<div class="toolbar"><nav class="filters" aria-label="Filtra offerte"><button type="button" data-filter="Nuove" class="active" id="fPending">Da valutare</button><button type="button" data-filter="Oggi" id="fToday">Oggi</button><button type="button" data-filter="Precedenti" id="fPrevious">Precedenti</button><button type="button" data-filter="Candidata">Candidature</button><button type="button" data-filter="">Tutte</button></nav><div class="searchRow" id="searchRow"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m15.6 15.6 4.9 4.9"/></svg><input id="q" type="search" placeholder="Cerca nelle offerte…" aria-label="Cerca azienda, ruolo, sede"></label></div></div>
+<div class="overview" id="overview"><section class="stats" aria-label="Riepilogo"><button type="button" class="stat active" data-stat="Nuove"><div><div class="statLabel">Nuove offerte</div><strong id="stNew">…</strong><div id="stNewBreakdown" class="statBreakdown" aria-live="polite"></div></div><span class="iconWrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></svg></span></button><button type="button" class="stat" data-stat="Candidata"><div><div class="statLabel">Candidature</div><strong id="stApplied">…</strong><div class="statBreakdown">Storico condiviso</div></div><span class="iconWrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></button></section><section id="scanSection" class="runAudit" aria-label="Stato ricerche di oggi"><h2>Ultime scansioni</h2><details id="run08box" class="runChip"><summary class="runLine"><strong>09:30</strong><span class="runState" id="run08State" aria-live="polite">In programma</span><svg class="scanChevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><div class="runDetails"><span class="runMoment" id="run08At"></span><span class="runSummary" id="run08"></span><span class="runSummary" id="run08Coverage"></span><span class="runSummary" id="catalog08" hidden></span></div></details><details id="run15box" class="runChip"><summary class="runLine"><strong>15:30</strong><span class="runState" id="run15State" aria-live="polite">In programma</span><svg class="scanChevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><div class="runDetails"><span class="runMoment" id="run15At"></span><span class="runSummary" id="run15"></span><span class="runSummary" id="run15Coverage"></span><span class="runSummary" id="catalog15" hidden></span></div></details></section></div>
+<div class="toolbar"><nav class="filters" aria-label="Filtra offerte"><button type="button" data-filter="Nuove" class="active" id="fPending">Nuove offerte</button><button type="button" data-filter="Oggi" id="fToday">Oggi</button><button type="button" data-filter="Precedenti" id="fPrevious">Precedenti</button><button type="button" data-filter="Candidata">Candidature</button><button type="button" data-filter="">Tutte</button></nav><div class="searchRow" id="searchRow"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m15.6 15.6 4.9 4.9"/></svg><input id="q" type="search" placeholder="Cerca nelle offerte…" aria-label="Cerca azienda, ruolo, sede"></label></div></div>
 <div id="notice" class="notice" role="status"></div><div class="content"><section id="jobs" class="jobs" aria-label="Offerte di lavoro"></section><aside id="detailPane" class="detailPane" aria-label="Dettaglio offerta"><div class="empty">Seleziona un'offerta.</div></aside></div>
 <div class="footer">Alice Job Radar · PWA v7.07 · aggiornamento automatico 09:30 / 15:30</div>
 </div><nav class="bottomNav" aria-label="Navigazione mobile"><button type="button" data-nav="offers" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></svg><span>Offerte</span></button><button type="button" data-nav="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m15.6 15.6 4.9 4.9"/></svg><span>Cerca</span></button><button type="button" data-nav="applied"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Candidature</span></button><button type="button" data-nav="refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M20 12a8 8 0 1 0-3 6"/></svg><span>Aggiorna</span></button><button type="button" data-nav="notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 8-3 8-3 10h18c0-2-3-2-3-10M10 21h4"/></svg><span>Notifiche</span></button></nav></main>
@@ -262,6 +262,34 @@ function independentOriginal(j){try{const u=new URL(j.url);if(j.active!==true||j
 function workableItaly(j){try{const u=new URL(j.verificationEvidenceUrl);return j.searchScope==="italy-workable-from-tuscany"&&j.italyVerified===true&&j.verificationLevel==="individual_original_posting"&&!!j.verifiedAt&&u.protocol==="https:"&&["remote-from-italy","hybrid-from-tuscany"].includes(j.workplaceCompatibility)&&typeof j.workplaceEvidence==="string"&&!!j.workplaceEvidence.trim()&&!!applicationLink(j)}catch{return false}}
 function allowedLocation(j){return tuscanyLocation(j)||workableItaly(j)||nationalRecovery(j)}
 function eligibleOffer(x){return x.active!==false&&allowedLocation(x)&&!!applicationLink(x)}
+// "Nuove offerte" is an inbox, not a daily report. Retain previously
+// shown, unhandled offers if a scan removes their record from this device.
+const inboxKey="alice-job-radar-offer-inbox-v1";
+function reconcileOfferInbox(current, saved, canWrite, handled){
+ const latest=new Map(current.map(j=>[String(j.id),j]));
+ const keep=new Map(), visible=current.slice();
+ for(const previous of Array.isArray(saved)?saved:[]){
+  if(!previous?.id||!Number.isFinite(Date.parse(previous.firstSeenAt))||!eligibleOffer(previous))continue;
+  const id=String(previous.id);
+  const live=latest.get(id);
+  if(live&&eligibleOffer(live)&&!handled(id))continue;
+  keep.set(id,previous);
+  if(handled(id))continue;
+  const retained={...previous,availabilityNeedsReview:true};
+  if(live)visible[visible.indexOf(live)]=retained;else visible.push(retained);
+ }
+ if(canWrite){
+  for(const job of current){
+   const id=String(job.id);
+   if(eligibleOffer(job)&&Number.isFinite(Date.parse(job.firstSeenAt))&&!handled(id))keep.set(id,job);
+  }
+  writeObjectStore(inboxKey,[...keep.values()]);
+ }
+ return visible;
+}
+function restoreOfferInbox(jobs){
+ return reconcileOfferInbox(jobs,objectStore(inboxKey),syncReady,id=>isApplied(id)||isDismissed(id));
+}
 function publishedOffers(){return DATA.filter(eligibleOffer)}
 function pendingOffers(){return publishedOffers().filter(isNew)}
 function isToday(j){return Number.isFinite(Date.parse(j.firstSeenAt))&&romeDateKey(new Date(j.firstSeenAt))===romeDateKey()}
@@ -278,7 +306,7 @@ function counts(){
  const breakdown=$("#stNewBreakdown");
  if(breakdown)breakdown.textContent=todayPending+" oggi · "+previous+(previous===1?" precedente":" precedenti");
  const applied=DATA.filter(x=>isApplied(x.id)).length; ui.stApplied.textContent=applied;
- $("#sideNew").textContent=pending.length;$("#sideApplied").textContent=applied;$("#fPending").textContent="Da valutare · "+pending.length;$("#fToday").textContent="Oggi · "+todayPending;$("#fPrevious").textContent="Precedenti · "+previous;updateNav();
+ $("#sideNew").textContent=pending.length;$("#sideApplied").textContent=applied;$("#fPending").textContent="Nuove offerte · "+pending.length;$("#fToday").textContent="Oggi · "+todayPending;$("#fPrevious").textContent="Precedenti · "+previous;updateNav();
  const now=new Date();$("#mobileDate").textContent=new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"long",timeZone:"Europe/Rome"}).format(now);$("#desktopDate").textContent=new Intl.DateTimeFormat("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Rome"}).format(now);
 }
 function normalizeSearch(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim()}
@@ -358,7 +386,7 @@ function render(){
    let heading="";if(grouped&&group!==lastGroup){lastGroup=group;heading='<div class="groupHead">'+group+'<small>'+groupCounts[group]+(groupCounts[group]===1?" offerta":" offerte")+'</small></div>';}
    const date=Number.isFinite(Date.parse(j.firstSeenAt))?new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"short",timeZone:"Europe/Rome"}).format(new Date(j.firstSeenAt)):"";
    const dateText=applied?"Già candidata":today?"Oggi":date;
-   return heading+'<article class="card '+(fresh&&today?"isNew ":"")+(applied?"alreadyApplied ":"")+(selectedId===id?"selected":"")+'"><div class="jobIdentity"><span class="jobIcon">'+ICONS.bag+'</span>'+(today&&!applied?'<span class="jobDate fresh">Oggi</span>':'')+'</div><button class="jobSelect" type="button" data-select="'+esc(id)+'" aria-label="Dettagli '+esc(j.title)+'"><h2 class="title">'+esc(j.title)+'</h2><div class="offerByline">'+esc([j.company,j.location].filter(Boolean).join(" · "))+'</div><div class="salary">'+esc(j.salary||"RAL non indicata")+'</div>'+(today&&!applied?'':'<div class="jobMeta"><span class="jobDate '+(today?"fresh":"")+'">'+esc(dateText)+'</span></div>')+'</button><div class="cardActions">'+actionButtons(j)+'</div>'+(expandedId===id?'<div class="mobileDetails">'+detailMarkup(j)+'</div>':'')+'</article>';
+   return heading+'<article class="card '+(fresh&&today?"isNew ":"")+(applied?"alreadyApplied ":"")+(selectedId===id?"selected":"")+'"><div class="jobIdentity"><span class="jobIcon">'+ICONS.bag+'</span>'+(today&&!applied?'<span class="jobDate fresh">Oggi</span>':'')+'</div><button class="jobSelect" type="button" data-select="'+esc(id)+'" aria-label="Dettagli '+esc(j.title)+'"><h2 class="title">'+esc(j.title)+'</h2><div class="offerByline">'+esc([j.company,j.location].filter(Boolean).join(" · "))+'</div><div class="salary">'+esc(j.salary||"RAL non indicata")+'</div>'+(j.availabilityNeedsReview?'<div class="jobMeta">Disponibilità da ricontrollare</div>':'')+(today&&!applied?'':'<div class="jobMeta"><span class="jobDate '+(today?"fresh":"")+'">'+esc(dateText)+'</span></div>')+'</button><div class="cardActions">'+actionButtons(j)+'</div>'+(expandedId===id?'<div class="mobileDetails">'+detailMarkup(j)+'</div>':'')+'</article>';
  }).join("");
  const selected=arr.find(j=>String(j.id)===selectedId);
  $("#detailPane").innerHTML=selected?detailMarkup(selected):'<div class="empty">Seleziona un\'offerta.</div>';
@@ -476,6 +504,7 @@ async function load(){ if(loading)return;loading=true;ui.notice.classList.remove
    publicationCatalogue={audit:catalogue.audit?JSON.parse(JSON.stringify(catalogue.audit)):null,jobs:catalogue.jobs.slice()};
    const j=window.mergeAliceClock ? await window.mergeAliceClock(catalogue).catch(()=>catalogue) : catalogue; DATA=Array.isArray(j.jobs)?j.jobs:[]; AUDIT=j.audit||null; window.__MANUAL_REFRESH__=j.manualRefresh||null;
    await syncCycle();
+   DATA=restoreOfferInbox(DATA);
    mergePersistedTrackedJobs();
    renderAudit(AUDIT);
    
@@ -485,7 +514,7 @@ async function load(){ if(loading)return;loading=true;ui.notice.classList.remove
    publicationCatalogue=null;
    if(!DATA.length){
      const local=await window.mergeAliceClock?.({}).catch(()=>({})) || {};
-     if(local.jobs?.length){DATA=local.jobs;AUDIT=local.audit;await syncCycle();mergePersistedTrackedJobs();renderAudit(AUDIT);render()}
+     await syncCycle();DATA=restoreOfferInbox(local.jobs||[]);AUDIT=local.audit;mergePersistedTrackedJobs();renderAudit(AUDIT);render()
    }
    showSync("error","Catalogo non aggiornato · riprova");ui.notice.textContent='Non riesco a leggere i dati della ricerca. Riprova con ↻.';ui.notice.classList.add('show');
  }finally{
@@ -530,7 +559,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener("controllerchange",()=>{if(wasControlled&&!reloading){reloading=true;location.reload()}});
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=710',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=711',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
