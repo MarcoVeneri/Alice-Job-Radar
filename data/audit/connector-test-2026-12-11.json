@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-11",
+  "kind": "extraordinary_connector_test",
+  "status": "partial",
+  "regularSlotsUnchanged": true,
+  "indeed": {
+    "channel": "official connector",
+    "location": "Italia",
+    "country": "IT",
+    "htmlRequests": 0,
+    "http403": 0,
+    "plannedCatalogKeywords": 22,
+    "succeeded": 13,
+    "returnedCards": 130,
+    "uniqueOffers": null,
+    "eligibleOffers": null,
+    "queries": [
+      {
+        "keyword": "tender office",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 59
+      },
+      {
+        "keyword": "ufficio gare",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 261
+      },
+      {
+        "keyword": "addetto gare",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 107
+      },
+      {
+        "keyword": "specialista gare",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 48
+      },
+      {
+        "keyword": "gare e appalti",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 194
+      },
+      {
+        "keyword": "bid specialist",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 53
+      },
+      {
+        "keyword": "bid manager",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 41
+      },
+      {
+        "keyword": "responsabile gare e offerte",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 217
+      },
+      {
+        "keyword": "proposal specialist",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 243
+      },
+      {
+        "keyword": "proposal manager",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 54
+      },
+      {
+        "keyword": "sales support",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 205
+      },
+      {
+        "keyword": "senior sales support",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 41
+      },
+      {
+        "keyword": "back office commerciale",
+        "status": "success",
+        "returned": 10,
+        "estimatedTotal": 1382
+      },
+      {
+        "keyword": "segreteria commerciale",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "sales operations",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "gare e contratti",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "addetto bandi",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "amministrativo gare",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "tender coordinator",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "bid coordinator",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "proposal coordinator",
+        "status": "rate_limited",
+        "returned": null
+      },
+      {
+        "keyword": "contract and tender specialist",
+        "status": "rate_limited",
+        "returned": null
+      }
+    ],
+    "rateLimitedKeywords": 9,
+    "additionalRetryRateLimited": true,
+    "coverage": "national query, not verified per region",
+    "publication": "not verified; no connector payload exported"
+  },
+  "otherPortals": {
+    "status": "partial",
+    "discoveryAttempted": [
+      "LinkedIn Jobs",
+      "Randstad Italia",
+      "Gi Group",
+      "Adecco Italia",
+      "Manpower Italia",
+      "Synergie Italia",
+      "Openjobmetis",
+      "Michael Page Italia",
+      "Lavoro per Te Toscana",
+      "career sites"
+    ],
+    "directDetailAttempts": 12,
+    "directDetailsAccessible": 0,
+    "note": "Search results obtained; direct opens failed; no offer marked verified on this basis."
+  },
+  "connectors": {
+    "github": "read successful",
+    "supabase": "read successful",
+    "automations": "rate limit handling updated in both tasks"
+  },
+  "newPublishedOffers": 0,
+  "remainingWork": "Retry missing national keyword/locality combinations within provider limits; verify and publish only permitted results."
+}
