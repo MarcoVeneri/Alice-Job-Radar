@@ -130,6 +130,37 @@
   },
   "jobs": [
     {
+      "id": "spacework-743131",
+      "company": "Consoli S.p.A.",
+      "title": "Progettista Ufficio Gare (full remote)",
+      "location": "Brescia (BS) · da remoto da tutta Italia",
+      "workMode": "Full remote fuori Brescia",
+      "contract": "Tempo indeterminato",
+      "salary": "40.000–45.000 €/anno",
+      "category": "Tender",
+      "summary": "Progettazione tecnica delle offerte per gare pubbliche e private nei servizi di facility management. Space Work indica tempo indeterminato, CCNL Multiservizi e candidature entro il 31 dicembre 2026.",
+      "checks": [
+        "Full remote per chi risiede fuori Brescia, come indicato nella scheda ufficiale.",
+        "Richiesti 5–6 anni di progettazione tecnica di gare o servizi integrati, conoscenza del facility management e di strumenti Adobe. Esperienza specifica di Alice da verificare."
+      ],
+      "active": true,
+      "remote": true,
+      "score": 8,
+      "date": "2026-12-01",
+      "firstSeenAt": "2026-12-10T21:12:24Z",
+      "firstSeenRun": "Verifica manuale nazionale",
+      "verifiedAt": "2026-12-11T12:52:21.478Z",
+      "source": "Space Work",
+      "url": "https://spacework.it/opportunita-professionali/progettista-ufficio-gare-full-remote-743131",
+      "originalUrl": "https://spacework.it/opportunita-professionali/progettista-ufficio-gare-full-remote-743131",
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://spacework.it/opportunita-professionali/progettista-ufficio-gare-full-remote-743131",
+      "italyVerified": true,
+      "searchScope": "italy-workable-from-tuscany",
+      "workplaceCompatibility": "remote-from-italy",
+      "workplaceEvidence": "La scheda Space Work indica full remote per chi risiede fuori Brescia."
+    },
+    {
       "active": true,
       "remote": false,
       "firstSeenAt": "2026-12-10T10:30:54Z",
