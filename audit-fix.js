@@ -195,7 +195,7 @@ function paint(audit,history=[],jobs=null){
           detail=runLabel(a,r,published,slot);
           box.classList.add("partial");
         }else if(["partial","complete"].includes(r.status)&&!window.alicePublicationVerified?.(r,slot)){
-          status="Pubblicazione da verificare";detail="Controllo automatico PWA e database non ancora confermato · "+runLabel(a,r,published,slot);box.classList.add("partial");
+          const expired=Date.now()-Date.parse(r.completedAt)>=30*60*1000;status=expired?"Conclusa · pubblicazione non confermata":"Pubblicazione da verificare";detail=(expired?"Verifica non riuscita entro 30 minuti · nuovi tentativi automatici · ":"Controllo automatico PWA e database non ancora confermato · ")+runLabel(a,r,published,slot);box.classList.add("partial");
         }else if(r.status==="complete"){
           status="Completata";
           detail=runLabel(a,r,published,slot);
