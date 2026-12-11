@@ -433,7 +433,18 @@ function livePublicationMatches(base,r,slot,day,proof,jobs,now){
   // A combined audit counter can count the same IDs twice. Verify the exact
   // published roster independently in both channels, not the summed audit.
   const expected=count+indeed;
-  return (expected>0||base.newJobs===0)&&liveIds.size===expected&&catalogueIds.size===expected&&[...liveIds].every(id=>catalogueIds.has(id));
+  const sameRoster=liveIds.size===catalogueIds.size&&[...liveIds].every(id=>catalogueIds.has(id));
+  if(!sameRoster)return false;
+  if((expected>0||base.newJobs===0)&&liveIds.size===expected)return true;
+  // A documented exclusion can leave the raw worker counter stale. Accept only
+  // a matching active roster, explicit inactive IDs and matching run identity.
+  const rec=live.publicationReconciliation, roster=base.publicationRoster;
+  if(!rec||!roster||!Array.isArray(rec.excludedJobIds)||!Array.isArray(roster.excludedJobIds)||!Array.isArray(roster.expectedJobIds))return false;
+  const excluded=new Set(rec.excludedJobIds.map(String));
+  const documented=new Set(roster.excludedJobIds.map(String));
+  const expectedIds=new Set(roster.expectedJobIds.map(String));
+  const inactive=new Set((proof.listings||[]).map(x=>x.job).filter(j=>j?.active===false&&j.date===day&&j.firstSeenRun===slot).map(j=>String(j.id)));
+  return excluded.size>0&&excluded.size===documented.size&&[...excluded].every(id=>documented.has(id)&&inactive.has(id)&&!liveIds.has(id))&&expected===liveIds.size+excluded.size&&rec.activeJobCount===liveIds.size&&roster.expectedJobCount===liveIds.size&&expectedIds.size===liveIds.size&&[...liveIds].every(id=>expectedIds.has(id));
 }
 window.alicePublicationVerified=(r,slot)=>{const a=publicationCatalogue?.audit,base=a?.runs?.[slot],p=base?.publication;if(syncReady&&a?.date===romeDateKey()&&livePublicationMatches(base,r,slot,a.date,window.aliceLivePublicationProof,publicationCatalogue.jobs,Date.now()))return true;return !!(syncReady&&a?.date===romeDateKey()&&base?.completedAt&&r?.completedAt===base.completedAt&&r?.status===base.status&&p?.verified===true&&p?.runCompletedAt===base.completedAt&&p?.slot===slot&&p?.date===a.date&&p?.pagesVerified===true&&p?.supabaseVerified===true&&Array.isArray(p.expectedJobIds)&&p.expectedJobIds.every(id=>publicationCatalogue.jobs.some(j=>String(j.id)===String(id)&&j.active!==false))&&Number.isInteger(p.expectedJobCount)&&p.expectedJobCount===new Set(p.expectedJobIds.map(String)).size);};
 async function fetchCatalogue(){
