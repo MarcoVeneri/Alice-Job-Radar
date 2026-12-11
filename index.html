@@ -9,12 +9,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Alice Jobs">
-<link rel="manifest" href="./manifest.webmanifest?v=712">
-<link rel="apple-touch-icon" href="./icon.svg?v=712">
+<link rel="manifest" href="./manifest.webmanifest?v=713">
+<link rel="apple-touch-icon" href="./icon.svg?v=713">
 <title>Alice Job Radar</title>
-<script src="./scan-clock.js?v=712"></script>
-<script src="./config.js?v=712"></script>
-<script src="./audit-fix.js?v=712"></script>
+<script src="./scan-clock.js?v=713"></script>
+<script src="./config.js?v=713"></script>
+<script src="./audit-fix.js?v=713"></script>
 <style>
 :root{color-scheme:light dark;--bg:#f5f5f7;--panel:#fff;--soft:#eaeaf0;--ink:#202126;--muted:#696b76;--line:#dedee5;--accent:#1262df;--accent-soft:#e5efff;--green:#198856;--green-soft:#e3f5e9;--orange:#b36b16;--red:#c13a4a;--shadow:0 2px 6px #20203008}
 @media(prefers-color-scheme:dark){:root{--bg:#101114;--panel:#292c33;--soft:#1b1d22;--ink:#f2f3f5;--muted:#a9adb9;--line:#363941;--accent:#78aaff;--accent-soft:#233e67;--green:#44d39a;--green-soft:#173d30;--orange:#f5b765;--red:#ff6670;--shadow:0 2px 6px #0002}}
@@ -424,7 +424,7 @@ function renderAudit(audit){
     if(r.status==="queued"){label="In attesa di avvio";detail="Scansione registrata";stamp="";box.classList.add("partial")}
     else if(r.status==="failed"){label="Fallita";detail="Risultati non confermati";box.classList.add("failed")}
     else if(r.status==="running"||r.status==="in_progress"){label="In corso";detail=a.explored+"/"+a.total+" fonti · "+a.queries+" controlli · "+a.newJobs+" nuove";box.classList.add("partial")}
-    else if(["partial","complete"].includes(r.status)&&!window.alicePublicationVerified(r,slot)){label="Pubblicazione da verificare";detail="Risultati non ancora confermati nella PWA e nel database";box.classList.add("partial")}
+    else if(["partial","complete"].includes(r.status)&&!window.alicePublicationVerified(r,slot)){const expired=Date.now()-Date.parse(r.completedAt)>=30*60*1000;label=expired?"Conclusa · pubblicazione non confermata":"Pubblicazione da verificare";detail=expired?"Verifica non riuscita entro 30 minuti · nuovi tentativi automatici":"Risultati non ancora confermati nella PWA e nel database";box.classList.add("partial")}
     else if(r.status==="partial"||r.status==="complete"){label=r.status==="complete"?"Completata":"Parziale";detail=a.explored+"/"+a.total+" fonti esplorate · "+a.queries+" controlli · "+a.newJobs+" nuove";box.classList.add(r.status==="complete"?"ok":"partial")}
     else {label="Esito non verificato";detail="Stato della scansione sconosciuto";box.classList.add("partial")}
    }
@@ -438,7 +438,7 @@ let loading=false, publicationCatalogue=null;
 function livePublicationMatches(base,r,slot,day,proof,jobs,now){
   if(!proof||proof.day!==day||!Number.isFinite(proof.readAt)||now-proof.readAt>60000||now<proof.readAt)return false;
   const live=proof.slots?.find(x=>x.slot===slot)?.run;
-  if(!base?.completedAt||!["complete","partial"].includes(base.status)||!live||live.status!==base.status||r?.status!==base.status||live.completedAt!==base.completedAt||r.completedAt!==base.completedAt||live.startedAt!==base.startedAt||r.startedAt!==base.startedAt||!base.startedAt||live.coordination?.pending!==false)return false;
+  if(!live||!["complete","partial"].includes(live.status)||r?.status!==live.status||!live.completedAt||r.completedAt!==live.completedAt||!live.startedAt||r.startedAt!==live.startedAt||live.coordination?.pending!==false)return false;
   const count=live.coordination?.published, indeed=live.coordination?.indeedPublished;
   if(!Number.isInteger(count)||count<0||!Number.isInteger(indeed)||indeed<0)return false;
   const slotIds=items=>new Set(items.filter(j=>j?.active!==false&&j?.id&&j.date===day&&j.firstSeenRun===slot).map(j=>String(j.id)));
@@ -448,10 +448,10 @@ function livePublicationMatches(base,r,slot,day,proof,jobs,now){
   const expected=count+indeed;
   const sameRoster=liveIds.size===catalogueIds.size&&[...liveIds].every(id=>catalogueIds.has(id));
   if(!sameRoster)return false;
-  if((expected>0||base.newJobs===0)&&liveIds.size===expected)return true;
+  if(liveIds.size===expected)return true;
   // A documented exclusion can leave the raw worker counter stale. Accept only
   // a matching active roster, explicit inactive IDs and matching run identity.
-  const rec=live.publicationReconciliation, roster=base.publicationRoster;
+  const rec=live.publicationReconciliation, roster=base?.publicationRoster;
   if(!rec||!roster||!Array.isArray(rec.excludedJobIds)||!Array.isArray(roster.excludedJobIds)||!Array.isArray(roster.expectedJobIds))return false;
   const excluded=new Set(rec.excludedJobIds.map(String));
   const documented=new Set(roster.excludedJobIds.map(String));
@@ -459,7 +459,7 @@ function livePublicationMatches(base,r,slot,day,proof,jobs,now){
   const inactive=new Set((proof.listings||[]).map(x=>x.job).filter(j=>j?.active===false&&j.date===day&&j.firstSeenRun===slot).map(j=>String(j.id)));
   return excluded.size>0&&excluded.size===documented.size&&[...excluded].every(id=>documented.has(id)&&inactive.has(id)&&!liveIds.has(id))&&expected===liveIds.size+excluded.size&&rec.activeJobCount===liveIds.size&&roster.expectedJobCount===liveIds.size&&expectedIds.size===liveIds.size&&[...liveIds].every(id=>expectedIds.has(id));
 }
-window.alicePublicationVerified=(r,slot)=>{const a=publicationCatalogue?.audit,base=a?.runs?.[slot],p=base?.publication;if(syncReady&&a?.date===romeDateKey()&&livePublicationMatches(base,r,slot,a.date,window.aliceLivePublicationProof,publicationCatalogue.jobs,Date.now()))return true;return !!(syncReady&&a?.date===romeDateKey()&&base?.completedAt&&r?.completedAt===base.completedAt&&r?.status===base.status&&p?.verified===true&&p?.runCompletedAt===base.completedAt&&p?.slot===slot&&p?.date===a.date&&p?.pagesVerified===true&&p?.supabaseVerified===true&&Array.isArray(p.expectedJobIds)&&p.expectedJobIds.every(id=>publicationCatalogue.jobs.some(j=>String(j.id)===String(id)&&j.active!==false))&&Number.isInteger(p.expectedJobCount)&&p.expectedJobCount===new Set(p.expectedJobIds.map(String)).size);};
+window.alicePublicationVerified=(r,slot)=>{const a=publicationCatalogue?.audit,base=a?.runs?.[slot],p=base?.publication;if(syncReady&&livePublicationMatches(base,r,slot,romeDateKey(),window.aliceLivePublicationProof,DATA,Date.now()))return true;return !!(syncReady&&a?.date===romeDateKey()&&base?.completedAt&&r?.completedAt===base.completedAt&&r?.status===base.status&&p?.verified===true&&p?.runCompletedAt===base.completedAt&&p?.slot===slot&&p?.date===a.date&&p?.pagesVerified===true&&p?.supabaseVerified===true&&Array.isArray(p.expectedJobIds)&&p.expectedJobIds.every(id=>publicationCatalogue.jobs.some(j=>String(j.id)===String(id)&&j.active!==false))&&Number.isInteger(p.expectedJobCount)&&p.expectedJobCount===new Set(p.expectedJobIds.map(String)).size);};
 async function fetchCatalogue(){
  for(const endpoint of [CFG.dataUrl, "./data/jobs.json"]){
   try{
@@ -544,7 +544,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener("controllerchange",()=>{if(wasControlled&&!reloading){reloading=true;location.reload()}});
   window.addEventListener('load',async()=>{
     try{
-      const r=await navigator.serviceWorker.register('./sw.js?v=712',{updateViaCache:'none'});
+      const r=await navigator.serviceWorker.register('./sw.js?v=713',{updateViaCache:'none'});
       await r.update();
     }catch(e){}
   });
