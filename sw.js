@@ -1,6 +1,6 @@
-const VERSION="711";
-const CACHE=`alice-job-radar-native-v${VERSION}-tuscany711`;
-const SHELL=["./scan-clock.js?v=711","./?ajr=711","./index.html?ajr=711","./config.js?v=711","./audit-fix.js?v=711","./manifest.webmanifest?v=711","./icon.svg?v=711"];
+const VERSION="712";
+const CACHE=`alice-job-radar-native-v${VERSION}-tuscany712`;
+const SHELL=["./scan-clock.js?v=712","./?ajr=712","./index.html?ajr=712","./config.js?v=712","./audit-fix.js?v=712","./manifest.webmanifest?v=712","./icon.svg?v=712"];
 
 const FAST_CACHE=CACHE+"-fast1";
 const scope=new URL(self.registration.scope);
