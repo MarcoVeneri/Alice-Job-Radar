@@ -1,7 +1,7 @@
 {
   "version": "multichannel-italy-tuscany-2026-12-12-r10",
   "mode": "italy-workable-from-tuscany",
-  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls. Google for Jobs uses authorized API credentials only; public ATS feeds per verified employer; CercoLavoro public API rate limited. New sources preserve R9 eligibility and Indeed connector-only policy.",
+  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls. Google for Jobs uses authorized API credentials only; public ATS feeds per verified employer; CercoLavoro public API rate limited. New sources preserve R9 eligibility and Indeed connector-only policy. All six API/ATS channels must be attempted in each scan and recovery; log unavailable credentials, unsupported endpoint or rate limits honestly; use public employer boards only, deduplicate original vacancy URLs, verify individual postings; apply existing geographic and salary policy.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -564,6 +564,134 @@
         "burst": 7
       },
       "documentation": "https://apis.io/apis/cercolavoro-com/cercolavoro-com-cerca-offerte-api/"
+    },
+    {
+      "tier": "A",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "location": "Italia",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "workplaceTypes": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "unspecified"
+      ],
+      "name": "Google for Jobs (JSearch)",
+      "type": "aggregator",
+      "adapter": "jsearch",
+      "apiEndpoint": "https://jsearch.p.rapidapi.com/search",
+      "credentialEnv": "RAPIDAPI_KEY",
+      "searchDomain": "google.com"
+    },
+    {
+      "tier": "A",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "location": "Italia",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "workplaceTypes": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "unspecified"
+      ],
+      "name": "Google for Jobs (SerpApi)",
+      "type": "aggregator",
+      "adapter": "serpapi",
+      "apiEndpoint": "https://serpapi.com/search.json",
+      "credentialEnv": "SERPAPI_KEY",
+      "searchDomain": "google.com"
+    },
+    {
+      "tier": "A",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "location": "Italia",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "workplaceTypes": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "unspecified"
+      ],
+      "name": "Greenhouse Job Boards",
+      "type": "ats",
+      "adapter": "greenhouse",
+      "apiEndpoint": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs",
+      "searchDomain": "greenhouse.io"
+    },
+    {
+      "tier": "A",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "location": "Italia",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "workplaceTypes": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "unspecified"
+      ],
+      "name": "Lever Job Boards",
+      "type": "ats",
+      "adapter": "lever",
+      "apiEndpoint": "https://api.lever.co/v0/postings/{board}",
+      "searchDomain": "lever.co"
+    },
+    {
+      "tier": "A",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "location": "Italia",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "workplaceTypes": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "unspecified"
+      ],
+      "name": "Ashby Job Boards",
+      "type": "ats",
+      "adapter": "ashby",
+      "apiEndpoint": "https://api.ashbyhq.com/posting-api/job-board/{board}",
+      "searchDomain": "ashbyhq.com"
+    },
+    {
+      "tier": "A",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "location": "Italia",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "workplaceTypes": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "unspecified"
+      ],
+      "name": "CercoLavoro API",
+      "type": "aggregator",
+      "adapter": "cercolavoro",
+      "apiEndpoint": "https://www.cercolavoro.com/api/v1/cerca_offerte",
+      "searchDomain": "cercolavoro.com"
     }
   ],
   "keywords": [
@@ -646,7 +774,13 @@
       "Greenhouse",
       "Lever",
       "Ashby",
-      "CercoLavoro.com"
+      "CercoLavoro.com",
+      "Google for Jobs (JSearch)",
+      "Google for Jobs (SerpApi)",
+      "Greenhouse Job Boards",
+      "Lever Job Boards",
+      "Ashby Job Boards",
+      "CercoLavoro API"
     ],
     "workplaceTypes": [
       "remote",
