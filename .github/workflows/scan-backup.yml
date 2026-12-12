@@ -80,6 +80,9 @@ jobs:
         run: bash scripts/publish_scan.sh
       - name: Recover due Tuscany slots with configured public feeds
         timeout-minutes: 45
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}
         shell: bash
         run: |
           set -o pipefail
