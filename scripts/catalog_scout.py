@@ -122,8 +122,95 @@ def _rss_links(source, keywords, nationwide=False):
     return url, out
 
 
+# Known recruitment domains are legitimate original publishers, not aggregators.
+PUBLISHER_DOMAINS = {
+    "randstad": ("randstad.it",), "gi group": ("gigroup.it",),
+    "adecco": ("adecco.it", "adecco.com"), "manpower": ("manpower.it",),
+    "synergie": ("synergie-italia.it",), "openjobmetis": ("openjobmetis.it",),
+    "michael page": ("michaelpage.it",), "page personnel": ("pagepersonnel.it",),
+    "orienta": ("orienta.net",), "maw": ("maw.it",),
+    "lavoropi": ("lavoropiu.it",), "humangest": ("humangest.it",),
+    "etjca": ("etjca.it",), "adhr": ("adhr.it",),
+    "quojobis": ("quojobis.it",), "universo": ("universowork.com",),
+    "ati project": ("atiproject.com",), "space work": ("spacework.it",),
+}
+ATS_DOMAINS = ("greenhouse.io", "lever.co", "ashbyhq.com", "myworkdayjobs.com",
+               "smartrecruiters.com", "teamtailor.com", "recruitee.com", "workable.com")
+
+def _is_indeed(url):
+    host = (urlsplit(url).hostname or "").lower()
+    return host == "indeed.com" or host.endswith(".indeed.com")
+
+def _host_matches(url, domains):
+    host = (urlsplit(url).hostname or "").lower()
+    return urlsplit(url).scheme == "https" and any(host == d or host.endswith("." + d) for d in domains)
+
+def _publisher_domains(company):
+    name = clean(company).lower()
+    return tuple(d for key, domains in PUBLISHER_DOMAINS.items() if key in name for d in domains)
+
+def _commercial_role(title, description):
+    if not _role({"title": title}):
+        return False
+    # Generic support/customer operations is not necessarily commercial work.
+    if re.search(r"\b(?:customer operations|customer success|supporto amministrativo)\b", title, re.I):
+        core = re.search(r"\b(?:tender|bid|proposal|gare|appalti|sales|commercial[ei]?|ordini clienti|order management)\b", title + " " + description, re.I)
+        hr = re.search(r"\b(?:payroll|offboarding|paghe|amministrazione del personale)\b", description, re.I)
+        if not core or hr and not re.search(r"\b(?:tender|bid|proposal|gare|appalti)\b", title, re.I):
+            return False
+    return True
+
+class OriginalLinks(HTMLParser):
+    def __init__(self, base, domains):
+        super().__init__()
+        self.base, self.domains, self.links = base, domains, []
+    def handle_starttag(self, tag, attrs):
+        if tag != "a":
+            return
+        target = urljoin(self.base, dict(attrs).get("href") or "")
+        if _is_indeed(target) or not _host_matches(target, self.domains):
+            return
+        if urlsplit(target).path.rstrip("/").lower() in GENERIC:
+            return
+        if target not in self.links:
+            self.links.append(target)
+
+def _resolve_original(job, title, company, place, page, url):
+    domains = _publisher_domains(company) + ATS_DOMAINS
+    target = job.get("url")
+    parser = OriginalLinks(url, domains)
+    parser.feed(page)
+    candidates = ([target] if isinstance(target, str) else []) + parser.links
+    # Find the recruitment agency's own individual listing when the aggregator
+    # omits the original link. Bounded public index search, never an Indeed URL.
+    for domain in _publisher_domains(company)[:2]:
+        query = f'site:{domain} "{title}" "{place}"'
+        search_url = "https://www.bing.com/search?" + urlencode({"q": query, "format": "rss", "mkt": "it-IT"})
+        try:
+            root = ElementTree.fromstring(_read(search_url, 250000))
+            candidates.extend(n.findtext("link") or "" for n in root.findall("./channel/item"))
+        except (OSError, ValueError, ElementTree.ParseError):
+            continue
+    for target in list(dict.fromkeys(candidates))[:12]:
+        if target == url or _is_indeed(target) or not _host_matches(target, domains):
+            continue
+        try:
+            original = _original_posting(target)
+        except (OSError, ValueError):
+            continue
+        if original and _matching(original, title, company):
+            if in_tuscany(place) and not in_tuscany(original.get("place")):
+                continue
+            # Do not silently substitute a vacancy in another city.
+            if place and original.get("place") and not (
+                clean(place).lower() in clean(original["place"]).lower()
+                or clean(original["place"]).lower() in clean(place).lower()):
+                continue
+            return original
+    return None
+
 def _original_posting(url, *, allow_publisher=True, listed=False):
-    if not is_original_url(url):
+    if _is_indeed(url) or not is_original_url(url):
         return None
     page = _read(url, 2500000)
     if BLOCKED.search(page[:3000]) or EXPIRED.search(page[:140000]):
@@ -156,17 +243,11 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
         terms = employment_terms(details, job.get("employmentType"), None if negative else mode_match, tele and not negative, allow_unspecified=True)
         if not terms:
             continue
+        if not _commercial_role(title, details):
+            continue
         if not allow_publisher:
-            # Some aggregators expose the original ATS URL in JobPosting.url.
-            target = job.get("url")
-            host = (urlsplit(target).hostname or "") if isinstance(target, str) else ""
-            trusted = ("greenhouse.io", "lever.co", "myworkdayjobs.com", "ashbyhq.com",
-                       "smartrecruiters.com", "teamtailor.com", "recruitee.com",
-                       "linkedin.com", "indeed.com")
-            if not target or target == url or not any(host == h or host.endswith("." + h) for h in trusted):
-                continue
-            original = _original_posting(target)
-            if original and _matching(original, title, company):
+            original = _resolve_original(job, title, company, place, page, url)
+            if original:
                 return original
             continue
         if not re.search(r"(?i)\b(apply|candidati|candidarsi|invia (?:il |la )?(?:cv|candidatura))\b", page):
@@ -443,6 +524,19 @@ def self_test():
     assert _host({"url":"https://www.example.it/jobs"}) == "example.it"
     assert _host({"searchDomain":"www.example.it"}) == "example.it"
     assert not _original_posting.__defaults__
+    assert _commercial_role("Progettista Ufficio Gare", "Offerta tecnica")
+    assert _commercial_role("Customer operations associate", "Sales support e gestione ordini clienti")
+    assert not _commercial_role("Customer operations associate", "Payroll, onboarding e offboarding")
+    assert _publisher_domains("Orienta S.p.A.") == ("orienta.net",)
+    assert _is_indeed("https://to.indeed.com/123")
+    assert not _host_matches("https://orienta.net.example.org/job/1", ("orienta.net",))
+    from unittest.mock import patch
+    original = {"title":"Tender Specialist", "company":"Orienta", "place":"Prato"}
+    with patch(__name__ + "._read", return_value="<rss><channel/></rss>"), patch(__name__ + "._original_posting", return_value=original) as mock:
+        assert _resolve_original({"url":"https://www.orienta.net/job/123"}, "Tender Specialist", "Orienta", "Prato", "", "https://offerte.trovolavoro.com/job/1") == original
+        assert mock.call_count == 1
+        assert _resolve_original({"url":"https://to.indeed.com/abc"}, "Tender Specialist", "Orienta", "Prato", "", "https://offerte.trovolavoro.com/job/1") is None
+
     names = json.loads(SOURCE.read_text(encoding="utf-8"))["sources"]
     assert is_original_url("https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-ufficio-gare/123456/")
     assert not is_original_url("https://www.gigroup.it/offerte-lavoro/toscana-re/")
