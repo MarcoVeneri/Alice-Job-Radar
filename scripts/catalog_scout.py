@@ -87,7 +87,7 @@ class ListingLinks(HTMLParser):
         self.href = ""
 
 
-def _rss_links(source, keywords):
+def _rss_links(source, keywords, nationwide=False):
     host = _host(source)
     name = str(source.get("name") or "").strip()
     # One independent query per source: cannot equate a submitted request
@@ -95,7 +95,8 @@ def _rss_links(source, keywords):
     terms = " OR ".join(f'"{term}"' for term in keywords)
     prefix = f"site:{host}" if host else f'"{name}"'
     query = f"{prefix} ({terms})"
-    query += ' (Toscana OR Firenze OR Arezzo OR Grosseto OR Livorno OR Lucca OR Massa OR Carrara OR Pisa OR Pistoia OR Prato OR Siena OR Valdarno)'
+    if not nationwide:
+        query += ' (Toscana OR Firenze OR Arezzo OR Grosseto OR Livorno OR Lucca OR Massa OR Carrara OR Pisa OR Pistoia OR Prato OR Siena OR Valdarno)'
     url = "https://www.bing.com/search?" + urlencode({
         "format": "rss", "cc": "IT", "setlang": "it", "mkt": "it-IT", "q": query,
     })
@@ -387,14 +388,16 @@ def _probe(item, keywords=QUERY_ROLES):
             log["directOutcome"] = "candidate_links" if links else "no_readable_role_links"
         except (OSError, ValueError) as exc:
             log["directOutcome"] = "unavailable: " + str(exc)[:130]
-    for offset in range(0, len(keywords), 4):
-        try:
-            search_url, indexed = _rss_links(item, keywords[offset:offset+4])
-            log["evidenceUrls"].append(search_url)
-            log["indexedLinksFound"] = log.get("indexedLinksFound", 0) + len(indexed)
-            links = list(dict.fromkeys(links + indexed))
-        except Exception as exc:
-            log["indexError"] = str(exc)[:130]
+    keywords = item.get("keywords") or keywords
+    for nationwide in ((False, True) if item.get("searchScope") == "national" else (False,)):
+        for offset in range(0, len(keywords), 4):
+            try:
+                search_url, indexed = _rss_links(item, keywords[offset:offset+4], nationwide=nationwide)
+                log["evidenceUrls"].append(search_url)
+                log["indexedLinksFound"] = log.get("indexedLinksFound", 0) + len(indexed)
+                links = list(dict.fromkeys(links + indexed))
+            except Exception as exc:
+                log["indexError"] = str(exc)[:130]
     log["candidateLinksFound"] = len(links)
     rows = []
     kind = str(item.get("type", "")).lower()
@@ -412,7 +415,7 @@ def _probe(item, keywords=QUERY_ROLES):
                 log.setdefault("detailErrors", []).append({"url": link, "error": error})
                 continue
             log["specificJobPagesOpened"] += 1
-            if detail and in_tuscany(detail["place"]):
+            if detail and (in_tuscany(detail["place"]) or (item.get("searchScope") == "national" and detail.get("workplaceCompatibility") in ("remote-from-italy", "hybrid-from-tuscany"))):
                 rows.append((name, "employer", detail))
                 log["specificJobPagesVerified"] += 1
     log["outcome"] = ("success: verified original vacancy" if rows
