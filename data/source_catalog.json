@@ -1716,5 +1716,10 @@
       ],
       "status": "credentials_required"
     }
-  ]
+  ],
+  "extraordinaryScan": {
+    "date": "2026-12-12",
+    "slot": "manual_20261212_expanded32",
+    "reason": "User-requested fresh sweep of all 32 sources"
+  }
 }
