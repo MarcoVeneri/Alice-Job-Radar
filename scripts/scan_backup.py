@@ -204,7 +204,10 @@ def mapped_job(source, kind, raw, today, now):
         return None
     # Fail closed: regional presence and ambiguous geographic restrictions need manual verification.
     national_linkedin = kind == "linkedin" and raw.get("italyVerified") is True
-    if not (national_linkedin or in_tuscany(place)):
+    national_employer = (kind == "employer" and raw.get("italyVerified") is True
+                         and raw.get("workplaceCompatibility") in ("remote-from-italy", "hybrid-from-tuscany")
+                         and bool(raw.get("workplaceEvidence")))
+    if not (national_linkedin or national_employer or in_tuscany(place)):
         return None
     if kind not in ("linkedin", "employer") and not (remote or raw.get("fullTime") is True):
         return None
@@ -231,7 +234,8 @@ def mapped_job(source, kind, raw, today, now):
             "firstSeenRun": "Scansione automatica fallback", "verifiedAt": now,
             "source": source, "summary": details[:450],
             "checks": [source_note, f"Fonte: {source}. Lingue e località da verificare."],
-            "score": score, **({"searchScope": "linkedin-italy", "italyVerified": True} if national_linkedin else {})}
+            "score": score, **({"searchScope": "linkedin-italy", "italyVerified": True} if national_linkedin else {}),
+            **({k: raw[k] for k in ("searchScope", "italyVerified", "workplaceCompatibility", "workplaceEvidence")} if national_employer else {})}
 
 
 def choose_slot(rome, scheduled, trigger=None):
