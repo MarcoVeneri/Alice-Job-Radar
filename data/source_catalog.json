@@ -1,7 +1,7 @@
 {
-  "version": "multichannel-italy-tuscany-2026-12-12-r11",
+  "version": "multichannel-italy-tuscany-2026-12-12-r12",
   "mode": "italy-workable-from-tuscany",
-  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls. Google for Jobs uses authorized API credentials only; public ATS feeds per verified employer; CercoLavoro public API rate limited. New sources preserve R9 eligibility and Indeed connector-only policy. All five additional source families (Google for Jobs via authorized SerpApi or JSearch, Greenhouse, Lever, Ashby, CercoLavoro) must be attempted in each scan and recovery; log unavailable credentials, unsupported endpoint or rate limits honestly; use public employer boards only, deduplicate original vacancy URLs, verify individual postings; apply existing geographic and salary policy.",
+  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls. Google for Jobs uses authorized API credentials only; public ATS feeds per verified employer; CercoLavoro public API rate limited. New sources preserve R9 eligibility and Indeed connector-only policy. All five additional source families (Google for Jobs via authorized SerpApi or JSearch, Greenhouse, Lever, Ashby, CercoLavoro) must be attempted in each scan and recovery; log unavailable credentials, unsupported endpoint or rate limits honestly; use public employer boards only, deduplicate original vacancy URLs, verify individual postings; apply existing geographic and salary policy. Trovolavoro and Jobrapido are mandatory discovery channels on both scheduled scans and recovery, use their individual original employer or recruiter links for verification; search Tuscany and nationwide using existing roles. Reference search URLs are for user review, not a bypass of the Indeed connector policy.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -62,7 +62,8 @@
       "nativeAreas": [
         "Italia",
         "Toscana, Italia"
-      ]
+      ],
+      "referenceSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=tender%20OR%20%22ufficio%20gare%22%20OR%20%22bid%20coordinator%22%20OR%20%22sales%20support%22&location=Toscana%2C%20Italia"
     },
     {
       "name": "Randstad Italia",
@@ -112,7 +113,8 @@
         "Padova, IT",
         "Napoli, IT",
         "Bari, IT"
-      ]
+      ],
+      "referenceSearchUrl": "https://it.indeed.com/jobs?q=ufficio+gare+OR+tender+OR+%22sales+support%22+OR+%22bid+coordinator%22&l=Firenze%2C+Toscana"
     },
     {
       "name": "Adecco Italia",
@@ -563,7 +565,144 @@
         "requestsPerMinute": 15,
         "burst": 7
       },
-      "documentation": "https://apis.io/apis/cercolavoro-com/cercolavoro-com-cerca-offerte-api/"
+      "documentation": "https://apis.io/apis/cercolavoro-com/cercolavoro-com-cerca-offerte-api/",
+      "referenceSearchUrl": "https://www.cercolavoro.com/offerte-di-lavoro-toscana"
+    },
+    {
+      "tier": "candidate",
+      "type": "aggregator",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ],
+      "name": "Trovolavoro",
+      "searchDomain": "offerte.trovolavoro.com",
+      "referenceSearchUrl": "https://trovolavoro.corriere.it/",
+      "url": "https://offerte.trovolavoro.com/it/careers/latest_jobs/",
+      "additionalUrls": [
+        "https://offerte.trovolavoro.com/it/careers/latest_jobs?sector=34",
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/ufficio-gare",
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/tender",
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/back-office-commerciale",
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/sales-support"
+      ]
+    },
+    {
+      "tier": "candidate",
+      "type": "aggregator",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "discoveryFamilies": [
+        "ufficio gare / appalti / bid manager",
+        "tender / proposal / bid specialist",
+        "back office commerciale / sales support",
+        "segreteria commerciale / gestione ordini"
+      ],
+      "name": "Jobrapido",
+      "searchDomain": "it.jobrapido.com",
+      "referenceSearchUrl": "https://it.jobrapido.com/",
+      "url": "https://it.jobrapido.com/Offerte-di-lavoro-per-Specialista-Gare-a-Toscana?shm=all",
+      "additionalUrls": [
+        "https://it.jobrapido.com/Offerte-di-lavoro-per-Gare-a-Toscana?shm=all",
+        "https://it.jobrapido.com/Offerte-di-lavoro-per-Tender-Sales",
+        "https://it.jobrapido.com/Offerte-di-lavoro-per-Sales-Administration-a-Toscana?shm=all"
+      ]
     }
   ],
   "keywords": [
@@ -646,7 +785,9 @@
       "Greenhouse",
       "Lever",
       "Ashby",
-      "CercoLavoro.com"
+      "CercoLavoro.com",
+      "Trovolavoro",
+      "Jobrapido"
     ],
     "workplaceTypes": [
       "remote",
