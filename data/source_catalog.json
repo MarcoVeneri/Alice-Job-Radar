@@ -1,7 +1,7 @@
 {
-  "version": "multichannel-italy-tuscany-2026-12-10-r9",
+  "version": "multichannel-italy-tuscany-2026-12-12-r10",
   "mode": "italy-workable-from-tuscany",
-  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls.",
+  "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls. Google for Jobs uses authorized API credentials only; public ATS feeds per verified employer; CercoLavoro public API rate limited. New sources preserve R9 eligibility and Indeed connector-only policy.",
   "excluded": [
     {
       "name": "InfoJobs Italia",
@@ -214,6 +214,356 @@
         "back office commerciale / sales support",
         "segreteria commerciale / gestione ordini"
       ]
+    },
+    {
+      "tier": "candidate",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "name": "Google for Jobs",
+      "type": "aggregator",
+      "apiAdapter": "google_jobs",
+      "searchDomain": "google.com",
+      "providers": [
+        {
+          "name": "SerpApi",
+          "endpoint": "https://serpapi.com/search.json",
+          "credentialEnv": "SERPAPI_KEY",
+          "params": {
+            "engine": "google_jobs",
+            "gl": "it",
+            "hl": "it"
+          }
+        },
+        {
+          "name": "JSearch",
+          "endpoint": "https://jsearch.p.rapidapi.com/search",
+          "credentialEnv": "JSEARCH_API_KEY",
+          "params": {
+            "country": "it"
+          }
+        }
+      ]
+    },
+    {
+      "tier": "candidate",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "name": "Greenhouse",
+      "type": "ats",
+      "apiAdapter": "greenhouse",
+      "searchDomain": "job-boards.greenhouse.io",
+      "endpointTemplate": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true",
+      "boards": [
+        {
+          "company": "AutoScout24",
+          "board": "autoscout24",
+          "evidenceUrl": "https://job-boards.greenhouse.io/autoscout24"
+        }
+      ]
+    },
+    {
+      "tier": "candidate",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "name": "Lever",
+      "type": "ats",
+      "apiAdapter": "lever",
+      "searchDomain": "jobs.lever.co",
+      "endpointTemplate": "https://api.lever.co/v0/postings/{board}?mode=json",
+      "boards": [
+        {
+          "company": "Irca Group",
+          "board": "ircagroup",
+          "evidenceUrl": "https://jobs.lever.co/ircagroup"
+        },
+        {
+          "company": "Ajax Systems",
+          "board": "ajax",
+          "evidenceUrl": "https://jobs.lever.co/ajax"
+        }
+      ]
+    },
+    {
+      "tier": "candidate",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "name": "Ashby",
+      "type": "ats",
+      "apiAdapter": "ashby",
+      "searchDomain": "jobs.ashbyhq.com",
+      "endpointTemplate": "https://api.ashbyhq.com/posting-api/job-board/{board}?includeCompensation=true",
+      "boards": [
+        {
+          "company": "Enpal",
+          "board": "enpal",
+          "evidenceUrl": "https://jobs.ashbyhq.com/enpal"
+        },
+        {
+          "company": "Lexroom",
+          "board": "lexroom",
+          "evidenceUrl": "https://jobs.ashbyhq.com/lexroom"
+        },
+        {
+          "company": "Satispay",
+          "board": "Satispay",
+          "evidenceUrl": "https://jobs.ashbyhq.com/Satispay"
+        },
+        {
+          "company": "Docker",
+          "board": "docker",
+          "evidenceUrl": "https://jobs.ashbyhq.com/docker"
+        }
+      ]
+    },
+    {
+      "tier": "candidate",
+      "verificationRequired": true,
+      "searchScope": "national",
+      "priorityLocations": [
+        "Firenze",
+        "Toscana"
+      ],
+      "keywords": [
+        "tender office",
+        "ufficio gare",
+        "addetto gare",
+        "specialista gare",
+        "gare e appalti",
+        "bid specialist",
+        "bid manager",
+        "responsabile gare e offerte",
+        "proposal specialist",
+        "proposal manager",
+        "sales support",
+        "senior sales support",
+        "back office commerciale",
+        "segreteria commerciale",
+        "sales operations",
+        "gare e contratti",
+        "addetto bandi",
+        "amministrativo gare",
+        "tender coordinator",
+        "bid coordinator",
+        "proposal coordinator",
+        "contract and tender specialist",
+        "bid & tender coordinator",
+        "tender specialist",
+        "commercial administration",
+        "commercial coordinator",
+        "commercial administration logistics coordinator",
+        "logistics coordinator",
+        "back office amministrativo commerciale",
+        "coordinatore ufficio gare",
+        "bid and tender coordinator",
+        "progettista ufficio gare",
+        "specialista offerte tecniche",
+        "coordinatore offerte",
+        "tecnico gare",
+        "proposal tecnico",
+        "back office commerciale estero",
+        "gestione ordini",
+        "gestione spedizioni",
+        "supporto commerciale"
+      ],
+      "name": "CercoLavoro.com",
+      "type": "generalist",
+      "apiAdapter": "cercolavoro",
+      "searchDomain": "cercolavoro.com",
+      "endpoint": "https://www.cercolavoro.com/api/v1/cerca_offerte",
+      "method": "GET",
+      "queryParameters": [
+        "job",
+        "location"
+      ],
+      "rateLimit": {
+        "requestsPerMinute": 15,
+        "burst": 7
+      },
+      "documentation": "https://apis.io/apis/cercolavoro-com/cercolavoro-com-cerca-offerte-api/"
     }
   ],
   "keywords": [
@@ -238,7 +588,25 @@
     "tender coordinator",
     "bid coordinator",
     "proposal coordinator",
-    "contract and tender specialist"
+    "contract and tender specialist",
+    "bid & tender coordinator",
+    "tender specialist",
+    "commercial administration",
+    "commercial coordinator",
+    "commercial administration logistics coordinator",
+    "logistics coordinator",
+    "back office amministrativo commerciale",
+    "coordinatore ufficio gare",
+    "bid and tender coordinator",
+    "progettista ufficio gare",
+    "specialista offerte tecniche",
+    "coordinatore offerte",
+    "tecnico gare",
+    "proposal tecnico",
+    "back office commerciale estero",
+    "gestione ordini",
+    "gestione spedizioni",
+    "supporto commerciale"
   ],
   "provinces": [
     "Firenze",
@@ -273,7 +641,12 @@
       "LinkedIn Jobs",
       "Indeed Italia",
       "Portali carriera aziendali",
-      "Openjobmetis (ricerca diretta)"
+      "Openjobmetis (ricerca diretta)",
+      "Google for Jobs",
+      "Greenhouse",
+      "Lever",
+      "Ashby",
+      "CercoLavoro.com"
     ],
     "workplaceTypes": [
       "remote",
