@@ -443,6 +443,13 @@ def _probe(item, keywords=QUERY_ROLES):
         log["outcome"] = "handled_by_primary_or_ats_adapter"
         return [], log
     links = []
+    # Seed direct employer/recruiter pages already identified through independent search.
+    # These are re-opened every scan and are never treated as verified just because configured.
+    seed = item.get("researchEvidence")
+    if isinstance(seed, str) and is_original_url(seed) and not _is_indeed(seed):
+        links.append(seed)
+    links.extend(url for url in item.get("individualUrls", []) if isinstance(url, str)
+                 and is_original_url(url) and not _is_indeed(url))
     sitemap = item.get("sitemap")
     if sitemap:
         log["evidenceUrls"].append(sitemap)
