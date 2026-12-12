@@ -336,6 +336,15 @@ def drain():
         # An explicit manual dispatch may run a separate sweep, but a push
         # must never shadow or delay the two scheduled slots.
         main("manual_national")
+    # A dated explicit request allows an extraordinary scan even after a scheduled slot is complete.
+    request = json.loads(Path("data/source_catalog.json").read_text(encoding="utf-8")).get("extraordinaryScan") or {}
+    if request.get("date") == datetime.now(ROME).date().isoformat():
+        key = str(request.get("slot") or "")
+        if key.startswith("manual_"):
+            current = json.loads(BASE.read_text(encoding="utf-8")).get("audit") or {}
+            run = (current.get("runs") or {}).get(key, {}) if current.get("date") == request["date"] else {}
+            if run.get("status") not in ("complete", "partial") or not run.get("completedAt"):
+                main(key)
     # Preserve the national results if the independent source is temporarily offline.
     from publish_direct_jobs import main as publish_direct_jobs
     try:
