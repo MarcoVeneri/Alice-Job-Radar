@@ -179,7 +179,165 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
     return None
 
 
+
+def _api_json(url, headers=None):
+    req = Request(url, headers={"User-Agent": "AliceJobRadar/7.10 public vacancy API",
+                                "Accept": "application/json", **(headers or {})})
+    with urlopen(req, timeout=12) as response:
+        payload = response.read(12000001)
+        if len(payload) > 12000000:
+            raise ValueError("API response exceeds safety cap")
+        return json.loads(payload)
+
+def _api_probe(item, keywords):
+    """API-specific discovery; only verified original individual details enter the catalogue."""
+    import os
+    import time
+    from urllib.error import HTTPError
+    from urllib.parse import quote
+    name = item["name"]
+    adapter = item["apiAdapter"]
+    log = {"source": name, "method": "catalog_source_individual_vacancy_probe",
+           "adapter": adapter, "checkedAt": datetime.now(timezone.utc).isoformat(),
+           "candidateLinksFound": 0, "specificJobPagesAttempted": 0,
+           "specificJobPagesOpened": 0, "specificJobPagesVerified": 0,
+           "evidenceUrls": [], "apiRequests": 0, "apiResponses": 0,
+           "apiErrors": [], "coveragePartial": True}
+    candidates = {}
+    keywords = item.get("keywords") or keywords
+    ats_hosts = ("greenhouse.io", "lever.co", "ashbyhq.com", "smartrecruiters.com",
+                 "myworkdayjobs.com", "workable.com", "teamtailor.com", "recruitee.com")
+    def add(url, title, company="", ats_only=False):
+        if not isinstance(url, str) or not _role({"title": title}):
+            return
+        parsed = urlsplit(url)
+        host = (parsed.hostname or "").lower()
+        if parsed.scheme != "https" or not host or parsed.path.rstrip("/").lower() in GENERIC:
+            return
+        if host == "indeed.com" or host.endswith(".indeed.com"):
+            return  # Indeed connector only, no HTTP detail verification.
+        if ats_only and not any(host == h or host.endswith("." + h) for h in ats_hosts):
+            return
+        if adapter == "cercolavoro" and not (host == "cercolavoro.com" or host.endswith(".cercolavoro.com")):
+            return
+        candidates.setdefault(url, (title, company))
+    def request(url, evidence, headers=None):
+        log["apiRequests"] += 1
+        log["evidenceUrls"].append(evidence)
+        try:
+            result = _api_json(url, headers)
+            if isinstance(result, dict) and (result.get("error") or result.get("status") == "ERROR"):
+                raise ValueError("provider returned an error")
+            if not isinstance(result, (dict, list)):
+                raise ValueError("unexpected API response")
+            log["apiResponses"] += 1
+            return result
+        except HTTPError as exc:
+            # Do not log request URLs with credentials; stop this provider on throttling.
+            log["apiErrors"].append({"httpStatus": exc.code, "retryAfter": exc.headers.get("Retry-After")})
+            if exc.code in (429, 503):
+                log["rateLimited"] = True
+        except Exception as exc:
+            log["apiErrors"].append({"error": type(exc).__name__})
+        return None
+    if adapter in ("greenhouse", "lever", "ashby"):
+        for board in item.get("boards", []):
+            endpoint = item["endpointTemplate"].replace("{board}", quote(board["board"], safe=""))
+            data = request(endpoint, endpoint)
+            if log.get("rateLimited"):
+                break
+            postings = data if adapter == "lever" else data.get("jobs") if isinstance(data, dict) else None
+            if not isinstance(postings, list):
+                if data is not None:
+                    log["apiErrors"].append({"error": "unexpected jobs schema"})
+                continue
+            for posting in postings:
+                if not isinstance(posting, dict) or posting.get("isListed") is False:
+                    continue
+                add(posting.get("absolute_url") or posting.get("hostedUrl") or posting.get("jobUrl"),
+                    posting.get("title") or posting.get("text"), board["company"], ats_only=True)
+    elif adapter == "cercolavoro":
+        # Deliberately bounded backup; primary automation handles remaining
+        # targeted queries. Never crawl the whole database or bypass limits.
+        queries = [(role, area) for role in QUERY_ROLES for area in ("Firenze", "Toscana", "")]
+        for role, area in queries:
+            if log["apiRequests"]:
+                time.sleep(5)
+            params = {"job": role}
+            if area:
+                params["location"] = area
+            url = item["endpoint"] + "?" + urlencode(params)
+            data = request(url, url)
+            if log.get("rateLimited"):
+                break
+            if not isinstance(data, dict):
+                continue
+            postings = data.get("results")
+            if not isinstance(postings, list):
+                log["apiErrors"].append({"error": "unexpected results schema"})
+                continue
+            for posting in postings:
+                if not isinstance(posting, dict):
+                    continue
+                employer = posting.get("hiringOrganization") or {}
+                add(posting.get("url"), posting.get("title"), employer.get("name", "") if isinstance(employer, dict) else str(employer))
+    elif adapter == "google_jobs":
+        providers = item.get("providers", [])
+        provider = next((p for p in providers if os.environ.get(p["credentialEnv"])), None)
+        if not provider:
+            log["outcome"] = "unavailable: missing_credentials"
+            return [], log
+        secret = os.environ[provider["credentialEnv"]]
+        for role in QUERY_ROLES:
+            for area in ("Toscana", "Italia"):
+                params = dict(provider.get("params", {}))
+                if provider["name"] == "SerpApi":
+                    params.update(q=role + " " + area, api_key=secret)
+                    headers = {}
+                else:
+                    params.update(query=role + " in " + area, page="1", num_pages="1")
+                    headers = {"X-RapidAPI-Key": secret, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"}
+                data = request(provider["endpoint"] + "?" + urlencode(params),
+                               provider["endpoint"], headers)
+                if log.get("rateLimited"):
+                    break
+                if not isinstance(data, dict):
+                    continue
+                for posting in data.get("jobs_results", []) if provider["name"] == "SerpApi" else data.get("data", []):
+                    if not isinstance(posting, dict):
+                        continue
+                    title = posting.get("title") or posting.get("job_title")
+                    company = posting.get("company_name") or posting.get("employer_name") or ""
+                    links = posting.get("apply_options") or []
+                    for option in links:
+                        if isinstance(option, dict):
+                            add(option.get("link"), title, company, ats_only=True)
+                    add(posting.get("job_apply_link"), title, company, ats_only=True)
+            if log.get("rateLimited"):
+                break
+    log["candidateLinksFound"] = len(candidates)
+    rows = []
+    # Verification is independently bounded, not falsely reported exhaustive.
+    for url, (title, company) in list(candidates.items())[:35]:
+        log["specificJobPagesAttempted"] += 1
+        try:
+            detail = _original_posting(url)
+            log["specificJobPagesOpened"] += 1
+        except Exception as exc:
+            log.setdefault("detailErrors", []).append(type(exc).__name__)
+            continue
+        if detail and (not company or _matching(detail, title, company)) and in_tuscany(detail["place"]):
+            rows.append((name, "employer", detail))
+            log["specificJobPagesVerified"] += 1
+    log["outcome"] = ("success: verified original vacancy" if rows else
+                      "unavailable: API did not return usable data" if not log["apiResponses"] else
+                      "unconfirmed: bounded API discovery, no verified Tuscany posting")
+    return rows, log
+
+
 def _probe(item, keywords=QUERY_ROLES):
+    if item.get("apiAdapter"):
+        return _api_probe(item, keywords)
     name = str(item.get("name") or "").strip()
     now = datetime.now(timezone.utc).isoformat()
     log = {"source": name, "method": "catalog_source_individual_vacancy_probe",
