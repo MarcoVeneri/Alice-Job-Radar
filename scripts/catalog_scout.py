@@ -174,7 +174,20 @@ def _original_posting(url, *, allow_publisher=True, listed=False):
         salary, salary_ok = salary_from_posting(job, details)
         if not salary_ok:
             continue
-        return {**terms, "salary": salary,
+        # Only explicit compatibility makes a non-Tuscan vacancy eligible.
+        nationwide = {}
+        italy_ok = _eligible_country(job)
+        full_remote = re.search(r"\b(?:full[ -]?remote|fully remote|100\s*%\s*remote|completamente da remoto|interamente da remoto|remote anywhere in italy|da qualsiasi parte d.italia)\b", details, re.I)
+        # A structured TELECOMMUTE posting or explicit full-remote description,
+        # combined with Italy/EU eligibility, supplies evidence for the national pass.
+        if italy_ok and not negative and (tele or full_remote):
+            nationwide = {"searchScope": "italy-workable-from-tuscany", "italyVerified": True,
+                          "workplaceCompatibility": "remote-from-italy",
+                          "workplaceEvidence": "JobPosting: TELECOMMUTE; Italy/EU eligibility" if tele else full_remote.group(0) + "; Italy/EU eligibility"}
+            terms["remote"] = True
+            terms["mode"] = "Da remoto"
+            place = place or "Italia"
+        return {**terms, **nationwide, "salary": salary,
                 "title": title, "company": company, "place": place, "url": url}
     return None
 
@@ -326,12 +339,12 @@ def _api_probe(item, keywords):
         except Exception as exc:
             log.setdefault("detailErrors", []).append(type(exc).__name__)
             continue
-        if detail and (not company or _matching(detail, title, company)) and in_tuscany(detail["place"]):
+        if detail and (not company or _matching(detail, title, company)) and (in_tuscany(detail["place"]) or detail.get("workplaceCompatibility") in ("remote-from-italy", "hybrid-from-tuscany")):
             rows.append((name, "employer", detail))
             log["specificJobPagesVerified"] += 1
     log["outcome"] = ("success: verified original vacancy" if rows else
                       "unavailable: API did not return usable data" if not log["apiResponses"] else
-                      "unconfirmed: bounded API discovery, no verified Tuscany posting")
+                      "unconfirmed: bounded API discovery, no verified eligible posting")
     return rows, log
 
 
