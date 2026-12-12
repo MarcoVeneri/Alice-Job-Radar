@@ -1,5 +1,5 @@
 {
-  "version": "multichannel-italy-tuscany-2026-12-12-r14",
+  "version": "multichannel-italy-tuscany-2026-12-12-r15",
   "mode": "italy-workable-from-tuscany",
   "policy": "Tuscany: all workplace arrangements, Firenze first; tender/bid/proposal and back office commerciale. Rest of Italy: LinkedIn, Indeed and verified direct career sites for tender/bid/proposal, sales support and commercial back office; use Openjobmetis's official website directly in each scan; publish remote from Italy and hybrid only with explicit evidence of compatibility with a Tuscany base. Record uncertain arrangements separately, not as confirmed matches. Include full-time and part-time. Declared gross annual salary must be at least EUR 28000; retain undisclosed salary. Verify original vacancies, deduplicate, preserve application and dismissal states; never bypass access controls. Google for Jobs uses authorized API credentials only; public ATS feeds per verified employer; CercoLavoro public API rate limited. New sources preserve R9 eligibility and Indeed connector-only policy. All five additional source families (Google for Jobs via authorized SerpApi or JSearch, Greenhouse, Lever, Ashby, CercoLavoro) must be attempted in each scan and recovery; log unavailable credentials, unsupported endpoint or rate limits honestly; use public employer boards only, deduplicate original vacancy URLs, verify individual postings; apply existing geographic and salary policy. Trovolavoro and Jobrapido are mandatory discovery channels on both scheduled scans and recovery, use their individual original employer or recruiter links for verification; search Tuscany and nationwide using existing roles. Reference search URLs are for user review, not a bypass of the Indeed connector policy. Mandatory independent recruiter and aggregator discovery in Tuscany and nationwide: MAW, Lavoropiù/Salespiù, Orienta, Humangest, Etjca, Page Personnel, Jooble Italia, Jobsavior and Jobslooker. Verify original individual postings; pending API providers are not counted as operational. Independently discovered employer career sites and Jobeka/Jobtome are additional mandatory candidate discovery channels; public Ashby employer boards Lime and Masabi added. Evidence URLs establish source relevance, not current job eligibility.",
   "excluded": [
@@ -137,13 +137,18 @@
       "verificationRequired": true,
       "sitemap": "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml",
       "additionalUrls": [
-        "https://www.manpower.it/it/trova-lavoro/professioni/back-office"
+        "https://www.manpower.it/it/trova-lavoro/professioni/back-office",
+        "https://www.manpower.it/it/trova-lavoro/citta/firenze/funzioni/amministrazione",
+        "https://www.manpower.it/it/trova-lavoro/citta/firenze/settori/pubblica-amministrazione"
       ],
       "discoveryFamilies": [
         "ufficio gare / appalti / bid manager",
         "tender / proposal / bid specialist",
         "back office commerciale / sales support",
         "segreteria commerciale / gestione ordini"
+      ],
+      "individualUrls": [
+        "https://www.manpower.it/it/annuncio-lavoro/pubblica-amministrazione/amministrazione/addetto-e-addetta-supporto-amministrativo-gare-e-appalti-firenze/1009097"
       ]
     },
     {
@@ -644,7 +649,14 @@
         "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/ufficio-gare",
         "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/tender",
         "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/back-office-commerciale",
-        "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/sales-support"
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_keyword/sales-support",
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_region/1443-109-italia-tuscany/",
+        "https://offerte.trovolavoro.com/it/careers/jobs_by_city/firenze"
+      ],
+      "individualUrls": [
+        "https://offerte.trovolavoro.com/it/careers/jobad/1488896-tender-specialist-prato",
+        "https://offerte.trovolavoro.com/it/careers/jobad/1507374-tender-specialist-prato",
+        "https://offerte.trovolavoro.com/it/careers/jobad/1512846-back-office-commerciale-italia-estero-siena"
       ]
     },
     {
@@ -880,7 +892,10 @@
       "type": "agency",
       "searchDomain": "orienta.net",
       "url": "https://www.orienta.net/it/orienta-job/offerte-di-lavoro.html",
-      "researchEvidence": "https://www.orienta.net/it/orienta-job/offerta-di-lavoro/addetto-addetta-gare-e-contratti/163781"
+      "researchEvidence": "https://www.orienta.net/it/orienta-job/offerta-di-lavoro/addetto-addetta-gare-e-contratti/163781",
+      "individualUrls": [
+        "https://www.orienta.net/it/orienta-job/offerta-di-lavoro/tender-specialist/167342"
+      ]
     },
     {
       "tier": "candidate",
@@ -1719,7 +1734,7 @@
   ],
   "extraordinaryScan": {
     "date": "2026-12-12",
-    "slot": "manual_20261212_expanded32",
-    "reason": "User-requested fresh sweep of all 32 sources"
+    "slot": "manual_20261212_resolver_r15",
+    "reason": "Retest after aggregator original-link recovery and role matching corrections"
   }
 }
