@@ -3,6 +3,34 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "openjobmetis-143524",
+      "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-customer-service-chiesina-uzzanese-143524",
+      "originalUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-customer-service-chiesina-uzzanese-143524",
+      "verificationEvidenceUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-customer-service-chiesina-uzzanese-143524",
+      "verificationLevel": "individual_original_posting",
+      "verifiedAt": "2026-12-13T17:39:40Z",
+      "firstSeenAt": "2026-12-13T17:39:40Z",
+      "firstSeenRun": "Recupero manuale Openjobmetis",
+      "date": "2026-12-13",
+      "score": 8.4,
+      "title": "Addetto/a al Customer Service",
+      "active": true,
+      "checks": [
+        "Scheda individuale Openjobmetis consultata tramite indice aggiornato. RAL annua non indicata; CCNL Gomma Plastica Industria, livello G.",
+        "Richiesti 2–3 anni in customer service o back office commerciale e ottimo inglese; spagnolo gradito."
+      ],
+      "remote": false,
+      "salary": "Non indicata",
+      "source": "Openjobmetis Italia",
+      "company": "Openjobmetis – azienda cliente del settore plastico",
+      "summary": "Gestione di ordini clienti, pro forma e conferme d’ordine. Coordinamento con produzione e logistica per le consegne. Somministrazione iniziale finalizzata all’assunzione diretta.",
+      "category": "Back office commerciale",
+      "contract": "Full-time · somministrazione iniziale",
+      "location": "Chiesina Uzzanese (PT), Toscana",
+      "workMode": "In presenza",
+      "searchScope": "tuscany"
+    },
+    {
       "id": "linkedin-4492414209",
       "title": "Commercial & Administrative Assistant",
       "company": "E.ON Energy Infrastructure Solutions",
