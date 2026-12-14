@@ -53,6 +53,7 @@ def is_original_url(url):
         "gigroup.it": r"^/offerte-lavoro-dettaglio/[^/]+/[0-9]+/?$",
         "adecco.it": r"^/it-it/(?:cerca-lavoro|offerte-lavoro)/.+[0-9][^/]*/*$",
         "michaelpage.it": r"^/job-detail/",
+        "lhh.com": r"^/it-it/cerca-lavoro/[^/]+/jn-[0-9]+-[0-9]+/?$",
     }
     return p.scheme == "https" and (h not in patterns or bool(re.search(patterns[h], p.path, re.I)))
 
@@ -113,7 +114,7 @@ def _rss_links(source, keywords, nationwide=False):
             continue
         if not (ROLE.search(title) or re.search(
               r"ufficio gare|back.office|bid|proposal|sales operations|"
-              r"project (support|coordinator)|procurement|gestione ordini", title, re.I)):
+              r"project (support|coordinator)|procurement|gestione ordini|customer service|order management", title, re.I)):
             continue
         if host and not (parsed.hostname == host or parsed.hostname.endswith("." + host)):
             continue
@@ -128,6 +129,7 @@ PUBLISHER_DOMAINS = {
     "adecco": ("adecco.it", "adecco.com"), "manpower": ("manpower.it",),
     "synergie": ("synergie-italia.it",), "openjobmetis": ("openjobmetis.it",),
     "michael page": ("michaelpage.it",), "page personnel": ("pagepersonnel.it",),
+    "lhh": ("lhh.com",),
     "orienta": ("orienta.net",), "maw": ("maw.it",),
     "lavoropi": ("lavoropiu.it",), "humangest": ("humangest.it",),
     "etjca": ("etjca.it",), "adhr": ("adhr.it",),
@@ -153,7 +155,7 @@ def _commercial_role(title, description):
     if not _role({"title": title}):
         return False
     # Generic support/customer operations is not necessarily commercial work.
-    if re.search(r"\b(?:customer operations|customer success|supporto amministrativo)\b", title, re.I):
+    if re.search(r"\b(?:customer operations|customer success|customer service|supporto amministrativo)\b", title, re.I):
         core = re.search(r"\b(?:tender|bid|proposal|gare|appalti|sales|commercial[ei]?|ordini clienti|order management)\b", title + " " + description, re.I)
         hr = re.search(r"\b(?:payroll|offboarding|paghe|amministrazione del personale)\b", description, re.I)
         if not core or hr and not re.search(r"\b(?:tender|bid|proposal|gare|appalti)\b", title, re.I):
@@ -477,7 +479,7 @@ def _probe(item, keywords=QUERY_ROLES):
         except (OSError, ValueError) as exc:
             log["directOutcome"] = "unavailable: " + str(exc)[:130]
     keywords = item.get("keywords") or keywords
-    for nationwide in ((False, True) if item.get("searchScope") == "national" else (False,)):
+    for nationwide in ((False, True) if item.get("searchScope") in ("national", "tuscany-plus-italy-workable-from-tuscany", "italy-workable-from-tuscany") else (False,)):
         for offset in range(0, len(keywords), 4):
             try:
                 search_url, indexed = _rss_links(item, keywords[offset:offset+4], nationwide=nationwide)
@@ -503,7 +505,7 @@ def _probe(item, keywords=QUERY_ROLES):
                 log.setdefault("detailErrors", []).append({"url": link, "error": error})
                 continue
             log["specificJobPagesOpened"] += 1
-            if detail and (in_tuscany(detail["place"]) or (item.get("searchScope") == "national" and detail.get("workplaceCompatibility") in ("remote-from-italy", "hybrid-from-tuscany"))):
+            if detail and (in_tuscany(detail["place"]) or (item.get("searchScope") in ("national", "tuscany-plus-italy-workable-from-tuscany", "italy-workable-from-tuscany") and detail.get("workplaceCompatibility") in ("remote-from-italy", "hybrid-from-tuscany"))):
                 rows.append((name, "employer", detail))
                 log["specificJobPagesVerified"] += 1
     log["outcome"] = ("success: verified original vacancy" if rows
@@ -535,6 +537,9 @@ def self_test():
     assert _commercial_role("Customer operations associate", "Sales support e gestione ordini clienti")
     assert not _commercial_role("Customer operations associate", "Payroll, onboarding e offboarding")
     assert _publisher_domains("Orienta S.p.A.") == ("orienta.net",)
+    assert _publisher_domains("LHH Italia") == ("lhh.com",)
+    assert is_original_url("https://www.lhh.com/it-it/cerca-lavoro/customer-service-wholesale-italia-firenze-firenze/jn-112026-1200572")
+    assert not is_original_url("https://www.lhh.com/it-it/cerca-lavoro")
     assert _is_indeed("https://to.indeed.com/123")
     assert not _host_matches("https://orienta.net.example.org/job/1", ("orienta.net",))
     from unittest.mock import patch
