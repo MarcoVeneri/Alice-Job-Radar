@@ -27,7 +27,7 @@ def _role(job):
     title = str(job.get("title") or "")
     return bool(ROLE.search(title) or re.search(
         r"\b(?:sales operations|revenue operations|event coordinator|event specialist|"
-        r"MICE|inside sales|customer operations|customer success|"
+        r"MICE|inside sales|customer operations|customer success|customer service|"
         r"segreteria commerciale|amministrazione commerciale|ufficio commerciale|"
         r"supporto alle vendite|supporto amministrativo|contract administrator|"
         r"vendor administration|proposal specialist|gestione ordini)\b",
@@ -228,6 +228,7 @@ def self_test():
                  "workMode":"Ibrido", "remote":True}
     assert _role(candidate)
     assert _role({**candidate, "title":"Amministrazione Commerciale"})
+    assert _role({**candidate, "title":"Customer Service Wholesale Italia"})
     assert not _role({**candidate, "title":"Programmatore Java"})
     assert _mode("Sono previsti due giorni di smart working a settimana")
     assert not _mode("Esclusivamente in sede, senza smart working")
