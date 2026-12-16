@@ -311,8 +311,17 @@ def _search_indeed(pair):
 
 def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
     """Stop a blocked native channel and hand off to independent authorized search."""
+    requested_platforms = tuple(platforms)
+    # Indeed is connector-only. This GitHub runner has no authorized connector session.
+    # Do not issue native or indexed HTTP searches to Indeed; the independent ChatGPT
+    # automation owns those queries and must publish its own evidence.
+    platforms = tuple(p for p in requested_platforms if p != "Indeed Italia")
     linkedin, indeed = {}, {}
     linked, verified_indeed, logs = [], [], []
+    if "Indeed Italia" in requested_platforms:
+        logs.append({"source": "Indeed Italia", "method": "connector_delegated",
+                     "checkedAt": _now(), "attemptedQueries": 0,
+                     "outcome": "delegated: official Indeed connector required; no HTML access and no coverage claimed"})
     def native(provider, search, detail, found_all, accepted):
         pairs = [(term, area) for area in (LINKEDIN_AREAS if provider == "LinkedIn Jobs" else AREAS) for term in catalog_terms(provider)]
         d, visited, attempted = {}, set(), 0
@@ -407,6 +416,12 @@ def self_test():
     assert len(AREAS) == 11 and "Italia" not in AREAS and LINKEDIN_AREAS[0] == "Italia"
     assert italy_location("Milano, Lombardia") and not italy_location("Italia (località da verificare)")
     assert salary_from_posting({}, "RAL 28.000")[1] and not salary_from_posting({}, "RAL 27.000")[1]
+    from unittest.mock import patch
+    with patch(__name__ + ".page", side_effect=AssertionError("Indeed HTTP forbidden")), patch("indexed_jobs.discover_indexed", return_value=({}, [], [])) as index:
+        rows, logs = discover(platforms=("Indeed Italia",))
+        assert not rows and logs[0]["method"] == "connector_delegated"
+        assert logs[0]["attemptedQueries"] == 0
+        assert index.call_args.kwargs["platforms"] == ()
     print("LinkedIn city parsing and independent Indeed discovery: OK")
 
 
