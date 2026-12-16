@@ -106,5 +106,43 @@
       "pwaClientDisplayVerified": false,
       "note": "Both new IDs confirmed active in GitHub and alice_direct_jobs; no changes to historical user states or scheduled slot status."
     }
+  },
+  "lateHealthRecovery": {
+    "checkedAt": "2026-12-16T20:51:33+00:00",
+    "indeed": {
+      "location": "Arezzo",
+      "queries": [
+        {
+          "query": "sales support",
+          "radiusMiles": 25,
+          "shown": 0,
+          "totalReported": 0
+        },
+        {
+          "query": "back office commerciale",
+          "radiusMiles": 50,
+          "shown": 10,
+          "totalReported": 35
+        }
+      ],
+      "coverage": "partial",
+      "newPublished": 0
+    },
+    "linkedin": {
+      "channel": "public web index",
+      "individualResults": 3,
+      "closed": 2,
+      "existing": 1,
+      "newPublished": 0
+    },
+    "openjobmetis": {
+      "channel": "public employer listings",
+      "accessible": true,
+      "newPublished": 0
+    },
+    "pages": {
+      "verified": false,
+      "note": "Public JSON fetch unavailable in web tool."
+    }
   }
 }
