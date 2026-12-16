@@ -44,5 +44,18 @@
     "workflowRun": 49863256715,
     "workflowConclusion": "success",
     "note": "Native LinkedIn cooldown persists across runs; Indeed HTML remains disabled."
+  },
+  "followup": {
+    "checkedAt": "2026-12-16T17:48:22Z",
+    "source": "LinkedIn public individual vacancy",
+    "coverage": "partial",
+    "newPublished": 1,
+    "newJobIds": [
+      "linkedin-4487527381"
+    ],
+    "jobFeedCommit": "db7dd5529f826f094e44e6ce8ed87ffb10b5c0a0",
+    "repositoryReadbackVerified": true,
+    "evidenceUrl": "https://it.linkedin.com/jobs/view/bids-tenders-specialist-swedish-at-advanced-sterilization-products-4487527381",
+    "note": "Independent search verified a new remote-from-Italy posting. Other sampled results included existing catalogue duplicates. Native throttling remains unresolved. Pages/Supabase delivery not yet certified."
   }
 }
