@@ -309,6 +309,36 @@ def _search_indeed(pair):
         return log, []
 
 
+def _native_cooldown(previous_logs, provider, now=None):
+    """Honor provider cooldown across runs, rather than retrying a blocked endpoint on every wake-up."""
+    from datetime import timedelta
+    from email.utils import parsedate_to_datetime
+    now = now or datetime.now(timezone.utc)
+    for record in reversed(previous_logs):
+        if record.get("source") != provider or record.get("method") != "native_channel_terminal":
+            continue
+        if record.get("blockedHttpStatus") not in (401, 403, 429):
+            return None
+        try:
+            checked = datetime.fromisoformat(record["checkedAt"].replace("Z", "+00:00"))
+        except (KeyError, ValueError, TypeError):
+            return None
+        if checked.tzinfo is None:
+            checked = checked.replace(tzinfo=timezone.utc)
+        retry = record.get("retryAfter")
+        until = checked + timedelta(hours=6)
+        if retry:
+            try:
+                until = max(until, checked + timedelta(seconds=int(retry)))
+            except (TypeError, ValueError, OverflowError):
+                try:
+                    until = max(until, parsedate_to_datetime(str(retry)))
+                except (TypeError, ValueError, OverflowError):
+                    pass
+        return (record["blockedHttpStatus"], until.isoformat()) if now < until else None
+    return None
+
+
 def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
     """Stop a blocked native channel and hand off to independent authorized search."""
     requested_platforms = tuple(platforms)
@@ -325,6 +355,15 @@ def discover(previous_logs=(), platforms=("LinkedIn Jobs", "Indeed Italia")):
     def native(provider, search, detail, found_all, accepted):
         pairs = [(term, area) for area in (LINKEDIN_AREAS if provider == "LinkedIn Jobs" else AREAS) for term in catalog_terms(provider)]
         d, visited, attempted = {}, set(), 0
+        cooldown = _native_cooldown(previous_logs, provider)
+        if cooldown:
+            status, until = cooldown
+            logs.append({"source": provider, "method": "native_cooldown",
+                         "checkedAt": _now(), "plannedQueries": len(pairs),
+                         "attemptedQueries": 0, "deferredQueries": len(pairs),
+                         "blockedHttpStatus": status, "resumeAfter": until,
+                         "outcome": "unavailable: native cooldown; independent web/employer recovery required"})
+            return {"blocked": status}, visited
         from time import monotonic
         deadline = monotonic() + 100
         for pair in pairs:
@@ -422,6 +461,16 @@ def self_test():
         assert not rows and logs[0]["method"] == "connector_delegated"
         assert logs[0]["attemptedQueries"] == 0
         assert index.call_args.kwargs["platforms"] == ()
+    stamp = datetime(2026, 12, 16, 10, tzinfo=timezone.utc)
+    blocked = {"source": "LinkedIn Jobs", "method": "native_channel_terminal",
+               "checkedAt": stamp.isoformat(), "blockedHttpStatus": 429, "retryAfter": "86400"}
+    assert _native_cooldown([blocked], "LinkedIn Jobs", stamp)[0] == 429
+    assert _native_cooldown([blocked], "LinkedIn Jobs", datetime(2026, 12, 17, 11, tzinfo=timezone.utc)) is None
+    with patch(__name__ + ".page", side_effect=AssertionError("cooldown must stop native access")), patch("indexed_jobs.discover_indexed", return_value=({"1234567890":"Firenze"}, [], [])):
+        recent = dict(blocked, checkedAt=_now())
+        rows, logs = discover([recent], platforms=("LinkedIn Jobs",))
+        assert not rows and logs[0]["method"] == "native_cooldown"
+        assert logs[-1]["specificJobPagesAttempted"] == 0
     print("LinkedIn city parsing and independent Indeed discovery: OK")
 
 
