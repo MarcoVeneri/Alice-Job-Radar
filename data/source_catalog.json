@@ -1801,8 +1801,8 @@
     }
   ],
   "extraordinaryScan": {
-    "date": "2026-12-14",
-    "slot": "manual_20261214_lhh_recovery_r16",
-    "reason": "Recover missing scheduled slots first; verify LHH official individual postings and rerun national discovery"
+    "date": "2026-12-16",
+    "slot": "manual_20261216_stale_recovery",
+    "reason": "Recover stale job catalogue after scanner syntax failure; keep all configured sources and scheduled slots."
   }
 }
