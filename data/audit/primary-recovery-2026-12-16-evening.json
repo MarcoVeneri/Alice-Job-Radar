@@ -57,5 +57,54 @@
     "repositoryReadbackVerified": true,
     "evidenceUrl": "https://it.linkedin.com/jobs/view/bids-tenders-specialist-swedish-at-advanced-sterilization-products-4487527381",
     "note": "Independent search verified a new remote-from-Italy posting. Other sampled results included existing catalogue duplicates. Native throttling remains unresolved. Pages/Supabase delivery not yet certified."
+  },
+  "multichannelRecovery": {
+    "checkedAt": "2026-12-16T17:54:52.483Z",
+    "coverage": "partial",
+    "indeed": {
+      "channel": "official Indeed connector",
+      "query": "bid coordinator OR proposal specialist",
+      "location": "Italia",
+      "remoteOnly": true,
+      "response": "success",
+      "shown": 10,
+      "totalReported": 12,
+      "rawPayloadExported": false,
+      "newPublishedFromThisQuery": 0
+    },
+    "linkedin": {
+      "channel": "independent public web search",
+      "newPublished": 1,
+      "newJobIds": [
+        "linkedin-4502210962"
+      ],
+      "nativeStatus": "not retried; previous 429"
+    },
+    "employerATS": {
+      "channel": "public original individual job posting",
+      "newPublished": 1,
+      "newJobIds": [
+        "lever-belkins-01a45fb2-b733-44ee-b5aa-484598d322c3"
+      ]
+    },
+    "otherSources": {
+      "checked": [
+        "Manpower",
+        "Randstad",
+        "Synergie",
+        "Orienta",
+        "Openjobmetis",
+        "ATI Project",
+        "Greenhouse"
+      ],
+      "note": "Sampled only; duplicates, closed postings and uncertain national workplace compatibility not republished."
+    },
+    "publication": {
+      "commit": "c368a43b773d2358a0812a309f18df9dc992faf3",
+      "githubReadbackVerified": true,
+      "supabaseReadbackVerified": true,
+      "pwaClientDisplayVerified": false,
+      "note": "Both new IDs confirmed active in GitHub and alice_direct_jobs; no changes to historical user states or scheduled slot status."
+    }
   }
 }
