@@ -3,6 +3,34 @@
   "source": "Alice Job Radar V2 — MAX-COVERAGE 15:30",
   "jobs": [
     {
+      "id": "linkedin-4502663575",
+      "url": "https://www.linkedin.com/jobs/view/4502663575",
+      "date": "2026-12-15",
+      "score": 8,
+      "title": "Tendering Specialist",
+      "active": true,
+      "checks": [
+        "Annuncio originale individuale e candidatura verificati; modalità: Modalità non dichiarata"
+      ],
+      "remote": false,
+      "salary": "Non indicata",
+      "source": "LinkedIn Jobs",
+      "company": "WEP",
+      "summary": "Chi siamo Zainetto Verde, parte del gruppo WEP, è un tour operator leader nell'organizzazione di viaggi d'istruzione, soggiorni linguistici all'estero, mini stay e percorsi formativi per scuole di ogni ordine e grado. Da oltre 25 anni collaboriamo con istituti scolastici su tutto il territorio nazionale, progettando e realizzando esperienze educative e culturali in Italia e all'estero. Per supportare la crescita della nostra attività stiamo cerca",
+      "category": "Tender",
+      "contract": "Da verificare",
+      "location": "Lucca, Tuscany, Italy",
+      "workMode": "Modalità non dichiarata",
+      "verifiedAt": "2026-12-15T15:57:00.41345+00:00",
+      "firstSeenAt": "2026-12-15T15:57:00.41345+00:00",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4502663575",
+      "searchScope": "linkedin-italy",
+      "firstSeenRun": "15:30",
+      "italyVerified": true,
+      "verificationLevel": "individual_original_posting",
+      "verificationEvidenceUrl": "https://www.linkedin.com/jobs/view/4502663575"
+    },
+    {
       "id": "feed-63bbdaf8b59f29a44a",
       "company": "Manpower",
       "title": "IMPIEGATO / IMPIEGATA BACK OFFICE",
