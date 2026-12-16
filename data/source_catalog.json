@@ -1802,7 +1802,7 @@
   ],
   "extraordinaryScan": {
     "date": "2026-12-16",
-    "slot": "manual_20261216_stale_recovery",
-    "reason": "Recover stale job catalogue after scanner syntax failure; keep all configured sources and scheduled slots."
+    "slot": "manual_20261216_evening_recovery",
+    "reason": "Recover missing scheduled slots first; verify fresh independent search and publish real new vacancies after compacting historical logs."
   }
 }
