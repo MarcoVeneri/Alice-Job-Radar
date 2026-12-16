@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "timeZone": "Europe/Rome",
+  "scope": "manual targeted recovery after 15:30; not full national coverage",
+  "indeed": {
+    "channel": "official Indeed connector",
+    "location": "Firenze",
+    "country": "IT",
+    "radiusMiles": 50,
+    "queries": [
+      {
+        "query": "tender specialist",
+        "response": "success",
+        "shown": 2,
+        "totalReported": 3
+      },
+      {
+        "query": "back office commerciale",
+        "response": "success",
+        "shown": 10,
+        "totalReported": 56
+      },
+      {
+        "query": "ufficio gare",
+        "response": "success",
+        "shown": 5,
+        "totalReported": 8
+      }
+    ],
+    "coverage": "partial",
+    "newPublished": 0,
+    "note": "Existing vacancies retained; no reactivation of inactive duplicates; pay and geography evidence checked where available. No raw connector payload exported."
+  },
+  "linkedin": {
+    "channel": "independent public web search",
+    "coverage": "partial",
+    "nativeStatus": 429,
+    "individualPagesOpened": 8,
+    "newPublished": 0,
+    "note": "Verified original individual pages for Chianti Restorations, QuoJobis, Menarini, AxL, GMG (two copies), iziwork and CBRE. Existing active or historical duplicates and below-threshold listings not republished. Other individual URLs could not be opened. Adecco Calenzano confirmed on employer site and already in catalogue."
+  },
+  "technical": {
+    "commit": "7ebf318e82b18450c0e3d6fabe5422f3aa071e1d",
+    "workflowRun": 49863256715,
+    "workflowConclusion": "success",
+    "note": "Native LinkedIn cooldown persists across runs; Indeed HTML remains disabled."
+  }
+}
