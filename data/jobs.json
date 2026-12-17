@@ -11,7 +11,7 @@
       "url": "https://www.cercolavoro.com/offerta-lavoro-addettoa-alla-segreteria-commerciale-follonica-gr-one-srl-551136148",
       "workMode": "Modalità non dichiarata",
       "contract": "Full-time",
-      "salary": "Non indicata",
+      "salary": "€1.400–1.700 lordi/mese",
       "remote": false,
       "active": true,
       "date": "2026-12-17",
@@ -19,14 +19,15 @@
       "firstSeenRun": "Scansione automatica fallback",
       "verifiedAt": "2026-12-17T14:33:58.053934Z",
       "source": "CercoLavoro.com",
-      "summary": "00-1700 € - contratto a tempo determinato di 12 mesi finalizzato a indeterminato - orario full-time dal lunedì al venerdì - welfare aziendale e buoni pasto - formazione continua e affiancamento costante - ambiente di lavoro solido e accogliente sede",
+      "summary": "Retribuzione €1.400–1.700 lordi/mese; contratto a termine di 12 mesi finalizzato a indeterminato; full-time.",
       "checks": [
         "Ruolo e condizioni di lavoro verificati nella scheda individuale.",
         "Annuncio consultato durante la scansione; ricontrollare prima di candidarsi."
       ],
       "score": 7.5,
       "verificationLevel": "individual_original_posting",
-      "verificationEvidenceUrl": "https://www.cercolavoro.com/offerta-lavoro-addettoa-alla-segreteria-commerciale-follonica-gr-one-srl-551136148"
+      "verificationEvidenceUrl": "https://www.cercolavoro.com/offerta-lavoro-addettoa-alla-segreteria-commerciale-follonica-gr-one-srl-551136148",
+      "salaryThresholdStatus": "below_threshold"
     },
     {
       "id": "feed-abff5d43cdf7aa510f",
@@ -37,7 +38,7 @@
       "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/rignano-sullarno-firenze-back-office-commerciale/1421189/",
       "workMode": "Modalità non dichiarata",
       "contract": "Full-time",
-      "salary": "Non indicata",
+      "salary": "€2.022,12 lordi/mese – CCNL Metalmeccanica industria C1",
       "remote": false,
       "active": true,
       "date": "2026-12-17",
@@ -52,7 +53,8 @@
       ],
       "score": 7.5,
       "verificationLevel": "individual_original_posting",
-      "verificationEvidenceUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/rignano-sullarno-firenze-back-office-commerciale/1421189/"
+      "verificationEvidenceUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/rignano-sullarno-firenze-back-office-commerciale/1421189/",
+      "salaryThresholdStatus": "annual_unconfirmed"
     },
     {
       "id": "openjobmetis-142627",
@@ -79,7 +81,7 @@
       "checks": [
         "Scheda originale con modulo di candidatura."
       ],
-      "score": 0.0,
+      "score": 0,
       "remote": false
     },
     {
@@ -107,7 +109,7 @@
       "checks": [
         "Scheda originale con modulo di candidatura."
       ],
-      "score": 0.0,
+      "score": 0,
       "remote": false
     },
     {
