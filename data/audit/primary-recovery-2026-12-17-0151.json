@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "scope": "Siena targeted recovery",
+  "indeed": {
+    "queries": [
+      {
+        "query": "ufficio gare",
+        "location": "Siena",
+        "radiusMiles": 25,
+        "shown": 0,
+        "totalReported": 0
+      },
+      {
+        "query": "back office commerciale",
+        "location": "Siena",
+        "radiusMiles": 50,
+        "shown": 10,
+        "totalReported": 92
+      }
+    ],
+    "coverage": "partial",
+    "newPublished": 0,
+    "assessment": "Second response requires eligibility and historical deduplication review; no raw payload exported."
+  },
+  "linkedin": {
+    "query": "ufficio gare Siena OR Massa Carrara",
+    "channel": "public web index",
+    "existingIndividualIds": [
+      "4497189785"
+    ],
+    "newPublished": 0
+  },
+  "pages": {
+    "verified": false,
+    "reason": "Public JSON inaccessible via web verification tool"
+  },
+  "publication": {
+    "newPublished": 0
+  },
+  "catalogCount": 749
+}
