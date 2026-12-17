@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-17",
+  "scope": "Massa and national sample",
+  "indeed": {
+    "query": "sales support",
+    "location": "Massa",
+    "radiusMiles": 25,
+    "shown": 2,
+    "totalReported": 3,
+    "coverage": "partial",
+    "newPublished": 0,
+    "note": "One potentially overlapping existing employer vacancy; second outside Tuscany with workplace mode unconfirmed."
+  },
+  "linkedin": {
+    "query": "bid coordinator OR proposal specialist Italia remoto",
+    "channel": "public web index",
+    "individualPagesRead": 2,
+    "newPublished": 0,
+    "note": "Compass already catalogued; Magneticam workplace mode not established."
+  },
+  "ats": {
+    "query": "tender proposal sales support Italy remote",
+    "channel": "public Lever postings",
+    "individualPagesRead": 3,
+    "newPublished": 0,
+    "note": "Companial historical inactive; other roles or geographic eligibility not confirmed."
+  },
+  "publication": {
+    "catalogCount": 749,
+    "latestSuccessfulWorkflow": 49945360042,
+    "pagesDeployment": 49945357423,
+    "publicJsonVerified": false,
+    "newPublished": 0
+  },
+  "coverage": {
+    "scheduledSlotsVerifiedSources": 6,
+    "configuredSources": 33,
+    "nationalComplete": false
+  }
+}
