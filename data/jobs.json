@@ -23943,9 +23943,13 @@
         "directNewJobsIncluded": 2
       },
       "15:30": {
-        "engine": "direct_ats",
-        "status": "queued",
-        "scheduledFor": "2026-12-17T14:30:00+00:00"
+        "status": "running",
+        "engine": "github_backup",
+        "scheduledFor": "2026-12-17T15:30:00+01:00",
+        "startedAt": "2026-12-17T14:33:56.191588+00:00",
+        "queriesRun": 0,
+        "newJobs": 0,
+        "note": "Scansione avviata; checkpoint pubblicato prima delle richieste alle fonti."
       }
     }
   },
